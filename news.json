@@ -1,27 +1,27 @@
 {
-  "updated_at": "2026-11-29T13:13:14Z",
+  "updated_at": "2026-11-29T17:55:31Z",
   "method": "Automatische Auswahl aus RSS-Feeds nach Aktualität, Themengewichtung und Quellenübereinstimmung; keine redaktionelle Rangliste.",
   "stories": [
     {
-      "title": "Popmusik - Beach-Boys-Mitgründer Mike Love ist tot",
-      "summary": "In den USA ist der Mitgründer der Beach Boys, Mike Love, im Alter von 85 Jahren gestorben.",
-      "url": "https://www.deutschlandfunk.de/beach-boys-mitgruender-mike-love-ist-tot-100.html",
+      "title": "Israel - Gespräch zur Regierungsbildung von Eisenkot mit Netanjahu endet ohne Einigung",
+      "summary": "In Israel hat der Oppositions-Politiker Eisenkot im Gespräch mit Ministerpräsident Netanjahu über eine Regierungsbildung keine Einigung erzielt. Israelische Medien melden, das Treffen sei abgebrochen worden. Es seien auch keine weiteren Zus",
+      "url": "https://www.deutschlandfunk.de/gespraech-zur-regierungsbildung-von-eisenkot-mit-netanjahu-endet-ohne-einigung-100.html",
       "source": "Deutschlandfunk",
-      "published": "2026-11-29T13:07:37Z"
+      "published": "2026-11-29T17:38:14Z"
     },
     {
-      "title": "Medienbericht: Nutzte Iran Starlink bei Angriffen auf US-Truppen?",
-      "summary": "Der Satellitendienst Starlink von SpaceEx-Chef Musk wird auch von Kriegsparteien genutzt. Nun berichtet die Washington Post, dass ausgerechnet Iran das Netz für Angriffe auf US-Truppen genutzt haben soll.",
-      "url": "https://www.tagesschau.de/ausland/amerika/musk-iran-starlink-102.html",
-      "source": "tagesschau",
-      "published": "2026-11-29T10:36:45Z"
+      "title": "Bern - Schweizer stimmen per Volksabstimmung für Lockerung bei Waffenexporten und für weitreichendes Böllerverbot",
+      "summary": "In der Schweiz hat die Bevölkerung die gelockerten Exportbestimmungen für Rüstungsgüter bestätigt. Das Schweizer Fernsehen SRF meldet eine Zustimmung von 54 Prozent.",
+      "url": "https://www.deutschlandfunk.de/schweizer-stimmen-per-volksabstimmung-fuer-lockerung-bei-waffenexporten-und-fuer-weitreichendes-boel-100.html",
+      "source": "Deutschlandfunk",
+      "published": "2026-11-29T17:38:14Z"
     },
     {
-      "title": "Zehntausende protestieren in Georgien gegen Annäherung an Russland",
-      "summary": "In Georgien sind Zehntausende gegen die Regierung auf die Straße gegangen. Die Menschen befürchten, dass sich das Land nach der umstrittenen Wahl vor zwei Jahren wieder Russland annähert. Von Stephan Laack.",
-      "url": "https://www.tagesschau.de/ausland/europa/georgien-proteste-172.html",
-      "source": "tagesschau",
-      "published": "2026-11-29T09:14:56Z"
+      "title": "Frankfurt - Schuster bleibt Präsident des Zentralrats der Juden",
+      "summary": "Der Präsident des Zentralrats der Juden in Deutschland, Schuster, ist für eine vierte Amtszeit gewählt worden.",
+      "url": "https://www.deutschlandfunk.de/schuster-bleibt-praesident-des-zentralrats-der-juden-106.html",
+      "source": "Deutschlandfunk",
+      "published": "2026-11-29T17:38:14Z"
     }
   ]
 }
