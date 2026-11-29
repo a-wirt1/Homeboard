@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T09:01:05Z",
+  "updated_at": "2026-11-29T13:13:14Z",
   "method": "Automatische Auswahl aus RSS-Feeds nach Aktualität, Themengewichtung und Quellenübereinstimmung; keine redaktionelle Rangliste.",
   "stories": [
     {
@@ -7,21 +7,21 @@
       "summary": "In den USA ist der Mitgründer der Beach Boys, Mike Love, im Alter von 85 Jahren gestorben.",
       "url": "https://www.deutschlandfunk.de/beach-boys-mitgruender-mike-love-ist-tot-100.html",
       "source": "Deutschlandfunk",
-      "published": "2026-11-29T08:56:02Z"
+      "published": "2026-11-29T13:07:37Z"
     },
     {
-      "title": "Wie anfällig ist die Wirtschaft in Deutschland für Spionage?",
-      "summary": "Der Fall Nvidia macht es deutlich: Technologisches Wissen ist ein Machtfaktor. Auch deutsche Unternehmen verfügen über wertvolles Know-how. Wer besonders im Visier ist.",
-      "url": "https://www.zdfheute.de/wirtschaft/wirtschaftsspionage-deutschland-industrie-hacker-sicherheit-100.html",
-      "source": "ZDFheute",
-      "published": "2026-11-29T08:25:00Z"
-    },
-    {
-      "title": "Krieg gegen die Ukraine: Mehrere Tote bei russischen Angriffen",
-      "summary": "Bei russischen Angriffen in der Ukraine sind mindestens acht Menschen getötet worden. Auch Russland meldet zwei Tote in den besetzten Gebieten - und mehr als 1.200 abgefangene ukrainische Drohnen.",
-      "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-krieg-angriffe-110.html",
+      "title": "Medienbericht: Nutzte Iran Starlink bei Angriffen auf US-Truppen?",
+      "summary": "Der Satellitendienst Starlink von SpaceEx-Chef Musk wird auch von Kriegsparteien genutzt. Nun berichtet die Washington Post, dass ausgerechnet Iran das Netz für Angriffe auf US-Truppen genutzt haben soll.",
+      "url": "https://www.tagesschau.de/ausland/amerika/musk-iran-starlink-102.html",
       "source": "tagesschau",
-      "published": "2026-11-28T18:08:12Z"
+      "published": "2026-11-29T10:36:45Z"
+    },
+    {
+      "title": "Zehntausende protestieren in Georgien gegen Annäherung an Russland",
+      "summary": "In Georgien sind Zehntausende gegen die Regierung auf die Straße gegangen. Die Menschen befürchten, dass sich das Land nach der umstrittenen Wahl vor zwei Jahren wieder Russland annähert. Von Stephan Laack.",
+      "url": "https://www.tagesschau.de/ausland/europa/georgien-proteste-172.html",
+      "source": "tagesschau",
+      "published": "2026-11-29T09:14:56Z"
     }
   ]
 }
