@@ -1,27 +1,27 @@
 {
-  "updated_at": "2026-11-28T17:54:19Z",
+  "updated_at": "2026-11-29T06:08:06Z",
   "method": "Automatische Auswahl aus RSS-Feeds nach Aktualität, Themengewichtung und Quellenübereinstimmung; keine redaktionelle Rangliste.",
   "stories": [
     {
-      "title": "Ukraine-Krieg - Hunderte Drohnen auf dem Weg nach Moskau abgefangen",
-      "summary": "Die russische Flugabwehr hat in der Nacht nach offizieller Darstellung erneut hunderte Drohnen auf dem Weg nach Moskau abgefangen.",
-      "url": "https://www.deutschlandfunk.de/hunderte-drohnen-auf-dem-weg-nach-moskau-abgefangen-102.html",
+      "title": "Ukraine-Krieg - In der Nacht erneut ukrainische und russische Angriffe",
+      "summary": "Russland ist in der vergangenen Nacht offiziellen Angaben zufolge erneut von zahlreichen ukrainischen Drohnen angegriffen worden.",
+      "url": "https://www.deutschlandfunk.de/in-der-nacht-erneut-ukrainische-und-russische-angriffe-102.html",
       "source": "Deutschlandfunk",
-      "published": "2026-11-28T17:42:38Z"
+      "published": "2026-11-29T05:55:12Z"
     },
     {
-      "title": "Datenleak zeigt Ausmaß russischer Verluste im Krieg gegen die Ukraine",
-      "summary": "Russland hält die offiziellen Zahlen zu seinen Verlusten im Ukraine-Krieg unter Verschluss. Nun liefert ein Hackerangriff auf die Statistikbehörde Einblicke - und gibt Hinweise auf Hunderttausende getötete russische Soldaten. Von L. Becker.",
-      "url": "https://www.tagesschau.de/ausland/europa/russland-rosstat-datenleak-hacker-100.html",
+      "title": "Krieg gegen die Ukraine: Mehrere Tote bei russischen Angriffen",
+      "summary": "Bei russischen Angriffen in der Ukraine sind mindestens acht Menschen getötet worden. Auch Russland meldet zwei Tote in den besetzten Gebieten - und mehr als 1.200 abgefangene ukrainische Drohnen.",
+      "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-krieg-angriffe-110.html",
       "source": "tagesschau",
-      "published": "2026-11-28T12:16:17Z"
+      "published": "2026-11-28T18:08:12Z"
     },
     {
-      "title": "Dresden - 30 BSW-Mitglieder erklären Austritt nach Parteitagsvotum gegen stärkere Abgrenzung zur AfD",
-      "summary": "Nach dem Parteitagsvotum des BSW gegen eine stärkere Abgrenzung zur AfD haben 30 Mitglieder ihren Austritt bekanntgegeben. In einer gemeinsamen Erklärung hieß es, der Gründungskonsens des BSW habe darin bestanden, eine soziale und friedensp",
-      "url": "https://www.deutschlandfunk.de/30-bsw-mitglieder-erklaeren-austritt-nach-parteitagsvotum-gegen-staerkere-abgrenzung-zur-afd-100.html",
+      "title": "Israel - Netanjahu bietet Eisenkot wechselnde Regierungsführung an - \"Eisenkot könne zuerst Ministerpräsident werden\"",
+      "summary": "Vier Wochen nach der Wahl in Israel hat Ministerpräsident Netanjahu dem Oppositionspolitiker Eisenkot ein neues Angebot für eine Regierungsbildung gemacht. In einer möglichen gemeinsamen Einheitsregierung würde er im Zuge einer Rotation zun",
+      "url": "https://www.deutschlandfunk.de/netanjahu-bietet-eisenkot-wechselnde-regierungsfuehrung-an-eisenkot-koenne-zuerst-ministerpraesident-108.html",
       "source": "Deutschlandfunk",
-      "published": "2026-11-28T17:42:38Z"
+      "published": "2026-11-29T05:55:12Z"
     }
   ]
 }
