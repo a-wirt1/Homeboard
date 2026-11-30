@@ -1,14 +1,7 @@
 {
-  "updated_at": "2026-11-29T18:06:12.655899+00:00",
+  "updated_at": "2026-11-30T06:41:25.695072+00:00",
   "source": "Eventsimple, EventIndex, Evensos (when available)",
   "events": [
-    {
-      "title": "FOOD & LIFE",
-      "url": "https://www.messen.de/de/8447/muenchen/food-life/info",
-      "when": "Heute",
-      "venue": "Messe München",
-      "category": "ESSEN"
-    },
     {
       "title": "Weihnachtsdorf im Kaiserhof der Residenz",
       "url": "https://www.dasweihnachtsdorf.de/",
@@ -64,12 +57,19 @@
       "when": "Heute",
       "venue": "Marienplatz",
       "category": "MARKT"
+    },
+    {
+      "title": "Tollwood Winterfestival 2026",
+      "url": "https://www.tollwood.de",
+      "when": "Heute",
+      "venue": "Theresienwiese",
+      "category": "FESTIVAL"
     }
   ],
   "source_stats": {
     "Eventsimple": {
-      "raw": 21,
-      "eligible": 21,
+      "raw": 17,
+      "eligible": 17,
       "status": "ok"
     },
     "EventIndex": {
