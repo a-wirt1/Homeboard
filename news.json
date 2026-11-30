@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T13:33:48Z",
+  "updated_at": "2026-11-30T18:15:19Z",
   "method": "Automatische Auswahl aus RSS-Feeds nach Aktualität, Themengewichtung und Quellenübereinstimmung; keine redaktionelle Rangliste.",
   "stories": [
     {
@@ -7,21 +7,21 @@
       "summary": "\"Linke Positionen werden es schwieriger haben\": Politikwissenschaftlerin Hartlapp erklärt, welche Folgen der Wahlsieg des rechten Lagers in Spanien für die EU-Politik haben dürfte.",
       "url": "https://www.zdfheute.de/politik/ausland/spanien-wahl-rechtes-lager-folgen-eu-hartlapp-100.html",
       "source": "ZDFheute",
-      "published": "2026-11-30T12:07:00Z"
+      "published": "2026-11-30T14:02:00Z"
     },
     {
-      "title": "Hinweis auf Gefährdungslage: Polizei schließt Weihnachtsmarkt in Trier",
-      "summary": "Der Weihnachtsmarkt in Trier ist geräumt worden. Die Polizei empfiehlt, die Innenstadt und größere Menschenansammlungen vorerst zu meiden. Es gebe Hinweise auf eine Gefährdungslage.",
-      "url": "https://www.tagesschau.de/inland/gesellschaft/polizeieinsatz-trier-weihnachtsmarkt-100.html",
-      "source": "tagesschau",
-      "published": "2026-11-30T13:25:05Z"
-    },
-    {
-      "title": "Parlamentswahl - Rechtsruck in Spanien: PP und Vox erringen absolute Mehrheit",
-      "summary": "Spanien steht vor einem Regierungswechsel. Bei der Parlamentswahl hat das rechte Lager die absolute Mehrheit geholt. Die konservative Volkspartei PP wurde trotz Verlusten stärkste Kraft und könnte zusammen mit der rechtsnationalen Vox-Parte",
-      "url": "https://www.deutschlandfunk.de/rechtsruck-in-spanien-pp-und-vox-erringen-absolute-mehrheit-100.html",
+      "title": "Stockholm - Kristersson wird erneut Regierungschef in Schweden",
+      "summary": "In Schweden ist der konservative Ministerpräsident Kristersson für eine zweite Amtszeit gewählt worden. Eine Mehrheit im Parlament in Stockholm stimmte für den 62-Jährigen.",
+      "url": "https://www.deutschlandfunk.de/kristersson-wird-erneut-regierungschef-in-schweden-102.html",
       "source": "Deutschlandfunk",
-      "published": "2026-11-30T13:22:33Z"
+      "published": "2026-11-30T17:40:53Z"
+    },
+    {
+      "title": "Corona-Schutzimpfung - Bundesgerichtshof: Bund haftet für Impfschäden nach Fehler bei Corona-Impfung",
+      "summary": "Für Impfschäden aufgrund eines ärztlichen Behandlungsfehlers bei Corona-Impfungen haftet grundsätzlich der Bund - nicht die Bundesländer.",
+      "url": "https://www.deutschlandfunk.de/bundesgerichtshof-bund-haftet-fuer-impfschaeden-nach-fehler-bei-corona-impfung-102.html",
+      "source": "Deutschlandfunk",
+      "published": "2026-11-30T17:40:53Z"
     }
   ]
 }
