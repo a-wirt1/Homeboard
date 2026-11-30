@@ -1,27 +1,27 @@
 {
-  "updated_at": "2026-11-29T17:55:31Z",
+  "updated_at": "2026-11-30T06:30:28Z",
   "method": "Automatische Auswahl aus RSS-Feeds nach Aktualität, Themengewichtung und Quellenübereinstimmung; keine redaktionelle Rangliste.",
   "stories": [
     {
-      "title": "Israel - Gespräch zur Regierungsbildung von Eisenkot mit Netanjahu endet ohne Einigung",
-      "summary": "In Israel hat der Oppositions-Politiker Eisenkot im Gespräch mit Ministerpräsident Netanjahu über eine Regierungsbildung keine Einigung erzielt. Israelische Medien melden, das Treffen sei abgebrochen worden. Es seien auch keine weiteren Zus",
-      "url": "https://www.deutschlandfunk.de/gespraech-zur-regierungsbildung-von-eisenkot-mit-netanjahu-endet-ohne-einigung-100.html",
-      "source": "Deutschlandfunk",
-      "published": "2026-11-29T17:38:14Z"
+      "title": "Rechtes Lager gewinnt bei Parlamentswahl in Spanien",
+      "summary": "Nach Auszählung fast aller Stimmen liegt die konservative Volkspartei bei der vorgezogenen Parlamentswahl in Spanien klar vorne. Ministerpräsident Sánchez von der Sozialistischen Arbeiterpartei hat seine Niederlage bereits eingeräumt.",
+      "url": "https://www.tagesschau.de/ausland/europa/eilmeldung-sanchez-wahlniederlage-parlamentswahl-spanien-100.html",
+      "source": "tagesschau",
+      "published": "2026-11-30T06:28:49Z"
     },
     {
-      "title": "Bern - Schweizer stimmen per Volksabstimmung für Lockerung bei Waffenexporten und für weitreichendes Böllerverbot",
-      "summary": "In der Schweiz hat die Bevölkerung die gelockerten Exportbestimmungen für Rüstungsgüter bestätigt. Das Schweizer Fernsehen SRF meldet eine Zustimmung von 54 Prozent.",
-      "url": "https://www.deutschlandfunk.de/schweizer-stimmen-per-volksabstimmung-fuer-lockerung-bei-waffenexporten-und-fuer-weitreichendes-boel-100.html",
+      "title": "Nahost - Israel billigt begrenzten Einsatz internationaler Truppen im Gazastreifen",
+      "summary": "Das israelische Kabinett hat einen ersten Testeinsatz der Internationalen Stabilisierungstruppe im Gazastreifen gebilligt.",
+      "url": "https://www.deutschlandfunk.de/israel-billigt-begrenzten-einsatz-internationaler-truppen-im-gazastreifen-100.html",
       "source": "Deutschlandfunk",
-      "published": "2026-11-29T17:38:14Z"
+      "published": "2026-11-30T06:04:40Z"
     },
     {
-      "title": "Frankfurt - Schuster bleibt Präsident des Zentralrats der Juden",
-      "summary": "Der Präsident des Zentralrats der Juden in Deutschland, Schuster, ist für eine vierte Amtszeit gewählt worden.",
-      "url": "https://www.deutschlandfunk.de/schuster-bleibt-praesident-des-zentralrats-der-juden-106.html",
-      "source": "Deutschlandfunk",
-      "published": "2026-11-29T17:38:14Z"
+      "title": "Lanz+Precht: Wie könnte der Krieg in der Ukraine enden?",
+      "summary": "In der neuesten Podcast-Folge skizzieren Markus Lanz und Richard David Precht zwei mögliche Szenarien für einen Frieden in der Ukraine. Welchen Preis hat dieser Frieden?",
+      "url": "https://www.zdfheute.de/video/lup-szenarien-frieden-ukraine-100.html",
+      "source": "ZDFheute",
+      "published": "2026-11-30T05:23:00Z"
     }
   ]
 }
