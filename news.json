@@ -1,27 +1,27 @@
 {
-  "updated_at": "2026-11-30T09:39:13Z",
+  "updated_at": "2026-11-30T13:33:48Z",
   "method": "Automatische Auswahl aus RSS-Feeds nach Aktualität, Themengewichtung und Quellenübereinstimmung; keine redaktionelle Rangliste.",
   "stories": [
+    {
+      "title": "Wie verändert die Wahl in Spanien die EU-Politik?",
+      "summary": "\"Linke Positionen werden es schwieriger haben\": Politikwissenschaftlerin Hartlapp erklärt, welche Folgen der Wahlsieg des rechten Lagers in Spanien für die EU-Politik haben dürfte.",
+      "url": "https://www.zdfheute.de/politik/ausland/spanien-wahl-rechtes-lager-folgen-eu-hartlapp-100.html",
+      "source": "ZDFheute",
+      "published": "2026-11-30T12:07:00Z"
+    },
+    {
+      "title": "Hinweis auf Gefährdungslage: Polizei schließt Weihnachtsmarkt in Trier",
+      "summary": "Der Weihnachtsmarkt in Trier ist geräumt worden. Die Polizei empfiehlt, die Innenstadt und größere Menschenansammlungen vorerst zu meiden. Es gebe Hinweise auf eine Gefährdungslage.",
+      "url": "https://www.tagesschau.de/inland/gesellschaft/polizeieinsatz-trier-weihnachtsmarkt-100.html",
+      "source": "tagesschau",
+      "published": "2026-11-30T13:25:05Z"
+    },
     {
       "title": "Parlamentswahl - Rechtsruck in Spanien: PP und Vox erringen absolute Mehrheit",
       "summary": "Spanien steht vor einem Regierungswechsel. Bei der Parlamentswahl hat das rechte Lager die absolute Mehrheit geholt. Die konservative Volkspartei PP wurde trotz Verlusten stärkste Kraft und könnte zusammen mit der rechtsnationalen Vox-Parte",
       "url": "https://www.deutschlandfunk.de/rechtsruck-in-spanien-pp-und-vox-erringen-absolute-mehrheit-100.html",
       "source": "Deutschlandfunk",
-      "published": "2026-11-30T09:17:08Z"
-    },
-    {
-      "title": "Lanz+Precht: Wie könnte der Krieg in der Ukraine enden?",
-      "summary": "In der neuesten Podcast-Folge skizzieren Markus Lanz und Richard David Precht zwei mögliche Szenarien für einen Frieden in der Ukraine. Welchen Preis hat dieser Frieden?",
-      "url": "https://www.zdfheute.de/video/lup-szenarien-frieden-ukraine-100.html",
-      "source": "ZDFheute",
-      "published": "2026-11-30T05:23:00Z"
-    },
-    {
-      "title": "Kanzler Merz in Rom: Nach Papstaudienz folgt Treffen mit Meloni",
-      "summary": "Nach Helmut Kohl vor fast 30 Jahren wird heute mit Friedrich Merz wieder ein katholischer Bundeskanzler zu einer Privataudienz im Vatikan empfangen. Später trifft Merz dann Italiens Regierungschefin Meloni.",
-      "url": "https://www.tagesschau.de/ausland/europa/merz-papstaudienz-leo-100.html",
-      "source": "tagesschau",
-      "published": "2026-11-30T07:51:29Z"
+      "published": "2026-11-30T13:22:33Z"
     }
   ]
 }
