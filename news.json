@@ -1,27 +1,27 @@
 {
-  "updated_at": "2026-12-01T07:28:39Z",
+  "updated_at": "2026-12-01T10:45:34Z",
   "method": "Automatische Auswahl aus RSS-Feeds nach Aktualität, Themengewichtung und Quellenübereinstimmung; keine redaktionelle Rangliste.",
   "stories": [
+    {
+      "title": "Autobranche - Medienbericht: Ford beendet Fahrzeugproduktion in Deutschland bis Mitte 2028",
+      "summary": "Der Autobauer Ford stellt seine Fahrzeugproduktion am Standort Köln Berichten zufolge bis Mitte 2028 ein.",
+      "url": "https://www.deutschlandfunk.de/medienbericht-ford-beendet-fahrzeugproduktion-in-deutschland-bis-mitte-100.html",
+      "source": "Deutschlandfunk",
+      "published": "2026-12-01T10:37:09Z"
+    },
     {
       "title": "Nach Angriff auf Drohnenfabrik - Estland schließt letzten Grenzübergang nach Russland",
       "summary": "Estland hat wie angekündigt seine letzten Grenzübergänge für Fußgänger und den Straßenverkehr nach Russland gesperrt.",
       "url": "https://www.deutschlandfunk.de/estland-schliesst-letzten-grenzuebergang-nach-russland-110.html",
       "source": "Deutschlandfunk",
-      "published": "2026-12-01T07:18:58Z"
+      "published": "2026-12-01T10:37:09Z"
     },
     {
       "title": "Treffen in Peking - Nordkoreas Machthaber Kim Jong Un zu erstem Staatsbesuch in China eingetroffen",
       "summary": "Der nordkoreanische Machthaber Kim Jong Un ist zu seinem ersten Staatsbesuch in China eingetroffen. Er reiste in einem gepanzerten Zug nach Peking, wie chinesische Staatsmedien berichten. Kims vorherige Aufenthalte in China waren lediglich ",
       "url": "https://www.deutschlandfunk.de/nordkoreas-machthaber-kim-jong-un-zu-erstem-staatsbesuch-in-china-eingetroffen-102.html",
       "source": "Deutschlandfunk",
-      "published": "2026-12-01T07:18:58Z"
-    },
-    {
-      "title": "Wirtschaft - Koalition einigt sich bei EEG-Novelle und Netzpaket",
-      "summary": "Die beiden stellvertretenden Fraktionsvorsitzenden von Union und SPD, Müller und Zorn, haben eine Einigung auf Reformen in der Energiepolitik bekanntgegeben. Das geht aus einem gemeinsamen Schreiben der beiden hervor.",
-      "url": "https://www.deutschlandfunk.de/koalition-einigt-sich-bei-eeg-novelle-und-netzpaket-110.html",
-      "source": "Deutschlandfunk",
-      "published": "2026-12-01T07:18:58Z"
+      "published": "2026-12-01T10:37:09Z"
     }
   ]
 }
