@@ -1,27 +1,27 @@
 {
-  "updated_at": "2026-12-01T10:45:34Z",
+  "updated_at": "2026-12-01T14:18:22Z",
   "method": "Automatische Auswahl aus RSS-Feeds nach Aktualität, Themengewichtung und Quellenübereinstimmung; keine redaktionelle Rangliste.",
   "stories": [
     {
-      "title": "Autobranche - Medienbericht: Ford beendet Fahrzeugproduktion in Deutschland bis Mitte 2028",
-      "summary": "Der Autobauer Ford stellt seine Fahrzeugproduktion am Standort Köln Berichten zufolge bis Mitte 2028 ein.",
-      "url": "https://www.deutschlandfunk.de/medienbericht-ford-beendet-fahrzeugproduktion-in-deutschland-bis-mitte-100.html",
-      "source": "Deutschlandfunk",
-      "published": "2026-12-01T10:37:09Z"
+      "title": "Krieg gegen die Ukraine: Russland greift massiv Brücken an",
+      "summary": "Russland hat erneut mehrere ukrainische Städte angegriffen. Es gibt Tote und Verletzte. Ziele der Attacken waren vor allem Brücken und die Infrastruktur. Die Hauptstadt Kiew war wegen Brückensperrungen komplett geteilt.",
+      "url": "https://www.tagesschau.de/ausland/europa/ukraine-angriff-kiew-108.html",
+      "source": "tagesschau",
+      "published": "2026-12-01T13:14:35Z"
     },
     {
-      "title": "Nach Angriff auf Drohnenfabrik - Estland schließt letzten Grenzübergang nach Russland",
-      "summary": "Estland hat wie angekündigt seine letzten Grenzübergänge für Fußgänger und den Straßenverkehr nach Russland gesperrt.",
-      "url": "https://www.deutschlandfunk.de/estland-schliesst-letzten-grenzuebergang-nach-russland-110.html",
+      "title": "Köln - Ford beendet Fahrzeugproduktion in Deutschland - 2.300 Jobs fallen weg - Widerstand bei IG Metall",
+      "summary": "Der US-Autobauer Ford stellt nach rund einem Jahrhundert die Fahrzeugproduktion ‌in Deutschland ein. Rund 2.300 Arbeitsplätze werden mit dem Ende des Standorts Köln gestrichen, wie das Unternehmen ⁠mitteilte.",
+      "url": "https://www.deutschlandfunk.de/ford-beendet-fahrzeugproduktion-in-deutschland-2-300-jobs-fallen-weg-widerstand-bei-ig-metall-100.html",
       "source": "Deutschlandfunk",
-      "published": "2026-12-01T10:37:09Z"
+      "published": "2026-12-01T14:04:28Z"
     },
     {
-      "title": "Treffen in Peking - Nordkoreas Machthaber Kim Jong Un zu erstem Staatsbesuch in China eingetroffen",
-      "summary": "Der nordkoreanische Machthaber Kim Jong Un ist zu seinem ersten Staatsbesuch in China eingetroffen. Er reiste in einem gepanzerten Zug nach Peking, wie chinesische Staatsmedien berichten. Kims vorherige Aufenthalte in China waren lediglich ",
-      "url": "https://www.deutschlandfunk.de/nordkoreas-machthaber-kim-jong-un-zu-erstem-staatsbesuch-in-china-eingetroffen-102.html",
+      "title": "Ukraine-Krieg - Mindestens fünf Tote nach russischen Angriffen auf Kiew",
+      "summary": "Nach russischen Angriffen auf die ukrainische Hauptstadt Kiew ist die Zahl der Toten auf mindestens fünf gestiegen.",
+      "url": "https://www.deutschlandfunk.de/mindestens-fuenf-tote-nach-russischen-angriffen-auf-kiew-100.html",
       "source": "Deutschlandfunk",
-      "published": "2026-12-01T10:37:09Z"
+      "published": "2026-12-01T14:04:28Z"
     }
   ]
 }
