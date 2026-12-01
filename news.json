@@ -1,27 +1,27 @@
 {
-  "updated_at": "2026-12-01T14:18:22Z",
+  "updated_at": "2026-12-01T19:00:15Z",
   "method": "Automatische Auswahl aus RSS-Feeds nach Aktualität, Themengewichtung und Quellenübereinstimmung; keine redaktionelle Rangliste.",
   "stories": [
     {
       "title": "Krieg gegen die Ukraine: Russland greift massiv Brücken an",
-      "summary": "Russland hat erneut mehrere ukrainische Städte angegriffen. Es gibt Tote und Verletzte. Ziele der Attacken waren vor allem Brücken und die Infrastruktur. Die Hauptstadt Kiew war wegen Brückensperrungen komplett geteilt.",
+      "summary": "Russland hat erneut mehrere ukrainische Städte angegriffen. Es gibt Tote und Verletzte, Krankenhäuser mussten auf Notbetrieb umstellen. Die Hauptstadt Kiew war wegen Brückensperrungen vorübergehend geteilt.",
       "url": "https://www.tagesschau.de/ausland/europa/ukraine-angriff-kiew-108.html",
       "source": "tagesschau",
-      "published": "2026-12-01T13:14:35Z"
+      "published": "2026-12-01T16:35:37Z"
     },
     {
       "title": "Köln - Ford beendet Fahrzeugproduktion in Deutschland - 2.300 Jobs fallen weg - Widerstand bei IG Metall",
       "summary": "Der US-Autobauer Ford stellt nach rund einem Jahrhundert die Fahrzeugproduktion ‌in Deutschland ein. Rund 2.300 Arbeitsplätze werden mit dem Ende des Standorts Köln gestrichen, wie das Unternehmen ⁠mitteilte.",
       "url": "https://www.deutschlandfunk.de/ford-beendet-fahrzeugproduktion-in-deutschland-2-300-jobs-fallen-weg-widerstand-bei-ig-metall-100.html",
       "source": "Deutschlandfunk",
-      "published": "2026-12-01T14:04:28Z"
+      "published": "2026-12-01T18:56:32Z"
     },
     {
-      "title": "Ukraine-Krieg - Mindestens fünf Tote nach russischen Angriffen auf Kiew",
-      "summary": "Nach russischen Angriffen auf die ukrainische Hauptstadt Kiew ist die Zahl der Toten auf mindestens fünf gestiegen.",
-      "url": "https://www.deutschlandfunk.de/mindestens-fuenf-tote-nach-russischen-angriffen-auf-kiew-100.html",
+      "title": "Autohersteller - Ford-Aus in Köln: Kardinal Woelki fordert Perspektiven für Beschäftigte",
+      "summary": "Der Kölner Erzbischof, Kardinal Woelki, hat die Verantwortlichen beim Autohersteller Ford aufgefordert, mit dem Betriebsrat und den Gewerkschaften eine berufliche Perspektive für die Beschäftigten zu entwickeln.",
+      "url": "https://www.deutschlandfunk.de/ford-aus-in-koeln-kardinal-woelki-fordert-perspektiven-fuer-beschaeftigte-100.html",
       "source": "Deutschlandfunk",
-      "published": "2026-12-01T14:04:28Z"
+      "published": "2026-12-01T18:56:32Z"
     }
   ]
 }
