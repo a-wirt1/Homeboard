@@ -1,27 +1,27 @@
 {
-  "updated_at": "2026-12-02T14:24:54Z",
+  "updated_at": "2026-12-02T19:13:00Z",
   "method": "Automatische Auswahl aus RSS-Feeds nach Aktualität, Themengewichtung und Quellenübereinstimmung; keine redaktionelle Rangliste.",
   "stories": [
+    {
+      "title": "Ukrainekrieg - Russische Drohne stürzt nahe der deutschen Botschaft in Kiew ab",
+      "summary": "Bei Luftangriffen auf die ukrainische Hauptstadt Kiew hat offenbar eine russische Drohne Teile der deutschen Botschaft beschädigt. Das Flugobjekt schlug in der Nähe des Botschaftsgebäudes ein.",
+      "url": "https://www.deutschlandfunk.de/russische-drohne-stuerzt-nahe-der-deutschen-botschaft-in-kiew-ab-100.html",
+      "source": "Deutschlandfunk",
+      "published": "2026-12-02T19:06:04Z"
+    },
     {
       "title": "\"Orakel von Omaha\" - \"Wir haben eine Legende verloren\": US-Investor Warren Buffett im Alter von 96 Jahren gestorben",
       "summary": "Schon zu Lebzeiten bekam er das Prädikat einer Legende: Der US-amerikanische Investor und Milliardär Warren Buffett ist im Alter von 96 Jahren gestorben. Das gab seine Investmentfirma \"Berkshire Hathaway\" bekannt. Buffett war einer der beka",
       "url": "https://www.deutschlandfunk.de/wir-haben-eine-legende-verloren-us-investor-warren-buffett-im-alter-von-96-jahren-gestorben-100.html",
       "source": "Deutschlandfunk",
-      "published": "2026-12-02T14:14:16Z"
+      "published": "2026-12-02T19:06:04Z"
     },
     {
-      "title": "Pentagon: China hat neue Waffe im Weltraum getestet",
-      "summary": "China soll ein neues Waffensystem im All getestet haben. Die USA sehen darin eine Bedrohung ihrer Sicherheit und warnen vor einer zunehmenden Militarisierung des Weltraums.",
-      "url": "https://www.zdfheute.de/politik/ausland/china-weltraum-waffe-test-100.html",
-      "source": "ZDFheute",
-      "published": "2026-12-02T11:40:00Z"
-    },
-    {
-      "title": "Krieg in der Ukraine: Künstliche Befruchtung mit Spermien Gefallener",
-      "summary": "Immer mehr ukrainische Soldaten lassen ihre Spermien einfrieren - für den Fall, dass sie an der Front sterben sollten. Doch die Entscheidung für eine Schwangerschaft kommt mit Risiken, vor allem für das Kind. Von Florian Kellermann.",
-      "url": "https://www.tagesschau.de/ausland/europa/ukraine-gefallene-kuenstliche-befruchtung-100.html",
-      "source": "tagesschau",
-      "published": "2026-12-02T05:13:26Z"
+      "title": "Brüssel - NATO-Außenminister äußern Besorgnis wegen Entwicklung des Ukraine-Krieges",
+      "summary": "Die NATO-Außenminister haben bei ihren Beratungen über den Ukraine-Krieg besorgt auf die Zunahme an Luftraumverletzungen und Sabotageakten im Bündnisgebiet reagiert. US-Außenminister Rubio warnte in Brüssel vor einer Ausbreitung des Krieges",
+      "url": "https://www.deutschlandfunk.de/nato-aussenminister-aeussern-besorgnis-wegen-entwicklung-des-ukraine-krieges-102.html",
+      "source": "Deutschlandfunk",
+      "published": "2026-12-02T19:06:04Z"
     }
   ]
 }
