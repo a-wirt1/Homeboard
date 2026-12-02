@@ -1,7 +1,14 @@
 {
-  "updated_at": "2026-12-01T19:00:15Z",
+  "updated_at": "2026-12-02T07:30:55Z",
   "method": "Automatische Auswahl aus RSS-Feeds nach Aktualität, Themengewichtung und Quellenübereinstimmung; keine redaktionelle Rangliste.",
   "stories": [
+    {
+      "title": "\"Orakel von Omaha\" - \"Wir haben eine Legende verloren\": US-Investor Warren Buffett im Alter von 96 Jahren gestorben",
+      "summary": "Schon zu Lebzeiten bekam er das Prädikat einer Legende: Der US-amerikanische Investor und Milliardär Warren Buffett ist im Alter von 96 Jahren gestorben. Das gab seine Investmentfirma \"Berkshire Hathaway\" bekannt. Buffett war einer der beka",
+      "url": "https://www.deutschlandfunk.de/wir-haben-eine-legende-verloren-us-investor-warren-buffett-im-alter-von-96-jahren-gestorben-100.html",
+      "source": "Deutschlandfunk",
+      "published": "2026-12-02T07:21:17Z"
+    },
     {
       "title": "Krieg gegen die Ukraine: Russland greift massiv Brücken an",
       "summary": "Russland hat erneut mehrere ukrainische Städte angegriffen. Es gibt Tote und Verletzte, Krankenhäuser mussten auf Notbetrieb umstellen. Die Hauptstadt Kiew war wegen Brückensperrungen vorübergehend geteilt.",
@@ -10,18 +17,11 @@
       "published": "2026-12-01T16:35:37Z"
     },
     {
-      "title": "Köln - Ford beendet Fahrzeugproduktion in Deutschland - 2.300 Jobs fallen weg - Widerstand bei IG Metall",
-      "summary": "Der US-Autobauer Ford stellt nach rund einem Jahrhundert die Fahrzeugproduktion ‌in Deutschland ein. Rund 2.300 Arbeitsplätze werden mit dem Ende des Standorts Köln gestrichen, wie das Unternehmen ⁠mitteilte.",
-      "url": "https://www.deutschlandfunk.de/ford-beendet-fahrzeugproduktion-in-deutschland-2-300-jobs-fallen-weg-widerstand-bei-ig-metall-100.html",
-      "source": "Deutschlandfunk",
-      "published": "2026-12-01T18:56:32Z"
-    },
-    {
-      "title": "Autohersteller - Ford-Aus in Köln: Kardinal Woelki fordert Perspektiven für Beschäftigte",
-      "summary": "Der Kölner Erzbischof, Kardinal Woelki, hat die Verantwortlichen beim Autohersteller Ford aufgefordert, mit dem Betriebsrat und den Gewerkschaften eine berufliche Perspektive für die Beschäftigten zu entwickeln.",
-      "url": "https://www.deutschlandfunk.de/ford-aus-in-koeln-kardinal-woelki-fordert-perspektiven-fuer-beschaeftigte-100.html",
-      "source": "Deutschlandfunk",
-      "published": "2026-12-01T18:56:32Z"
+      "title": "Krieg in der Ukraine: Künstliche Befruchtung mit Spermien Gefallener",
+      "summary": "Immer mehr ukrainische Soldaten lassen ihre Spermien einfrieren - für den Fall, dass sie an der Front sterben sollten. Doch die Entscheidung für eine Schwangerschaft kommt mit Risiken, vor allem für das Kind. Von Florian Kellermann.",
+      "url": "https://www.tagesschau.de/ausland/europa/ukraine-gefallene-kuenstliche-befruchtung-100.html",
+      "source": "tagesschau",
+      "published": "2026-12-02T05:13:26Z"
     }
   ]
 }
