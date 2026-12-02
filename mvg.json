@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T01:04:54.644969Z",
+  "updated_at": "2026-12-02T03:24:14.531511Z",
   "bus": [
     {
       "line": "154",
@@ -115,9 +115,9 @@
       "line": "U2",
       "direction": "Richtung Messestadt Ost",
       "destination": "Messestadt Ost",
-      "time": 1796181780000,
-      "realtime": false,
-      "delay": 0,
+      "time": 1796181720000,
+      "realtime": true,
+      "delay": -1,
       "cancelled": false
     },
     {
