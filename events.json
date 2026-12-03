@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T19:18:24.157725+00:00",
+  "updated_at": "2026-12-03T07:43:21.975186+00:00",
   "source": "Eventsimple, EventIndex, Evensos (when available)",
   "events": [
     {
@@ -59,17 +59,17 @@
       "category": "MARKT"
     },
     {
-      "title": "Tollwood Winterfestival 2026",
-      "url": "https://www.tollwood.de",
-      "when": "Heute",
-      "venue": "Theresienwiese",
-      "category": "FESTIVAL"
+      "title": "Japandult München",
+      "url": "https://con-finder.com/convention/japandult-muenchen-ab90b6d0-1950-4d80-a195-c39e848f2d4d",
+      "when": "Sun 13.12.",
+      "venue": "Alte Kongresshalle",
+      "category": "MARKT"
     }
   ],
   "source_stats": {
     "Eventsimple": {
-      "raw": 18,
-      "eligible": 18,
+      "raw": 20,
+      "eligible": 19,
       "status": "ok"
     },
     "EventIndex": {
