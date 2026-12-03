@@ -1,27 +1,27 @@
 {
-  "updated_at": "2026-12-03T10:51:31Z",
+  "updated_at": "2026-12-03T14:27:03Z",
   "method": "Automatische Auswahl aus RSS-Feeds nach Aktualität, Themengewichtung und Quellenübereinstimmung; keine redaktionelle Rangliste.",
   "stories": [
+    {
+      "title": "Gesetzliche Krankenversicherung - Linnemann plant \"Sieben-Tage-Garantie\" für Facharzttermine",
+      "summary": "Gesetzlich versicherte Patienten sollen nach dem Willen von Gesundheitsminister Linnemann bei besonders dringenden Anliegen einen Facharzttermin binnen sieben Tagen erhalten.",
+      "url": "https://www.deutschlandfunk.de/linnemann-plant-sieben-tage-garantie-fuer-facharzttermine-102.html",
+      "source": "Deutschlandfunk",
+      "published": "2026-12-03T14:15:11Z"
+    },
     {
       "title": "Beschädigung der Botschaft in Kiew - Bundesregierung bestellt russischen Botschafter ein",
       "summary": "Nach der Beschädigung der deutschen Botschaft in Kiew infolge eines russischen Drohnenangriffs hat das Auswärtige Amt den russischen Botschafter in Deutschland einbestellt.",
       "url": "https://www.deutschlandfunk.de/bundesregierung-bestellt-russischen-botschafter-ein-100.html",
       "source": "Deutschlandfunk",
-      "published": "2026-12-03T10:37:43Z"
+      "published": "2026-12-03T14:15:11Z"
     },
     {
-      "title": "Ukraine-Krieg - Deutsche Botschaft bei Kiew beschädigt - Merz verurteilt Angriffe",
-      "summary": "Bundeskanzler Merz hat die massiven russischen Angriffe auf die Ukraine und die Beschädigung der deutschen Botschaft in Kiew verurteilt.",
-      "url": "https://www.deutschlandfunk.de/deutsche-botschaft-bei-kiew-beschaedigt-merz-verurteilt-angriffe-100.html",
+      "title": "Gen Z - Kinder- und Jugendgipfel der Bundesregierung beginnt in Bonn",
+      "summary": "In Bonn beginnt heute der nationale Kinder- und Jugendgipfel der Bundesregierung.",
+      "url": "https://www.deutschlandfunk.de/kinder-und-jugendgipfel-der-bundesregierung-beginnt-in-bonn-100.html",
       "source": "Deutschlandfunk",
-      "published": "2026-12-03T10:37:43Z"
-    },
-    {
-      "title": "US-Gericht erlaubt Hinrichtung von Fort-Hood-Attentäter",
-      "summary": "Der verurteilte Attentäter von Fort Hood darf in Texas nun doch hingerichtet werden. Ein Berufungsgericht hob die Aussetzung einer unteren Instanz wegen rechtlicher Fehler auf.",
-      "url": "https://www.zdfheute.de/politik/ausland/militaerhinrichtung-texas-gericht-erlaubnis-100.html",
-      "source": "ZDFheute",
-      "published": "2026-12-03T01:05:00Z"
+      "published": "2026-12-03T14:15:11Z"
     }
   ]
 }
