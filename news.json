@@ -1,27 +1,27 @@
 {
-  "updated_at": "2026-12-03T14:27:03Z",
+  "updated_at": "2026-12-03T19:10:25Z",
   "method": "Automatische Auswahl aus RSS-Feeds nach Aktualität, Themengewichtung und Quellenübereinstimmung; keine redaktionelle Rangliste.",
   "stories": [
     {
-      "title": "Gesetzliche Krankenversicherung - Linnemann plant \"Sieben-Tage-Garantie\" für Facharzttermine",
-      "summary": "Gesetzlich versicherte Patienten sollen nach dem Willen von Gesundheitsminister Linnemann bei besonders dringenden Anliegen einen Facharzttermin binnen sieben Tagen erhalten.",
-      "url": "https://www.deutschlandfunk.de/linnemann-plant-sieben-tage-garantie-fuer-facharzttermine-102.html",
-      "source": "Deutschlandfunk",
-      "published": "2026-12-03T14:15:11Z"
+      "title": "Machtpoker in Sachsen-Anhalt: Hilft das BSW der AfD ins Amt?",
+      "summary": "Im heute journal-Podcast weist BSW-Landeschef Dittrich den Vorwurf zurück, der AfD zur Macht zu verhelfen - während SPD und Grüne nun eine Gegenkandidatin zu Siegmund aufstellen.",
+      "url": "https://www.zdfheute.de/politik/deutschland/machtprobe-sachsen-anhalt-bsw-afd-ministerpraesident-100.html",
+      "source": "ZDFheute",
+      "published": "2026-12-03T19:07:00Z"
     },
     {
-      "title": "Beschädigung der Botschaft in Kiew - Bundesregierung bestellt russischen Botschafter ein",
-      "summary": "Nach der Beschädigung der deutschen Botschaft in Kiew infolge eines russischen Drohnenangriffs hat das Auswärtige Amt den russischen Botschafter in Deutschland einbestellt.",
-      "url": "https://www.deutschlandfunk.de/bundesregierung-bestellt-russischen-botschafter-ein-100.html",
+      "title": "Gen Z - Kinder- und Jugendgipfel der Bundesregierung in Bonn eröffnet",
+      "summary": "In Bonn hat Bundesjugendministerin Prien den nationalen Kinder- und Jugendgipfel der Regierung eröffnet.",
+      "url": "https://www.deutschlandfunk.de/kinder-und-jugendgipfel-der-bundesregierung-in-bonn-eroeffnet-100.html",
       "source": "Deutschlandfunk",
-      "published": "2026-12-03T14:15:11Z"
+      "published": "2026-12-03T18:28:07Z"
     },
     {
-      "title": "Gen Z - Kinder- und Jugendgipfel der Bundesregierung beginnt in Bonn",
-      "summary": "In Bonn beginnt heute der nationale Kinder- und Jugendgipfel der Bundesregierung.",
-      "url": "https://www.deutschlandfunk.de/kinder-und-jugendgipfel-der-bundesregierung-beginnt-in-bonn-100.html",
-      "source": "Deutschlandfunk",
-      "published": "2026-12-03T14:15:11Z"
+      "title": "Nvidia-Chef Huang geht von Chips-Schmuggel nach China aus",
+      "summary": "Nvidia-Chef Huang hat sich bei einer Anhörung im US-Senat öffentlich zur Spionageaffäre geäußert. Er räumte dabei ein, dass Chips seines Konzerns nach China gelangt sein könnten.",
+      "url": "https://www.zdfheute.de/politik/ausland/huang-trump-nvidia-aussage-kongress-100.html",
+      "source": "ZDFheute",
+      "published": "2026-12-03T16:43:00Z"
     }
   ]
 }
