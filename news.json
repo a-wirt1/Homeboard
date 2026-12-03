@@ -1,27 +1,27 @@
 {
-  "updated_at": "2026-12-02T19:13:00Z",
+  "updated_at": "2026-12-03T07:35:27Z",
   "method": "Automatische Auswahl aus RSS-Feeds nach Aktualität, Themengewichtung und Quellenübereinstimmung; keine redaktionelle Rangliste.",
   "stories": [
     {
-      "title": "Ukrainekrieg - Russische Drohne stürzt nahe der deutschen Botschaft in Kiew ab",
-      "summary": "Bei Luftangriffen auf die ukrainische Hauptstadt Kiew hat offenbar eine russische Drohne Teile der deutschen Botschaft beschädigt. Das Flugobjekt schlug in der Nähe des Botschaftsgebäudes ein.",
-      "url": "https://www.deutschlandfunk.de/russische-drohne-stuerzt-nahe-der-deutschen-botschaft-in-kiew-ab-100.html",
+      "title": "Ukraine-Krieg - Deutsche Botschaft bei Kiew beschädigt - Merz verurteilt Angriffe",
+      "summary": "Bundeskanzler Merz hat die massiven russischen Angriffe auf die Ukraine und die Beschädigung der deutschen Botschaft in Kiew verurteilt.",
+      "url": "https://www.deutschlandfunk.de/deutsche-botschaft-bei-kiew-beschaedigt-merz-verurteilt-angriffe-100.html",
       "source": "Deutschlandfunk",
-      "published": "2026-12-02T19:06:04Z"
+      "published": "2026-12-03T07:21:59Z"
     },
     {
-      "title": "\"Orakel von Omaha\" - \"Wir haben eine Legende verloren\": US-Investor Warren Buffett im Alter von 96 Jahren gestorben",
-      "summary": "Schon zu Lebzeiten bekam er das Prädikat einer Legende: Der US-amerikanische Investor und Milliardär Warren Buffett ist im Alter von 96 Jahren gestorben. Das gab seine Investmentfirma \"Berkshire Hathaway\" bekannt. Buffett war einer der beka",
-      "url": "https://www.deutschlandfunk.de/wir-haben-eine-legende-verloren-us-investor-warren-buffett-im-alter-von-96-jahren-gestorben-100.html",
-      "source": "Deutschlandfunk",
-      "published": "2026-12-02T19:06:04Z"
+      "title": "US-Gericht erlaubt Hinrichtung von Fort-Hood-Attentäter",
+      "summary": "Der verurteilte Attentäter von Fort Hood darf in Texas nun doch hingerichtet werden. Ein Berufungsgericht hob die Aussetzung einer unteren Instanz wegen rechtlicher Fehler auf.",
+      "url": "https://www.zdfheute.de/politik/ausland/militaerhinrichtung-texas-gericht-erlaubnis-100.html",
+      "source": "ZDFheute",
+      "published": "2026-12-03T01:05:00Z"
     },
     {
-      "title": "Brüssel - NATO-Außenminister äußern Besorgnis wegen Entwicklung des Ukraine-Krieges",
-      "summary": "Die NATO-Außenminister haben bei ihren Beratungen über den Ukraine-Krieg besorgt auf die Zunahme an Luftraumverletzungen und Sabotageakten im Bündnisgebiet reagiert. US-Außenminister Rubio warnte in Brüssel vor einer Ausbreitung des Krieges",
-      "url": "https://www.deutschlandfunk.de/nato-aussenminister-aeussern-besorgnis-wegen-entwicklung-des-ukraine-krieges-102.html",
+      "title": "Medienbericht - Bundeskriminalamt warnt vor türkischer Mafia in Deutschland",
+      "summary": "Das Bundeskriminalamt warnt vor einer wachsenden Bedrohung durch die türkische Mafia in Deutschland.",
+      "url": "https://www.deutschlandfunk.de/bundeskriminalamt-warnt-vor-tuerkischer-mafia-in-deutschland-100.html",
       "source": "Deutschlandfunk",
-      "published": "2026-12-02T19:06:04Z"
+      "published": "2026-12-03T07:21:59Z"
     }
   ]
 }
