@@ -1,13 +1,20 @@
 {
-  "updated_at": "2026-12-03T07:35:27Z",
+  "updated_at": "2026-12-03T10:51:31Z",
   "method": "Automatische Auswahl aus RSS-Feeds nach Aktualität, Themengewichtung und Quellenübereinstimmung; keine redaktionelle Rangliste.",
   "stories": [
+    {
+      "title": "Beschädigung der Botschaft in Kiew - Bundesregierung bestellt russischen Botschafter ein",
+      "summary": "Nach der Beschädigung der deutschen Botschaft in Kiew infolge eines russischen Drohnenangriffs hat das Auswärtige Amt den russischen Botschafter in Deutschland einbestellt.",
+      "url": "https://www.deutschlandfunk.de/bundesregierung-bestellt-russischen-botschafter-ein-100.html",
+      "source": "Deutschlandfunk",
+      "published": "2026-12-03T10:37:43Z"
+    },
     {
       "title": "Ukraine-Krieg - Deutsche Botschaft bei Kiew beschädigt - Merz verurteilt Angriffe",
       "summary": "Bundeskanzler Merz hat die massiven russischen Angriffe auf die Ukraine und die Beschädigung der deutschen Botschaft in Kiew verurteilt.",
       "url": "https://www.deutschlandfunk.de/deutsche-botschaft-bei-kiew-beschaedigt-merz-verurteilt-angriffe-100.html",
       "source": "Deutschlandfunk",
-      "published": "2026-12-03T07:21:59Z"
+      "published": "2026-12-03T10:37:43Z"
     },
     {
       "title": "US-Gericht erlaubt Hinrichtung von Fort-Hood-Attentäter",
@@ -15,13 +22,6 @@
       "url": "https://www.zdfheute.de/politik/ausland/militaerhinrichtung-texas-gericht-erlaubnis-100.html",
       "source": "ZDFheute",
       "published": "2026-12-03T01:05:00Z"
-    },
-    {
-      "title": "Medienbericht - Bundeskriminalamt warnt vor türkischer Mafia in Deutschland",
-      "summary": "Das Bundeskriminalamt warnt vor einer wachsenden Bedrohung durch die türkische Mafia in Deutschland.",
-      "url": "https://www.deutschlandfunk.de/bundeskriminalamt-warnt-vor-tuerkischer-mafia-in-deutschland-100.html",
-      "source": "Deutschlandfunk",
-      "published": "2026-12-03T07:21:59Z"
     }
   ]
 }
