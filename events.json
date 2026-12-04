@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T19:16:50.750114+00:00",
+  "updated_at": "2026-12-04T06:25:13.730072+00:00",
   "source": "Eventsimple, EventIndex, Evensos (when available)",
   "events": [
     {
@@ -68,7 +68,7 @@
   ],
   "source_stats": {
     "Eventsimple": {
-      "raw": 20,
+      "raw": 21,
       "eligible": 20,
       "status": "ok"
     },
