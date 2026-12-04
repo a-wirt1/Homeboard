@@ -1,27 +1,27 @@
 {
-  "updated_at": "2026-12-03T19:10:25Z",
+  "updated_at": "2026-12-04T06:13:48Z",
   "method": "Automatische Auswahl aus RSS-Feeds nach Aktualität, Themengewichtung und Quellenübereinstimmung; keine redaktionelle Rangliste.",
   "stories": [
     {
-      "title": "Machtpoker in Sachsen-Anhalt: Hilft das BSW der AfD ins Amt?",
-      "summary": "Im heute journal-Podcast weist BSW-Landeschef Dittrich den Vorwurf zurück, der AfD zur Macht zu verhelfen - während SPD und Grüne nun eine Gegenkandidatin zu Siegmund aufstellen.",
-      "url": "https://www.zdfheute.de/politik/deutschland/machtprobe-sachsen-anhalt-bsw-afd-ministerpraesident-100.html",
-      "source": "ZDFheute",
-      "published": "2026-12-03T19:07:00Z"
-    },
-    {
-      "title": "Gen Z - Kinder- und Jugendgipfel der Bundesregierung in Bonn eröffnet",
-      "summary": "In Bonn hat Bundesjugendministerin Prien den nationalen Kinder- und Jugendgipfel der Regierung eröffnet.",
-      "url": "https://www.deutschlandfunk.de/kinder-und-jugendgipfel-der-bundesregierung-in-bonn-eroeffnet-100.html",
+      "title": "Washington - Ukraine-Krieg: USA beraten mit Vertretern aus Berlin, London und Paris",
+      "summary": "Vertreter der USA, Deutschlands, Großbritanniens und Frankreichs haben in Washington über ein Ende des Ukraine-Krieges beraten. Der US-Sondergesandte Witkoff teilte auf der Plattform X mit, der Austausch mit den nationalen Sicherheitsberate",
+      "url": "https://www.deutschlandfunk.de/ukraine-krieg-usa-beraten-mit-vertretern-aus-berlin-london-und-paris-102.html",
       "source": "Deutschlandfunk",
-      "published": "2026-12-03T18:28:07Z"
+      "published": "2026-12-04T05:40:08Z"
     },
     {
-      "title": "Nvidia-Chef Huang geht von Chips-Schmuggel nach China aus",
-      "summary": "Nvidia-Chef Huang hat sich bei einer Anhörung im US-Senat öffentlich zur Spionageaffäre geäußert. Er räumte dabei ein, dass Chips seines Konzerns nach China gelangt sein könnten.",
-      "url": "https://www.zdfheute.de/politik/ausland/huang-trump-nvidia-aussage-kongress-100.html",
+      "title": "Drohneneinschlag bei deutscher Botschaft - Wadephul: Russland nimmt bei Angriffen Schäden an ausländischen Botschaften bewusst in Kauf",
+      "summary": "Nach dem Einschlag einer Drohne nahe der deutschen Botschaft in Kiew hat Außenminister Wadephul Russland vorgeworfen, bei seinen Angriffen Schäden an ausländischen Vertretungen bewusst in Kauf zu nehmen.",
+      "url": "https://www.deutschlandfunk.de/wadephul-russland-nimmt-bei-angriffen-schaeden-an-auslaendischen-botschaften-bewusst-in-kauf-110.html",
+      "source": "Deutschlandfunk",
+      "published": "2026-12-04T05:40:08Z"
+    },
+    {
+      "title": "Russell Brand legt Berufung gegen Urteil und Haftstrafe ein",
+      "summary": "Der frühere britische Comedian wurde wegen Vergewaltigung und sexueller Nötigung zu mehr als zehn Jahren Haft verurteilt. Er bestreitet die Vorwürfe und legt Berufung ein.",
+      "url": "https://www.zdfheute.de/panorama/prominente/russell-brand-berufung-urteil-haftstrafe-100.html",
       "source": "ZDFheute",
-      "published": "2026-12-03T16:43:00Z"
+      "published": "2026-12-04T02:20:00Z"
     }
   ]
 }
