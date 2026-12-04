@@ -1,11 +1,20 @@
 {
-  "updated_at": "2026-12-04T13:57:49.230352Z",
+  "updated_at": "2026-12-04T14:59:42.932655Z",
   "bus": [
     {
       "line": "153",
       "direction": "Richtung Odeonsplatz",
       "destination": "Odeonsplatz",
-      "time": 1796392680000,
+      "time": 1796396340000,
+      "realtime": true,
+      "delay": 1,
+      "cancelled": false
+    },
+    {
+      "line": "154",
+      "direction": "Richtung Westerlandanger",
+      "destination": "Westerlandanger",
+      "time": 1796396520000,
       "realtime": false,
       "delay": 0,
       "cancelled": false
@@ -14,7 +23,7 @@
       "line": "154",
       "direction": "Richtung Westerlandanger",
       "destination": "Westerlandanger",
-      "time": 1796392920000,
+      "time": 1796397120000,
       "realtime": false,
       "delay": 0,
       "cancelled": false
@@ -23,16 +32,7 @@
       "line": "153",
       "direction": "Richtung Odeonsplatz",
       "destination": "Odeonsplatz",
-      "time": 1796393280000,
-      "realtime": false,
-      "delay": 0,
-      "cancelled": false
-    },
-    {
-      "line": "154",
-      "direction": "Richtung Westerlandanger",
-      "destination": "Westerlandanger",
-      "time": 1796393520000,
+      "time": 1796397300000,
       "realtime": false,
       "delay": 0,
       "cancelled": false
@@ -41,7 +41,16 @@
       "line": "153",
       "direction": "Richtung Odeonsplatz",
       "destination": "Odeonsplatz",
-      "time": 1796393880000,
+      "time": 1796397420000,
+      "realtime": true,
+      "delay": 12,
+      "cancelled": false
+    },
+    {
+      "line": "153",
+      "direction": "Richtung Odeonsplatz",
+      "destination": "Odeonsplatz",
+      "time": 1796397480000,
       "realtime": false,
       "delay": 0,
       "cancelled": false
@@ -50,7 +59,7 @@
       "line": "154",
       "direction": "Richtung Westerlandanger",
       "destination": "Westerlandanger",
-      "time": 1796394120000,
+      "time": 1796397720000,
       "realtime": false,
       "delay": 0,
       "cancelled": false
@@ -59,7 +68,7 @@
       "line": "153",
       "direction": "Richtung Odeonsplatz",
       "destination": "Odeonsplatz",
-      "time": 1796394480000,
+      "time": 1796397900000,
       "realtime": false,
       "delay": 0,
       "cancelled": false
@@ -68,7 +77,7 @@
       "line": "154",
       "direction": "Richtung Westerlandanger",
       "destination": "Westerlandanger",
-      "time": 1796394720000,
+      "time": 1796398320000,
       "realtime": false,
       "delay": 0,
       "cancelled": false
@@ -77,34 +86,16 @@
       "line": "153",
       "direction": "Richtung Odeonsplatz",
       "destination": "Odeonsplatz",
-      "time": 1796395080000,
-      "realtime": false,
-      "delay": 0,
+      "time": 1796398380000,
+      "realtime": true,
+      "delay": 25,
       "cancelled": false
     },
     {
       "line": "154",
       "direction": "Richtung Westerlandanger",
       "destination": "Westerlandanger",
-      "time": 1796395320000,
-      "realtime": false,
-      "delay": 0,
-      "cancelled": false
-    },
-    {
-      "line": "153",
-      "direction": "Richtung Odeonsplatz",
-      "destination": "Odeonsplatz",
-      "time": 1796395680000,
-      "realtime": false,
-      "delay": 0,
-      "cancelled": false
-    },
-    {
-      "line": "154",
-      "direction": "Richtung Westerlandanger",
-      "destination": "Westerlandanger",
-      "time": 1796395920000,
+      "time": 1796398920000,
       "realtime": false,
       "delay": 0,
       "cancelled": false
@@ -113,18 +104,45 @@
   "u2": [
     {
       "line": "U2",
+      "direction": "Richtung Messestadt Ost",
+      "destination": "Messestadt Ost",
+      "time": 1796396340000,
+      "realtime": false,
+      "delay": 0,
+      "cancelled": false
+    },
+    {
+      "line": "U2",
       "direction": "Richtung Feldmoching",
       "destination": "Feldmoching",
-      "time": 1796392680000,
+      "time": 1796396460000,
+      "realtime": false,
+      "delay": 0,
+      "cancelled": false
+    },
+    {
+      "line": "U2",
+      "direction": "Richtung Messestadt Ost",
+      "destination": "Messestadt Ost",
+      "time": 1796396640000,
+      "realtime": false,
+      "delay": 0,
+      "cancelled": false
+    },
+    {
+      "line": "U2",
+      "direction": "Richtung Feldmoching",
+      "destination": "Feldmoching",
+      "time": 1796396700000,
       "realtime": true,
-      "delay": 2,
+      "delay": -1,
       "cancelled": false
     },
     {
       "line": "U2",
       "direction": "Richtung Messestadt Ost",
       "destination": "Messestadt Ost",
-      "time": 1796392740000,
+      "time": 1796396940000,
       "realtime": false,
       "delay": 0,
       "cancelled": false
@@ -133,16 +151,16 @@
       "line": "U2",
       "direction": "Richtung Feldmoching",
       "destination": "Feldmoching",
-      "time": 1796392920000,
-      "realtime": true,
-      "delay": 1,
+      "time": 1796397060000,
+      "realtime": false,
+      "delay": 0,
       "cancelled": false
     },
     {
       "line": "U2",
       "direction": "Richtung Messestadt Ost",
       "destination": "Messestadt Ost",
-      "time": 1796393040000,
+      "time": 1796397240000,
       "realtime": false,
       "delay": 0,
       "cancelled": false
@@ -151,16 +169,16 @@
       "line": "U2",
       "direction": "Richtung Feldmoching",
       "destination": "Feldmoching",
-      "time": 1796393340000,
-      "realtime": true,
-      "delay": 3,
+      "time": 1796397360000,
+      "realtime": false,
+      "delay": 0,
       "cancelled": false
     },
     {
       "line": "U2",
       "direction": "Richtung Messestadt Ost",
       "destination": "Messestadt Ost",
-      "time": 1796393340000,
+      "time": 1796397540000,
       "realtime": false,
       "delay": 0,
       "cancelled": false
@@ -169,7 +187,7 @@
       "line": "U2",
       "direction": "Richtung Feldmoching",
       "destination": "Feldmoching",
-      "time": 1796393460000,
+      "time": 1796397660000,
       "realtime": false,
       "delay": 0,
       "cancelled": false
@@ -178,7 +196,7 @@
       "line": "U2",
       "direction": "Richtung Messestadt Ost",
       "destination": "Messestadt Ost",
-      "time": 1796393640000,
+      "time": 1796397840000,
       "realtime": false,
       "delay": 0,
       "cancelled": false
@@ -187,34 +205,7 @@
       "line": "U2",
       "direction": "Richtung Feldmoching",
       "destination": "Feldmoching",
-      "time": 1796393820000,
-      "realtime": true,
-      "delay": 1,
-      "cancelled": false
-    },
-    {
-      "line": "U2",
-      "direction": "Richtung Messestadt Ost",
-      "destination": "Messestadt Ost",
-      "time": 1796393940000,
-      "realtime": false,
-      "delay": 0,
-      "cancelled": false
-    },
-    {
-      "line": "U2",
-      "direction": "Richtung Feldmoching",
-      "destination": "Feldmoching",
-      "time": 1796394060000,
-      "realtime": false,
-      "delay": 0,
-      "cancelled": false
-    },
-    {
-      "line": "U2",
-      "direction": "Richtung Messestadt Ost",
-      "destination": "Messestadt Ost",
-      "time": 1796394240000,
+      "time": 1796397960000,
       "realtime": false,
       "delay": 0,
       "cancelled": false
