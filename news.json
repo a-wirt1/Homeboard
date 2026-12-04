@@ -1,27 +1,27 @@
 {
-  "updated_at": "2026-12-04T06:13:48Z",
+  "updated_at": "2026-12-04T09:25:12Z",
   "method": "Automatische Auswahl aus RSS-Feeds nach Aktualität, Themengewichtung und Quellenübereinstimmung; keine redaktionelle Rangliste.",
   "stories": [
+    {
+      "title": "Fünf Tote bei Unfall in russischer Atomanlage",
+      "summary": "Bei einem Unfall im russischen Atomforschungszentrum Sarow sind nach Behördenangaben fünf Menschen ums Leben gekommen. Mehrere Menschen wurden verletzt. Laut Behördenangaben besteht keine Gefahr für Mensch und Umwelt.",
+      "url": "https://www.tagesschau.de/ausland/europa/zwischenfall-russland-atomanlage-100.html",
+      "source": "tagesschau",
+      "published": "2026-12-04T09:10:18Z"
+    },
     {
       "title": "Washington - Ukraine-Krieg: USA beraten mit Vertretern aus Berlin, London und Paris",
       "summary": "Vertreter der USA, Deutschlands, Großbritanniens und Frankreichs haben in Washington über ein Ende des Ukraine-Krieges beraten. Der US-Sondergesandte Witkoff teilte auf der Plattform X mit, der Austausch mit den nationalen Sicherheitsberate",
       "url": "https://www.deutschlandfunk.de/ukraine-krieg-usa-beraten-mit-vertretern-aus-berlin-london-und-paris-102.html",
       "source": "Deutschlandfunk",
-      "published": "2026-12-04T05:40:08Z"
+      "published": "2026-12-04T09:10:36Z"
     },
     {
-      "title": "Drohneneinschlag bei deutscher Botschaft - Wadephul: Russland nimmt bei Angriffen Schäden an ausländischen Botschaften bewusst in Kauf",
-      "summary": "Nach dem Einschlag einer Drohne nahe der deutschen Botschaft in Kiew hat Außenminister Wadephul Russland vorgeworfen, bei seinen Angriffen Schäden an ausländischen Vertretungen bewusst in Kauf zu nehmen.",
-      "url": "https://www.deutschlandfunk.de/wadephul-russland-nimmt-bei-angriffen-schaeden-an-auslaendischen-botschaften-bewusst-in-kauf-110.html",
+      "title": "Sachsen-Anhalt - AfD-Politiker führt künftig Kontrollgremium für Verfassungsschutz",
+      "summary": "In Sachsen-Anhalt steht künftig ein AfD-Politiker an der Spitze des Parlamentarischen Kontrollgremiums, das die Arbeit des Verfassungsschutzes überwacht. Landtagspräsident Rausch wurde nach Angaben des Parlaments zum Vorsitzenden gewählt. S",
+      "url": "https://www.deutschlandfunk.de/afd-politiker-fuehrt-kuenftig-kontrollgremium-fuer-verfassungsschutz-110.html",
       "source": "Deutschlandfunk",
-      "published": "2026-12-04T05:40:08Z"
-    },
-    {
-      "title": "Russell Brand legt Berufung gegen Urteil und Haftstrafe ein",
-      "summary": "Der frühere britische Comedian wurde wegen Vergewaltigung und sexueller Nötigung zu mehr als zehn Jahren Haft verurteilt. Er bestreitet die Vorwürfe und legt Berufung ein.",
-      "url": "https://www.zdfheute.de/panorama/prominente/russell-brand-berufung-urteil-haftstrafe-100.html",
-      "source": "ZDFheute",
-      "published": "2026-12-04T02:20:00Z"
+      "published": "2026-12-04T09:10:36Z"
     }
   ]
 }
