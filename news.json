@@ -1,27 +1,27 @@
 {
-  "updated_at": "2026-12-05T06:10:30Z",
+  "updated_at": "2026-12-05T09:04:18Z",
   "method": "Automatische Auswahl aus RSS-Feeds nach Aktualität, Themengewichtung und Quellenübereinstimmung; keine redaktionelle Rangliste.",
   "stories": [
+    {
+      "title": "Ukraine-Krieg - Russland-Experte Yusupov erwartet weitere Eskalation im Winter",
+      "summary": "Das russische Vorgehen im Ukraine-Krieg löst weiter Besorgnis aus. Der Leiter des Russlandprogramms der SPD-nahen Friedrich-Ebert-Stiftung,",
+      "url": "https://www.deutschlandfunk.de/russland-experte-yusupov-erwartet-weitere-eskalation-im-winter-100.html",
+      "source": "Deutschlandfunk",
+      "published": "2026-12-05T09:01:30Z"
+    },
     {
       "title": "Sicherheitspolitik - Breuer bezeichnet aktuelle Phase im Ukraine-Krieg als \"gefährlichste Zeit\"",
       "summary": "Der Generalinspekteur der Bundeswehr, Breuer, hat die aktuelle Phase des Ukraine-Kriegs als die gefährlichste Zeit in seinen mehr als 42 Jahren als Soldat bezeichnet. Es gebe ein \"brisantes Angriffsverhalten von russischer Seite\".",
       "url": "https://www.deutschlandfunk.de/breuer-bezeichnet-aktuelle-phase-im-ukraine-krieg-als-gefaehrlichste-zeit-106.html",
       "source": "Deutschlandfunk",
-      "published": "2026-12-05T05:59:54Z"
+      "published": "2026-12-05T09:01:30Z"
     },
     {
-      "title": "Mittlerer Osten - US-Kampfflugzeug über Straße von Hormus abgestürzt - Pilot überlebt",
-      "summary": "Ein F-16-Kampfflugzeug der US-Streitkräfte ist über der Straße von Hormus abgestürzt.",
-      "url": "https://www.deutschlandfunk.de/us-kampfflugzeug-ueber-strasse-von-hormus-abgestuerzt-pilot-ueberlebt-100.html",
-      "source": "Deutschlandfunk",
-      "published": "2026-12-05T05:59:54Z"
-    },
-    {
-      "title": "USA - Trumps früherer Sicherheitsberater Bolton zu sechs Monaten Haft verurteilt",
-      "summary": "Der frühere Sicherheitsberater von US-Präsident Trump, Bolton, ist wegen der Weitergabe geheimer Informationen zu sechs Monaten Haft verurteilt worden.",
-      "url": "https://www.deutschlandfunk.de/trumps-frueherer-sicherheitsberater-bolton-zu-sechs-monaten-haft-verurteilt-106.html",
-      "source": "Deutschlandfunk",
-      "published": "2026-12-05T05:59:54Z"
+      "title": "Krieg gegen die Ukraine: Wieder Angriffe auf Kiew mit Toten",
+      "summary": "Nach den Angriffen diese Woche mit vielen Toten galt ein Tag der Trauer - doch auch am Freitagabend fielen wieder Raketen auf die Ukraine. Das russische Militär tötete dabei mindestens zwei Menschen in Kiew.",
+      "url": "https://www.tagesschau.de/ausland/europa/ukraine-kiew-angriffe-116.html",
+      "source": "tagesschau",
+      "published": "2026-12-05T08:39:58Z"
     }
   ]
 }
