@@ -1,27 +1,27 @@
 {
-  "updated_at": "2026-12-05T09:04:18Z",
+  "updated_at": "2026-12-05T13:17:15Z",
   "method": "Automatische Auswahl aus RSS-Feeds nach Aktualität, Themengewichtung und Quellenübereinstimmung; keine redaktionelle Rangliste.",
   "stories": [
     {
-      "title": "Ukraine-Krieg - Russland-Experte Yusupov erwartet weitere Eskalation im Winter",
-      "summary": "Das russische Vorgehen im Ukraine-Krieg löst weiter Besorgnis aus. Der Leiter des Russlandprogramms der SPD-nahen Friedrich-Ebert-Stiftung,",
-      "url": "https://www.deutschlandfunk.de/russland-experte-yusupov-erwartet-weitere-eskalation-im-winter-100.html",
-      "source": "Deutschlandfunk",
-      "published": "2026-12-05T09:01:30Z"
+      "title": "Krieg gegen die Ukraine: Am Tag der Trauer tötet Russland weitere Zivilisten in Kiew",
+      "summary": "Es sollte ein Tag der Trauer sein - für die vielen zivilen Todesopfer in der vergangenen Woche. Doch Russland feuerte Freitagabend und in der Nacht wieder Raketen und Drohnen auf die Ukraine. Mindestens vier Menschen starben.",
+      "url": "https://www.tagesschau.de/ausland/europa/ukraine-kiew-angriffe-116.html",
+      "source": "tagesschau",
+      "published": "2026-12-05T12:54:09Z"
     },
     {
       "title": "Sicherheitspolitik - Breuer bezeichnet aktuelle Phase im Ukraine-Krieg als \"gefährlichste Zeit\"",
       "summary": "Der Generalinspekteur der Bundeswehr, Breuer, hat die aktuelle Phase des Ukraine-Kriegs als die gefährlichste Zeit in seinen mehr als 42 Jahren als Soldat bezeichnet. Es gebe ein \"brisantes Angriffsverhalten von russischer Seite\".",
       "url": "https://www.deutschlandfunk.de/breuer-bezeichnet-aktuelle-phase-im-ukraine-krieg-als-gefaehrlichste-zeit-106.html",
       "source": "Deutschlandfunk",
-      "published": "2026-12-05T09:01:30Z"
+      "published": "2026-12-05T12:55:00Z"
     },
     {
-      "title": "Krieg gegen die Ukraine: Wieder Angriffe auf Kiew mit Toten",
-      "summary": "Nach den Angriffen diese Woche mit vielen Toten galt ein Tag der Trauer - doch auch am Freitagabend fielen wieder Raketen auf die Ukraine. Das russische Militär tötete dabei mindestens zwei Menschen in Kiew.",
-      "url": "https://www.tagesschau.de/ausland/europa/ukraine-kiew-angriffe-116.html",
-      "source": "tagesschau",
-      "published": "2026-12-05T08:39:58Z"
+      "title": "Weißes Haus - UNO-Botschafter Waltz wird neuer Pressesprecher von US-Präsident Trump",
+      "summary": "Der bisherige US-Botschafter bei der UNO, Waltz, wird neuer Pressesprecher des Weißen Hauses. Präsident Trump kündigte die Personalie auf seiner Plattform Truth Social an. Waltz soll das Amt zum Jahresbeginn übernehmen.",
+      "url": "https://www.deutschlandfunk.de/uno-botschafter-waltz-wird-neuer-pressesprecher-von-us-praesident-trump-100.html",
+      "source": "Deutschlandfunk",
+      "published": "2026-12-05T12:55:00Z"
     }
   ]
 }
