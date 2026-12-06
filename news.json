@@ -1,13 +1,20 @@
 {
-  "updated_at": "2026-12-06T09:03:12Z",
+  "updated_at": "2026-12-06T13:12:41Z",
   "method": "Automatische Auswahl aus RSS-Feeds nach Aktualität, Themengewichtung und Quellenübereinstimmung; keine redaktionelle Rangliste.",
   "stories": [
     {
-      "title": "Was wird wichtig zur Ministerpräsidentenwahl in Sachsen-Anhalt?",
-      "summary": "Nach der Landtagswahl in Sachsen-Anhalt will AfD-Spitzenkandidat Siegmund Ministerpräsident werden. Ihm fehlen nur drei Stimmen zur Mehrheit, die anderen Parteien suchen Alternativen. Wie wird der Wahltag laufen? Ein Überblick.",
-      "url": "https://www.tagesschau.de/wahl-ministerpraesident-sachsen-anhalt-102.html",
-      "source": "tagesschau",
-      "published": "2026-12-06T08:38:29Z"
+      "title": "Naher Osten - Bundespräsident Steinmeier: Krieg gegen den Iran war \"unklug und vermeidbar\"",
+      "summary": "Bundespräsident Steinmeier hat zum Auftakt seiner Reise in die Golfregion den von den USA und Israel geführten Krieg gegen den Iran kritisiert.",
+      "url": "https://www.deutschlandfunk.de/bundespraesident-steinmeier-krieg-gegen-den-iran-war-unklug-und-vermeidbar-100.html",
+      "source": "Deutschlandfunk",
+      "published": "2026-12-06T12:52:33Z"
+    },
+    {
+      "title": "Sachsen-Anhalt - CDU-Generalsekretärin Hoppermann warnt vor Wahl von Siegmund",
+      "summary": "Vor der Ministerpräsidenten-Wahl in Sachsen-Anhalt warnen führende CDU-Politiker vor einer Unterstützung von AfD-Politiker Siegmund. ​CDU-Generalsekretärin Hoppermann sagte mit Blick auf die Landtags-Abgeordneten ihrer Partei, wer sich für ",
+      "url": "https://www.deutschlandfunk.de/cdu-generalsekretaerin-hoppermann-warnt-vor-wahl-von-siegmund-104.html",
+      "source": "Deutschlandfunk",
+      "published": "2026-12-06T12:52:33Z"
     },
     {
       "title": "Krieg gegen die Ukraine: Am Tag der Trauer tötet Russland weitere Zivilisten in Kiew",
@@ -15,13 +22,6 @@
       "url": "https://www.tagesschau.de/ausland/europa/ukraine-kiew-angriffe-116.html",
       "source": "tagesschau",
       "published": "2026-12-05T14:49:53Z"
-    },
-    {
-      "title": "Bundesregierung - Außenminister Wadephul reist nach Pakistan und China",
-      "summary": "Bundesaußenminister Wadephul reist heute nach Pakistan und China.",
-      "url": "https://www.deutschlandfunk.de/aussenminister-wadephul-reist-nach-pakistan-und-china-100.html",
-      "source": "Deutschlandfunk",
-      "published": "2026-12-06T08:41:17Z"
     }
   ]
 }
