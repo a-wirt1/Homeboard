@@ -1,27 +1,27 @@
 {
-  "updated_at": "2026-12-06T13:12:41Z",
+  "updated_at": "2026-12-06T17:55:30Z",
   "method": "Automatische Auswahl aus RSS-Feeds nach Aktualität, Themengewichtung und Quellenübereinstimmung; keine redaktionelle Rangliste.",
   "stories": [
     {
-      "title": "Naher Osten - Bundespräsident Steinmeier: Krieg gegen den Iran war \"unklug und vermeidbar\"",
-      "summary": "Bundespräsident Steinmeier hat zum Auftakt seiner Reise in die Golfregion den von den USA und Israel geführten Krieg gegen den Iran kritisiert.",
-      "url": "https://www.deutschlandfunk.de/bundespraesident-steinmeier-krieg-gegen-den-iran-war-unklug-und-vermeidbar-100.html",
+      "title": "Vor Wahl im Landtag - CDU in Sachsen-Anhalt behält sich eigenen Kandidaten für Amt des Ministerpräsidenten vor",
+      "summary": "Zwei Tage vor der Ministerpräsidentenwahl in Sachsen-Anhalt behält sich die Landes-CDU vor, einen eigenen Kandidaten aufzustellen. Einen entsprechenden Beschluss fasste der Landesvorstand der Partei in Magdeburg. Der Vorstoß soll einen Mini",
+      "url": "https://www.deutschlandfunk.de/cdu-in-sachsen-anhalt-behaelt-sich-eigenen-kandidaten-fuer-amt-des-ministerpraesidenten-vor-102.html",
       "source": "Deutschlandfunk",
-      "published": "2026-12-06T12:52:33Z"
+      "published": "2026-12-06T16:58:20Z"
     },
     {
-      "title": "Sachsen-Anhalt - CDU-Generalsekretärin Hoppermann warnt vor Wahl von Siegmund",
-      "summary": "Vor der Ministerpräsidenten-Wahl in Sachsen-Anhalt warnen führende CDU-Politiker vor einer Unterstützung von AfD-Politiker Siegmund. ​CDU-Generalsekretärin Hoppermann sagte mit Blick auf die Landtags-Abgeordneten ihrer Partei, wer sich für ",
-      "url": "https://www.deutschlandfunk.de/cdu-generalsekretaerin-hoppermann-warnt-vor-wahl-von-siegmund-104.html",
-      "source": "Deutschlandfunk",
-      "published": "2026-12-06T12:52:33Z"
+      "title": "Israel: Militärchef der Hamas in Gaza getötet",
+      "summary": "Israel meldet den Tod des Militärchefs der Hamas im Gazastreifen. Die israelische Armee habe Nafez Sabih bei einem Luftangriff in der Stadt Gaza getötet.",
+      "url": "https://www.zdfheute.de/politik/ausland/gazastreifen-hamas-militaerchef-israel-nahost-100.html",
+      "source": "ZDFheute",
+      "published": "2026-12-06T17:19:00Z"
     },
     {
-      "title": "Krieg gegen die Ukraine: Am Tag der Trauer tötet Russland weitere Zivilisten in Kiew",
-      "summary": "Es sollte ein Tag der Trauer sein - für die vielen zivilen Toten in der vergangenen Woche. Doch Russland griff am Abend und in der Nacht wieder die Ukraine an. Mindestens vier Menschen starben. Aus der EU kommt scharfe Kritik.",
-      "url": "https://www.tagesschau.de/ausland/europa/ukraine-kiew-angriffe-116.html",
-      "source": "tagesschau",
-      "published": "2026-12-05T14:49:53Z"
+      "title": "Sachsen-Anhalt: Voigt mahnt, \"nicht hysterisch zu sein\"",
+      "summary": "Mit Blick auf die Ministerpräsidentenwahl in Sachsen-Anhalt rät Mario Voigt (CDU) zu Gelassenheit. Es blieben noch 48 Stunden, um einen gemeinsamen Kandidaten zu finden.",
+      "url": "https://www.zdfheute.de/politik/deutschland/voigt-cdu-sachsen-anhalt-ministerpraesident-wahl-afd-100.html",
+      "source": "ZDFheute",
+      "published": "2026-12-06T16:57:00Z"
     }
   ]
 }
