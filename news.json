@@ -1,27 +1,27 @@
 {
-  "updated_at": "2026-12-05T17:56:20Z",
+  "updated_at": "2026-12-06T06:07:40Z",
   "method": "Automatische Auswahl aus RSS-Feeds nach Aktualität, Themengewichtung und Quellenübereinstimmung; keine redaktionelle Rangliste.",
   "stories": [
+    {
+      "title": "Bundesparteitag - Merz gratuliert Brantner und Banaszak zur Wiederwahl als Grünen-Vorsitzende",
+      "summary": "Bundeskanzler Merz hat den Vorsitzenden der Grünen, Brantner und Banaszak, zu ihrer Wiederwahl gratuliert.",
+      "url": "https://www.deutschlandfunk.de/merz-gratuliert-brantner-und-banaszak-zur-wiederwahl-als-gruenen-vorsitzende-100.html",
+      "source": "Deutschlandfunk",
+      "published": "2026-12-06T04:25:45Z"
+    },
+    {
+      "title": "Autoindustrie - Einigung bei Mercedes-Benz: Werke bleiben erhalten, 2,5 Stunden Mehrarbeit pro Woche",
+      "summary": "Der Autohersteller Mercedes-Benz hat sich im Streit über den Sparkurs mit Vertretern der Arbeitnehmer auf einen Kompromiss verständigt. Wie der Konzern, der Gesamtbetriebsrat und die IG Metall in einer gemeinsamen Mitteilung bekanntgaben, s",
+      "url": "https://www.deutschlandfunk.de/einigung-bei-mercedes-benz-werke-bleiben-erhalten-2-5-stunden-mehrarbeit-pro-woche-102.html",
+      "source": "Deutschlandfunk",
+      "published": "2026-12-06T04:25:45Z"
+    },
     {
       "title": "Krieg gegen die Ukraine: Am Tag der Trauer tötet Russland weitere Zivilisten in Kiew",
       "summary": "Es sollte ein Tag der Trauer sein - für die vielen zivilen Toten in der vergangenen Woche. Doch Russland griff am Abend und in der Nacht wieder die Ukraine an. Mindestens vier Menschen starben. Aus der EU kommt scharfe Kritik.",
       "url": "https://www.tagesschau.de/ausland/europa/ukraine-kiew-angriffe-116.html",
       "source": "tagesschau",
       "published": "2026-12-05T14:49:53Z"
-    },
-    {
-      "title": "Sicherheitspolitik - Breuer bezeichnet aktuelle Phase im Ukraine-Krieg als \"gefährlichste Zeit\"",
-      "summary": "Der Generalinspekteur der Bundeswehr, Breuer, hat die aktuelle Phase des Ukraine-Kriegs als die gefährlichste Zeit in seinen mehr als 42 Jahren als Soldat bezeichnet. Es gebe ein \"brisantes Angriffsverhalten von russischer Seite\".",
-      "url": "https://www.deutschlandfunk.de/breuer-bezeichnet-aktuelle-phase-im-ukraine-krieg-als-gefaehrlichste-zeit-106.html",
-      "source": "Deutschlandfunk",
-      "published": "2026-12-05T17:53:17Z"
-    },
-    {
-      "title": "Christdemokraten - Bundestagsabgeordneter Müller ist neuer CDU-Vorsitzender in Sachsen-Anhalt",
-      "summary": "Der Bundestagsabgeordnete Müller ist neuer Landesvorsitzender der CDU Sachsen-Anhalt. Müller setzte sich mit 53,1 Prozent der Stimmen auf einem Landesparteitag in Zerbst gegen seinen Mitbewerber Pusch durch. Der bisherige Landesvorsitzende ",
-      "url": "https://www.deutschlandfunk.de/bundestagsabgeordneter-mueller-ist-neuer-cdu-vorsitzender-in-sachsen-anhalt-100.html",
-      "source": "Deutschlandfunk",
-      "published": "2026-12-05T17:53:17Z"
     }
   ]
 }
