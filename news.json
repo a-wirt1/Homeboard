@@ -1,27 +1,27 @@
 {
-  "updated_at": "2026-12-06T17:55:30Z",
+  "updated_at": "2026-12-07T16:59:54Z",
   "method": "Automatische Auswahl aus RSS-Feeds nach Aktualität, Themengewichtung und Quellenübereinstimmung; keine redaktionelle Rangliste.",
   "stories": [
     {
-      "title": "Vor Wahl im Landtag - CDU in Sachsen-Anhalt behält sich eigenen Kandidaten für Amt des Ministerpräsidenten vor",
-      "summary": "Zwei Tage vor der Ministerpräsidentenwahl in Sachsen-Anhalt behält sich die Landes-CDU vor, einen eigenen Kandidaten aufzustellen. Einen entsprechenden Beschluss fasste der Landesvorstand der Partei in Magdeburg. Der Vorstoß soll einen Mini",
-      "url": "https://www.deutschlandfunk.de/cdu-in-sachsen-anhalt-behaelt-sich-eigenen-kandidaten-fuer-amt-des-ministerpraesidenten-vor-102.html",
+      "title": "Magdeburg vor der Wahl, \"White Tiger\"-Urteil, Welt rüstet auf",
+      "summary": "In Sachsen-Anhalt bekommt Ulrich Siegmund mehrere Gegenkandidatinnen. Das Urteil im \"White Tiger\"-Prozess ist gefallen und die Welt rüstet auf.",
+      "url": "https://www.zdfheute.de/briefing/sachsen-anhalt-landtag-white-tiger-sipri-ruestung-zdfheute-update-100.html",
+      "source": "ZDFheute",
+      "published": "2026-12-07T15:44:00Z"
+    },
+    {
+      "title": "Wadephul fordert von China mehr Einsatz für Ukraine-Frieden",
+      "summary": "Außenminister Wadephul ist erneut auf heikler Mission in China. Das deutsche Verhältnis zur Volksrepublik ist immer wieder von Spannungen geprägt. Der Deutsche will Peking zu mehr Einsatz für Diplomatie bewegen.",
+      "url": "https://www.tagesschau.de/ausland/asien/wadephul-fordert-mehr-einsatz-fuer-ukraine-von-china-100.html",
+      "source": "tagesschau",
+      "published": "2026-12-07T06:42:11Z"
+    },
+    {
+      "title": "Ukraine-Krieg - Russische Armee greift erneut ukrainische Energieanlage an - ein Todesopfer",
+      "summary": "Die russische Armee hat erneut Energie-Infrastruktur in der Ukraine aus der Luft angegriffen.",
+      "url": "https://www.deutschlandfunk.de/russische-armee-greift-erneut-ukrainische-energieanlage-an-ein-todesopfer-102.html",
       "source": "Deutschlandfunk",
-      "published": "2026-12-06T16:58:20Z"
-    },
-    {
-      "title": "Israel: Militärchef der Hamas in Gaza getötet",
-      "summary": "Israel meldet den Tod des Militärchefs der Hamas im Gazastreifen. Die israelische Armee habe Nafez Sabih bei einem Luftangriff in der Stadt Gaza getötet.",
-      "url": "https://www.zdfheute.de/politik/ausland/gazastreifen-hamas-militaerchef-israel-nahost-100.html",
-      "source": "ZDFheute",
-      "published": "2026-12-06T17:19:00Z"
-    },
-    {
-      "title": "Sachsen-Anhalt: Voigt mahnt, \"nicht hysterisch zu sein\"",
-      "summary": "Mit Blick auf die Ministerpräsidentenwahl in Sachsen-Anhalt rät Mario Voigt (CDU) zu Gelassenheit. Es blieben noch 48 Stunden, um einen gemeinsamen Kandidaten zu finden.",
-      "url": "https://www.zdfheute.de/politik/deutschland/voigt-cdu-sachsen-anhalt-ministerpraesident-wahl-afd-100.html",
-      "source": "ZDFheute",
-      "published": "2026-12-06T16:57:00Z"
+      "published": "2026-12-07T16:33:59Z"
     }
   ]
 }
