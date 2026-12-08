@@ -1,27 +1,27 @@
 {
-  "updated_at": "2026-12-07T16:59:54Z",
+  "updated_at": "2026-12-08T05:40:51Z",
   "method": "Automatische Auswahl aus RSS-Feeds nach Aktualität, Themengewichtung und Quellenübereinstimmung; keine redaktionelle Rangliste.",
   "stories": [
     {
-      "title": "Magdeburg vor der Wahl, \"White Tiger\"-Urteil, Welt rüstet auf",
-      "summary": "In Sachsen-Anhalt bekommt Ulrich Siegmund mehrere Gegenkandidatinnen. Das Urteil im \"White Tiger\"-Prozess ist gefallen und die Welt rüstet auf.",
-      "url": "https://www.zdfheute.de/briefing/sachsen-anhalt-landtag-white-tiger-sipri-ruestung-zdfheute-update-100.html",
+      "title": "Wahl in Sachsen-Anhalt: Historische Entscheidung steht bevor",
+      "summary": "Sachsen-Anhalt steht vor einem historischen Tag. Erstmals könnte heute ein AfD-Politiker zum Ministerpräsidenten gewählt werden. Alle Entwicklungen im Liveblog.",
+      "url": "https://www.zdfheute.de/politik/deutschland/ministerpraesidentenwahl-sachsen-anhalt-afd-ulrich-siegmund-liveblog-100.html",
       "source": "ZDFheute",
-      "published": "2026-12-07T15:44:00Z"
+      "published": "2026-12-08T05:10:00Z"
     },
     {
-      "title": "Wadephul fordert von China mehr Einsatz für Ukraine-Frieden",
-      "summary": "Außenminister Wadephul ist erneut auf heikler Mission in China. Das deutsche Verhältnis zur Volksrepublik ist immer wieder von Spannungen geprägt. Der Deutsche will Peking zu mehr Einsatz für Diplomatie bewegen.",
-      "url": "https://www.tagesschau.de/ausland/asien/wadephul-fordert-mehr-einsatz-fuer-ukraine-von-china-100.html",
+      "title": "Zahlreiche Proteste geplant zur Ministerpräsidentenwahl in Sachsen-Anhalt",
+      "summary": "Zur Ministerpräsidentenwahl in Magdeburg sind zahlreiche Proteste angekündigt. In Sachsen-Anhalts Landeshauptstadt werden neben Demonstranten auch Bundestagsabgeordnete und prominente Gäste erwartet.",
+      "url": "https://www.tagesschau.de/inland/gesellschaft/proteste-ministerpraesidentenwahl-magdeburg-100.html",
       "source": "tagesschau",
-      "published": "2026-12-07T06:42:11Z"
+      "published": "2026-12-08T01:55:29Z"
     },
     {
-      "title": "Ukraine-Krieg - Russische Armee greift erneut ukrainische Energieanlage an - ein Todesopfer",
-      "summary": "Die russische Armee hat erneut Energie-Infrastruktur in der Ukraine aus der Luft angegriffen.",
-      "url": "https://www.deutschlandfunk.de/russische-armee-greift-erneut-ukrainische-energieanlage-an-ein-todesopfer-102.html",
+      "title": "Krieg - Großbritannien liefert weitere Marschflugkörper mit großer Reichweite an die Ukraine",
+      "summary": "Großbritannien will weitere Marschflugkörper mit großer Reichweite an die Ukraine liefern.",
+      "url": "https://www.deutschlandfunk.de/grossbritannien-liefert-weitere-marschflugkoerper-mit-grosser-reichweite-an-die-ukraine-108.html",
       "source": "Deutschlandfunk",
-      "published": "2026-12-07T16:33:59Z"
+      "published": "2026-12-08T04:23:21Z"
     }
   ]
 }
