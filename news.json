@@ -1,27 +1,27 @@
 {
-  "updated_at": "2026-12-08T20:27:04Z",
+  "updated_at": "2026-12-09T18:58:16Z",
   "method": "Automatische Auswahl aus RSS-Feeds nach Aktualität, Themengewichtung und Quellenübereinstimmung; keine redaktionelle Rangliste.",
   "stories": [
     {
-      "title": "Madgeburg - Reaktionen auf Siegmund-Wahl",
-      "summary": "Die Wahl des AfD-Politikers Ulrich Siegmund zum Ministerpräsidenten von Sachsen-Anhalt hat in Politik und Gesellschaft heftige Reaktionen ausgelöst. Die AfD sprach von einem \"historischen Tag\" für Sachsen-Anhalt und Deutschland.",
-      "url": "https://www.deutschlandfunk.de/reaktionen-auf-siegmund-wahl-100.html",
-      "source": "Deutschlandfunk",
-      "published": "2026-12-08T20:24:41Z"
-    },
-    {
-      "title": "Nach Wahl in Sachsen-Anhalt: Merz setzt auf die Institutionen der Demokratie",
-      "summary": "Kanzler Merz betont auch nach der Wahl von AfD-Politiker Siegmund sein Vertrauen in die demokratischen Institutionen. Er verstehe, dass Menschen sich sorgten, sagte er im ARD-Interview. Der Bundespräsident mahnt Siegmund zur Verfassungstreu",
-      "url": "https://www.tagesschau.de/inland/innenpolitik/reaktionen-wahl-siegmund-100.html",
+      "title": "Nach Siegmund-Wahl in Sachsen-Anhalt: Tumulte im Bundestag",
+      "summary": "Die Ministerpräsidentenwahl in Sachsen-Anhalt hat auch den Bundestag beschäftigt. Die Befragung von Bundeskanzler Merz nutzte die Linke zu scharfen Attacken gegen die CDU. Merz hielt dagegen und nannte die Vorwürfe \"infam\".",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/merz-befragung-tumulte-100.html",
       "source": "tagesschau",
-      "published": "2026-12-08T19:46:52Z"
+      "published": "2026-12-09T16:28:29Z"
     },
     {
-      "title": "Sachsen-Anhalt - AfD-geführte Landesregierung in Magdeburg vereidigt",
-      "summary": "Nach der Wahl des AfD-Politikers Siegmund zum Ministerpräsidenten in Sachsen-Anhalt ist die Landesregierung in Magdeburg vereidigt worden. Er war mit mehr Stimmen zum Regierungschef des Bundeslandes gewählt worden, als seine Fraktion Sitze ",
-      "url": "https://www.deutschlandfunk.de/afd-gefuehrte-landesregierung-in-magdeburg-vereidigt-100.html",
+      "title": "Siegmund-Wahl - Antisemitismus-Beauftragte von Schnurbein besorgt über Sicherheit jüdischen Lebens",
+      "summary": "Die Antisemitismusbeauftragte der Bundesregierung, von Schnurbein, hat nach der Ministerpräsidenten-Wahl in Sachsen-Anhalt vor Folgen für die Sicherheit jüdischen Lebens in Deutschland gewarnt.",
+      "url": "https://www.deutschlandfunk.de/antisemitismus-beauftragte-von-schnurbein-besorgt-ueber-sicherheit-juedischen-lebens-100.html",
       "source": "Deutschlandfunk",
-      "published": "2026-12-08T20:24:41Z"
+      "published": "2026-12-09T18:52:30Z"
+    },
+    {
+      "title": "Rundfunkvertrag: Was passiert, wenn Sachsen-Anhalt kündigt?",
+      "summary": "In Sachsen-Anhalt will der neu gewählte AfD-Ministerpräsident Ulrich Siegmund die medienrechtlichen Staatsverträge kündigen. Wann es dazu kommen könnte und was das bedeuten würde.",
+      "url": "https://www.zdfheute.de/politik/deutschland/afd-medien-staatsvertraege-sachsen-anhalt-kuendigung-100.html",
+      "source": "ZDFheute",
+      "published": "2026-12-09T15:48:00Z"
     }
   ]
 }
