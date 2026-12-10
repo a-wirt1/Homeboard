@@ -1,27 +1,27 @@
 {
-  "updated_at": "2026-12-09T18:58:16Z",
+  "updated_at": "2026-12-10T20:53:09Z",
   "method": "Automatische Auswahl aus RSS-Feeds nach Aktualität, Themengewichtung und Quellenübereinstimmung; keine redaktionelle Rangliste.",
   "stories": [
     {
-      "title": "Nach Siegmund-Wahl in Sachsen-Anhalt: Tumulte im Bundestag",
-      "summary": "Die Ministerpräsidentenwahl in Sachsen-Anhalt hat auch den Bundestag beschäftigt. Die Befragung von Bundeskanzler Merz nutzte die Linke zu scharfen Attacken gegen die CDU. Merz hielt dagegen und nannte die Vorwürfe \"infam\".",
-      "url": "https://www.tagesschau.de/inland/innenpolitik/merz-befragung-tumulte-100.html",
-      "source": "tagesschau",
-      "published": "2026-12-09T16:28:29Z"
-    },
-    {
-      "title": "Siegmund-Wahl - Antisemitismus-Beauftragte von Schnurbein besorgt über Sicherheit jüdischen Lebens",
-      "summary": "Die Antisemitismusbeauftragte der Bundesregierung, von Schnurbein, hat nach der Ministerpräsidenten-Wahl in Sachsen-Anhalt vor Folgen für die Sicherheit jüdischen Lebens in Deutschland gewarnt.",
-      "url": "https://www.deutschlandfunk.de/antisemitismus-beauftragte-von-schnurbein-besorgt-ueber-sicherheit-juedischen-lebens-100.html",
+      "title": "Bildungssystem - Verband: Sachsen-Anhalts Schulen drohen durch Lehrer-Abwanderung nach Siegmund-Wahl noch größere Personalengpässe",
+      "summary": "Nach dem Regierungswechsel in Sachsen-Anhalt droht dem Bildungssystem des Bundeslandes laut dem Deutschen Lehrerverband ein noch größerer Personalengpass.",
+      "url": "https://www.deutschlandfunk.de/verband-sachsen-anhalts-schulen-drohen-durch-lehrer-abwanderung-nach-siegmund-wahl-noch-groessere-pe-100.html",
       "source": "Deutschlandfunk",
-      "published": "2026-12-09T18:52:30Z"
+      "published": "2026-12-10T20:45:27Z"
     },
     {
-      "title": "Rundfunkvertrag: Was passiert, wenn Sachsen-Anhalt kündigt?",
-      "summary": "In Sachsen-Anhalt will der neu gewählte AfD-Ministerpräsident Ulrich Siegmund die medienrechtlichen Staatsverträge kündigen. Wann es dazu kommen könnte und was das bedeuten würde.",
-      "url": "https://www.zdfheute.de/politik/deutschland/afd-medien-staatsvertraege-sachsen-anhalt-kuendigung-100.html",
-      "source": "ZDFheute",
-      "published": "2026-12-09T15:48:00Z"
+      "title": "Schneller Wohnungen planen: Bundestag beschließt neues Baurecht",
+      "summary": "Der Wohnungsbau in Deutschland soll vereinfacht werden und schneller gehen. Die schwarz-rote Koalition hat eine entsprechende Änderung des Baurechts beschlossen. Umweltschützer haben Einwände - und auch die Opposition ist unzufrieden.",
+      "url": "https://www.tagesschau.de/inland/bauen-soll-schneller-gehen-100.html",
+      "source": "tagesschau",
+      "published": "2026-12-10T12:42:53Z"
+    },
+    {
+      "title": "Landgericht München - Wirecard-Prozess: Anklage fordert 13 Jahre Haft für Ex-Vorstandschef Braun",
+      "summary": "Im Prozess um die Insolvenz des Zahlungsdienstleisters Wirecard hat die Anklage für den früheren Konzernchef Braun 13 Jahre Haft gefordert.",
+      "url": "https://www.deutschlandfunk.de/wirecard-prozess-anklage-fordert-13-jahre-haft-fuer-ex-vorstandschef-braun-100.html",
+      "source": "Deutschlandfunk",
+      "published": "2026-12-10T20:45:27Z"
     }
   ]
 }
