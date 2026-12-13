@@ -1,7 +1,21 @@
 {
-  "updated_at": "2026-12-12T20:53:48.906323+00:00",
+  "updated_at": "2026-12-13T20:06:05.694614+00:00",
   "source": "Eventsimple, EventIndex, Evensos (when available)",
   "events": [
+    {
+      "title": "Der Aufstieg der Fotografie",
+      "url": "https://www.mvhs.de/kurse/senioren-volkshochschule/kunst-kultur-kreativitaet/kunst-und-kulturgeschichte/der-aufstieg-der-fotografie-460-C-X217215",
+      "when": "Mon 14.12. 20:00",
+      "venue": "MVHS Bildungszentrum Einstein 28",
+      "category": "VORTRAG"
+    },
+    {
+      "title": "Yumikos Paravent",
+      "url": "https://www.literaturhaus-muenchen.de/veranstaltung/yumikos-paravent/",
+      "when": "Wed 16.12. 19:00",
+      "venue": "Literaturhaus München",
+      "category": "VORTRAG"
+    },
     {
       "title": "Weihnachtsdorf im Kaiserhof der Residenz",
       "url": "https://www.dasweihnachtsdorf.de/",
@@ -50,26 +64,12 @@
       "when": "Heute",
       "venue": "Münchner Freiheit",
       "category": "MARKT"
-    },
-    {
-      "title": "Münchner Christkindlmarkt 2026",
-      "url": "https://www.christkindlmarkt-muenchen.de/",
-      "when": "Heute",
-      "venue": "Marienplatz",
-      "category": "MARKT"
-    },
-    {
-      "title": "Japandult München",
-      "url": "https://con-finder.com/convention/japandult-muenchen-ab90b6d0-1950-4d80-a195-c39e848f2d4d",
-      "when": "Sun 13.12.",
-      "venue": "Alte Kongresshalle",
-      "category": "MARKT"
     }
   ],
   "source_stats": {
     "Eventsimple": {
-      "raw": 77,
-      "eligible": 67,
+      "raw": 102,
+      "eligible": 95,
       "status": "ok"
     },
     "EventIndex": {
