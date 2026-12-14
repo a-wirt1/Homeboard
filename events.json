@@ -1,14 +1,7 @@
 {
-  "updated_at": "2026-12-13T20:06:05.694614+00:00",
+  "updated_at": "2026-12-14T22:59:20.094418+00:00",
   "source": "Eventsimple, EventIndex, Evensos (when available)",
   "events": [
-    {
-      "title": "Der Aufstieg der Fotografie",
-      "url": "https://www.mvhs.de/kurse/senioren-volkshochschule/kunst-kultur-kreativitaet/kunst-und-kulturgeschichte/der-aufstieg-der-fotografie-460-C-X217215",
-      "when": "Mon 14.12. 20:00",
-      "venue": "MVHS Bildungszentrum Einstein 28",
-      "category": "VORTRAG"
-    },
     {
       "title": "Yumikos Paravent",
       "url": "https://www.literaturhaus-muenchen.de/veranstaltung/yumikos-paravent/",
@@ -64,12 +57,19 @@
       "when": "Heute",
       "venue": "Münchner Freiheit",
       "category": "MARKT"
+    },
+    {
+      "title": "Münchner Christkindlmarkt 2026",
+      "url": "https://www.christkindlmarkt-muenchen.de/",
+      "when": "Heute",
+      "venue": "Marienplatz",
+      "category": "MARKT"
     }
   ],
   "source_stats": {
     "Eventsimple": {
-      "raw": 102,
-      "eligible": 95,
+      "raw": 122,
+      "eligible": 109,
       "status": "ok"
     },
     "EventIndex": {
