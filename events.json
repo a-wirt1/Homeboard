@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T22:59:20.094418+00:00",
+  "updated_at": "2026-12-16T01:24:09.140039+00:00",
   "source": "Eventsimple, EventIndex, Evensos (when available)",
   "events": [
     {
@@ -7,6 +7,13 @@
       "url": "https://www.literaturhaus-muenchen.de/veranstaltung/yumikos-paravent/",
       "when": "Wed 16.12. 19:00",
       "venue": "Literaturhaus München",
+      "category": "VORTRAG"
+    },
+    {
+      "title": "Brave as Poetry #01",
+      "url": "https://www.pathos.theater/veranstaltungen/2026/2026_11-12/12_19_brave_as_poetry1.php",
+      "when": "Sat 19.12. 21:00",
+      "venue": "schwere reiter foyer",
       "category": "VORTRAG"
     },
     {
@@ -57,18 +64,11 @@
       "when": "Heute",
       "venue": "Münchner Freiheit",
       "category": "MARKT"
-    },
-    {
-      "title": "Münchner Christkindlmarkt 2026",
-      "url": "https://www.christkindlmarkt-muenchen.de/",
-      "when": "Heute",
-      "venue": "Marienplatz",
-      "category": "MARKT"
     }
   ],
   "source_stats": {
     "Eventsimple": {
-      "raw": 122,
+      "raw": 117,
       "eligible": 109,
       "status": "ok"
     },
