@@ -1,27 +1,27 @@
 {
-  "updated_at": "2026-12-14T22:39:17Z",
+  "updated_at": "2026-12-16T01:11:22Z",
   "method": "Automatische Auswahl aus RSS-Feeds nach Aktualität, Themengewichtung und Quellenübereinstimmung; keine redaktionelle Rangliste.",
   "stories": [
     {
-      "title": "Ukraine-Krieg - Russland stimmt weiterer Waffenruhe über Weihnachten zu",
-      "summary": "Russland hat einer weiteren Feuerpause im Ukraine-Krieg an den Weihnachtstagen zugestimmt.",
-      "url": "https://www.deutschlandfunk.de/russland-stimmt-weiterer-waffenruhe-ueber-weihnachten-zu-102.html",
+      "title": "Ukraine-Krieg - UNO-Kommission wirft Russland Kriegsverbrechen an ukrainischen Kindern vor",
+      "summary": "Eine Untersuchungskommission der Vereinten Nationen wirft Russland wegen des Umgangs mit ukrainischen Kindern in den besetzten Gebieten Kriegsverbrechen und Verbrechen gegen die Menschlichkeit vor.",
+      "url": "https://www.deutschlandfunk.de/uno-kommission-wirft-russland-kriegsverbrechen-an-ukrainischen-kindern-vor-104.html",
       "source": "Deutschlandfunk",
-      "published": "2026-12-14T22:11:42Z"
+      "published": "2026-12-16T00:18:05Z"
     },
     {
-      "title": "Magdeburg - Beauftragte des Bundes fordern von AfD in Sachsen-Anhalt Wahrung der Grundrechte",
-      "summary": "Sechs Beauftragte des Bundes haben die neue AfD-Regierung in Sachsen-Anhalt zur Wahrung der Grundrechte aufgefordert.",
-      "url": "https://www.deutschlandfunk.de/beauftragte-des-bundes-fordern-von-afd-in-sachsen-anhalt-wahrung-der-grundrechte-100.html",
-      "source": "Deutschlandfunk",
-      "published": "2026-12-14T22:11:42Z"
+      "title": "Merz auf G20-Gipfel: KI, Ukraine - und ein Lob von Trump",
+      "summary": "Energie und KI: Das sind zwei der großen Themen an Tag zwei des G20-Gipfels. Kanzler Merz kommt aber auch erneut auf die Ukraine zu sprechen. Von seiner Rede am Vortag zeigt sich Gastgeber Trump angetan. Von Nina Barth.",
+      "url": "https://www.tagesschau.de/ausland/g20-gipfel-170.html",
+      "source": "tagesschau",
+      "published": "2026-12-15T16:55:38Z"
     },
     {
-      "title": "Sachsen-Anhalt - BSW will Antrag der AfD auf Kündigung der Medienstaatsverträge zustimmen",
-      "summary": "Die BSW-Fraktion im Landtag von Sachsen-Anhalt unterstützt das Vorhaben der AfD, die Medienstaatsverträge zu kündigen. Das gab der Vorsitzende Schulze nach einer Fraktionssitzung in Magdeburg bekannt. Er sprach von einem notwendigen Schritt",
-      "url": "https://www.deutschlandfunk.de/bsw-will-antrag-der-afd-auf-kuendigung-der-medienstaatsvertraege-zustimmen-102.html",
-      "source": "Deutschlandfunk",
-      "published": "2026-12-14T22:11:42Z"
+      "title": "Krieg gegen die Ukraine: Angriffe auf Kiew mit mehreren Toten",
+      "summary": "Bei neuen russischen Raketenangriffen auf die ukrainische Hauptstadt Kiew sind mindestens sieben Menschen getötet worden. Außerdem gibt es laut Bürgermeister Klitschko Schäden an der kritischen Infrastruktur.",
+      "url": "https://www.tagesschau.de/ausland/europa/ukraine-kiew-angriffe-118.html",
+      "source": "tagesschau",
+      "published": "2026-12-16T00:26:08Z"
     }
   ]
 }
