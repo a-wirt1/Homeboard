@@ -1,27 +1,27 @@
 {
-  "updated_at": "2026-12-16T15:58:29Z",
+  "updated_at": "2026-12-16T23:26:25Z",
   "method": "Automatische Auswahl aus RSS-Feeds nach Aktualität, Themengewichtung und Quellenübereinstimmung; keine redaktionelle Rangliste.",
   "stories": [
     {
-      "title": "Krieg - Gefangenenaustausch zwischen Russland und der Ukraine wird fortgesetzt",
-      "summary": "Der Gefangenenaustausch zwischen Russland und der Ukraine ‌ist fortgesetzt worden.",
-      "url": "https://www.deutschlandfunk.de/gefangenenaustausch-zwischen-russland-und-der-ukraine-wird-fortgesetzt-108.html",
+      "title": "Parteien - Schwesig und Heil kandidieren gemeinsam für SPD-Parteivorsitz",
+      "summary": "Der frühere Bundesarbeitsminister Heil und Mecklenburg-Vorpommerns Ministerpräsidentin Schwesig wollen die SPD künftig gemeinsam führen. Schwesig gab die gemeinsame Kandidatur am Abend bekannt. Zuvor hatten sich beide im SPD-Präsidium und i",
+      "url": "https://www.deutschlandfunk.de/schwesig-und-heil-kandidieren-gemeinsam-fuer-spd-parteivorsitz-102.html",
       "source": "Deutschlandfunk",
-      "published": "2026-12-16T15:40:50Z"
+      "published": "2026-12-16T22:35:51Z"
     },
     {
-      "title": "G20-Gipfel in Miami - Abschlusserklärung ohne Aussagen zu Klimawandel und Ukraine-Krieg - Brasilien stimmt nicht zu",
-      "summary": "In Miami im US-Bundesstaat Florida ist der G20-Gipfel mit einer Abschlusserklärung zu Ende gegangen, die jedoch nicht von allen Staaten mitgetragen wurde. Das Dokument enthält keine Aussagen zum Ukraine-Krieg oder zum Klimawandel. Vor allem",
-      "url": "https://www.deutschlandfunk.de/abschlusserklaerung-ohne-aussagen-zu-klimawandel-und-ukraine-krieg-brasilien-stimmt-nicht-zu-100.html",
+      "title": "Sachsen-Anhalt - Breite Kritik an geplanter Kündigung der Medienstaatsverträge",
+      "summary": "Die geplante Kündigung der Medienstaatsverträge durch Sachsen-Anhalt ist auf breite Kritik gestoßen. MDR-Intendant Ludwig warf der AfD vor, den öffentlich-rechtlichen Rundfunk unter dem Anschein von Reformen zerschlagen zu wollen. Kultursta",
+      "url": "https://www.deutschlandfunk.de/breite-kritik-an-geplanter-kuendigung-der-medienstaatsvertraege-108.html",
       "source": "Deutschlandfunk",
-      "published": "2026-12-16T15:40:50Z"
+      "published": "2026-12-16T22:35:51Z"
     },
     {
-      "title": "Krieg gegen die Ukraine: Selenskyj bietet Rücktritt an für Kriegsende",
-      "summary": "Der ukrainische Präsident Selenskyj hat angeboten, sich aus seinem Amt zurückzuziehen, falls Russland seinen blutigen Angriffskrieg beendet. Bundeskanzler Merz zollte ihm Respekt, US-Präsident Trump äußerte sich hingegen skeptisch.",
-      "url": "https://www.tagesschau.de/ausland/europa/selenskyj-rueckzug-kriegsende-100.html",
+      "title": "KI-Firmen stoppen russisches Anwerbeprogramm für Ukraine-Krieg",
+      "summary": "Eine russische Firma soll mit Hilfe von KI junge Männer aus Simbabwe und Ecuador mit falschen Jobangeboten geködert und in den Ukraine-Krieg geschickt haben. Anthropic, OpenAI und Meta wollen das Programm aufgedeckt haben. Von G. Biesinger.",
+      "url": "https://www.tagesschau.de/ausland/amerika/us-tech-desinformationskampagne-russland-100.html",
       "source": "tagesschau",
-      "published": "2026-12-16T01:32:05Z"
+      "published": "2026-12-16T09:54:19Z"
     }
   ]
 }
