@@ -1,27 +1,27 @@
 {
-  "updated_at": "2026-12-16T23:26:25Z",
+  "updated_at": "2026-12-17T11:40:53Z",
   "method": "Automatische Auswahl aus RSS-Feeds nach Aktualität, Themengewichtung und Quellenübereinstimmung; keine redaktionelle Rangliste.",
   "stories": [
     {
-      "title": "Parteien - Schwesig und Heil kandidieren gemeinsam für SPD-Parteivorsitz",
-      "summary": "Der frühere Bundesarbeitsminister Heil und Mecklenburg-Vorpommerns Ministerpräsidentin Schwesig wollen die SPD künftig gemeinsam führen. Schwesig gab die gemeinsame Kandidatur am Abend bekannt. Zuvor hatten sich beide im SPD-Präsidium und i",
-      "url": "https://www.deutschlandfunk.de/schwesig-und-heil-kandidieren-gemeinsam-fuer-spd-parteivorsitz-102.html",
+      "title": "Maut-Prozess - Ex-Bundesverkehrsminister Scheuer wegen Falschaussage verurteilt",
+      "summary": "Der frühere Bundesverkehrsminister Scheuer ist wegen einer Falschaussage im Zusammenhang mit der gescheiterten Pkw-Maut zu einer sechsmonatigen Freiheitsstrafe auf Bewährung verurteilt worden. Nach Überzeugung der Richter am Landgericht Ber",
+      "url": "https://www.deutschlandfunk.de/ex-bundesverkehrsminister-scheuer-wegen-falschaussage-verurteilt-102.html",
       "source": "Deutschlandfunk",
-      "published": "2026-12-16T22:35:51Z"
+      "published": "2026-12-17T11:32:35Z"
     },
     {
-      "title": "Sachsen-Anhalt - Breite Kritik an geplanter Kündigung der Medienstaatsverträge",
-      "summary": "Die geplante Kündigung der Medienstaatsverträge durch Sachsen-Anhalt ist auf breite Kritik gestoßen. MDR-Intendant Ludwig warf der AfD vor, den öffentlich-rechtlichen Rundfunk unter dem Anschein von Reformen zerschlagen zu wollen. Kultursta",
-      "url": "https://www.deutschlandfunk.de/breite-kritik-an-geplanter-kuendigung-der-medienstaatsvertraege-108.html",
+      "title": "Ukraine-Krieg - Tote und Verletzte bei russischen Angriffen",
+      "summary": "Bei ​russischen Angriffen in der Ukraine sind in den vergangenen 24 Stunden nach Angaben örtlicher Behörden mindestens acht Menschen getötet worden.",
+      "url": "https://www.deutschlandfunk.de/tote-und-verletzte-bei-russischen-angriffen-132.html",
       "source": "Deutschlandfunk",
-      "published": "2026-12-16T22:35:51Z"
+      "published": "2026-12-17T11:32:35Z"
     },
     {
-      "title": "KI-Firmen stoppen russisches Anwerbeprogramm für Ukraine-Krieg",
-      "summary": "Eine russische Firma soll mit Hilfe von KI junge Männer aus Simbabwe und Ecuador mit falschen Jobangeboten geködert und in den Ukraine-Krieg geschickt haben. Anthropic, OpenAI und Meta wollen das Programm aufgedeckt haben. Von G. Biesinger.",
-      "url": "https://www.tagesschau.de/ausland/amerika/us-tech-desinformationskampagne-russland-100.html",
+      "title": "Schwesig stellt sich hinter Koalition und Kanzler",
+      "summary": "Als Ministerpräsidentin hat Schwesig wiederholt Kritik an der Bundesregierung und Kanzler Merz geübt. Als voraussichtlich künftige SPD-Chefin bekennt sie sich nun zur Koalition - und kritisiert öffentlich ausgetragene Debatten.",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/spd-vorsitz-schwesig-100.html",
       "source": "tagesschau",
-      "published": "2026-12-16T09:54:19Z"
+      "published": "2026-12-17T09:08:27Z"
     }
   ]
 }
