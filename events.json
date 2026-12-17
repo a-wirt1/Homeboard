@@ -1,7 +1,14 @@
 {
-  "updated_at": "2026-12-16T23:28:16.524433+00:00",
+  "updated_at": "2026-12-17T11:48:15.773045+00:00",
   "source": "Eventsimple, EventIndex, Evensos (when available)",
   "events": [
+    {
+      "title": "Realität verschwimmt- Liebe bleibt Vol. 4",
+      "url": "https://import-export.cc/event/realitaet-verschwimmt-liebe-bleibt-vol-4/",
+      "when": "Sat 19.12. 21:00",
+      "venue": "Import Export",
+      "category": "PARTY"
+    },
     {
       "title": "Brave as Poetry #01",
       "url": "https://www.pathos.theater/veranstaltungen/2026/2026_11-12/12_19_brave_as_poetry1.php",
@@ -57,19 +64,12 @@
       "when": "Heute",
       "venue": "Münchner Freiheit",
       "category": "MARKT"
-    },
-    {
-      "title": "Münchner Christkindlmarkt 2026",
-      "url": "https://www.christkindlmarkt-muenchen.de/",
-      "when": "Heute",
-      "venue": "Marienplatz",
-      "category": "MARKT"
     }
   ],
   "source_stats": {
     "Eventsimple": {
-      "raw": 125,
-      "eligible": 115,
+      "raw": 130,
+      "eligible": 119,
       "status": "ok"
     },
     "EventIndex": {
