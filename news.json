@@ -1,27 +1,27 @@
 {
-  "updated_at": "2026-12-17T17:55:11Z",
+  "updated_at": "2026-12-18T11:18:45Z",
   "method": "Automatische Auswahl aus RSS-Feeds nach Aktualität, Themengewichtung und Quellenübereinstimmung; keine redaktionelle Rangliste.",
   "stories": [
     {
-      "title": "USA - Repräsentantenhaus überstimmt Trumps Veto bei Epstein-Gesetz",
-      "summary": "Das Repräsentantenhaus in den USA hat das Veto von Präsident Trump gegen ein Gesetz zur weiteren Aufarbeitung des Skandals um den verstorbenen Sexualstraftäter Jeffrey Epstein überstimmt.",
-      "url": "https://www.deutschlandfunk.de/repraesentantenhaus-ueberstimmt-trumps-veto-bei-epstein-gesetz-100.html",
+      "title": "Ukraine-Krieg - Neuer Angriff auf Krim-Brücke",
+      "summary": "Die Ukraine hat erneut die Brücke zu der von Russland annektierten Halbinsel Krim angegriffen.",
+      "url": "https://www.deutschlandfunk.de/neuer-angriff-auf-krim-bruecke-102.html",
       "source": "Deutschlandfunk",
-      "published": "2026-12-17T17:43:05Z"
+      "published": "2026-12-18T11:16:07Z"
     },
     {
-      "title": "Ukraine-Krieg - Tote und Verletzte bei russischen Angriffen",
-      "summary": "Bei ​russischen Angriffen in der Ukraine sind in den vergangenen 24 Stunden nach Angaben örtlicher Behörden mindestens acht Menschen getötet worden.",
-      "url": "https://www.deutschlandfunk.de/tote-und-verletzte-bei-russischen-angriffen-132.html",
+      "title": "Internet - Bundestag beschließt Speicherpflicht für IP-Adressen",
+      "summary": "Der Bundestag hat eine Speicherpflicht für IP-Adressen beschlossen.",
+      "url": "https://www.deutschlandfunk.de/bundestag-beschliesst-speicherpflicht-fuer-ip-adressen-100.html",
       "source": "Deutschlandfunk",
-      "published": "2026-12-17T17:43:05Z"
+      "published": "2026-12-18T11:16:07Z"
     },
     {
-      "title": "EZB hebt Leitzins zum dritten Mal an und erwartet mehr Inflation",
-      "summary": "Die Europäische Zentralbank erwartet eine höhere Inflation im Euroraum. Um den Preisdruck zu dämpfen, hat sie zum dritten Mal in diesem Jahr den Leitzins angehoben.",
-      "url": "https://www.tagesschau.de/wirtschaft/finanzen/ezb-sitzung-leitzins-102.html",
-      "source": "tagesschau",
-      "published": "2026-12-17T14:40:59Z"
+      "title": "Bundestag - Nach Scheidung nachträglicher Ausgleich bei Renten möglich",
+      "summary": "Bei einer Scheidung werden die Rentenansprüche künftig umfassend zwischen den ehemaligen Ehepartnern aufgeteilt - inklusive nachträglicher Korrekturen.",
+      "url": "https://www.deutschlandfunk.de/nach-scheidung-nachtraeglicher-ausgleich-bei-renten-moeglich-100.html",
+      "source": "Deutschlandfunk",
+      "published": "2026-12-18T11:16:07Z"
     }
   ]
 }
