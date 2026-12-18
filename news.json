@@ -1,27 +1,27 @@
 {
-  "updated_at": "2026-12-18T11:18:45Z",
+  "updated_at": "2026-12-18T17:42:58Z",
   "method": "Automatische Auswahl aus RSS-Feeds nach Aktualität, Themengewichtung und Quellenübereinstimmung; keine redaktionelle Rangliste.",
   "stories": [
     {
-      "title": "Ukraine-Krieg - Neuer Angriff auf Krim-Brücke",
-      "summary": "Die Ukraine hat erneut die Brücke zu der von Russland annektierten Halbinsel Krim angegriffen.",
-      "url": "https://www.deutschlandfunk.de/neuer-angriff-auf-krim-bruecke-102.html",
+      "title": "Ukraine-Krieg - Züge fahren wieder nach neuem Angriff auf Krim-Brücke",
+      "summary": "Nach einem erneuten ukrainischen Angriff auf die Krim-Brücke ‌soll die Reparatur ⁠russischen Angaben ⁠zufolge so schnell wie möglich abgeschlossen werden.",
+      "url": "https://www.deutschlandfunk.de/zuege-fahren-wieder-nach-neuem-angriff-auf-krim-bruecke-100.html",
       "source": "Deutschlandfunk",
-      "published": "2026-12-18T11:16:07Z"
+      "published": "2026-12-18T17:13:01Z"
+    },
+    {
+      "title": "Designierte SPD-Vorsitzende - Schwesig und Heil bekennen sich zur Bundesregierung: \"Gemeinsame Verantwortung\"",
+      "summary": "Die designierten SPD-Vorsitzenden Schwesig und Heil haben sich zur Koalition mit der Union bekannt. Beide äußerten sich in Berlin auf einer gemeinsamen Pressekonferenz. Neben der Bundesregierung äußerten sie sich auch zur Rolle des scheiden",
+      "url": "https://www.deutschlandfunk.de/schwesig-und-heil-bekennen-sich-zur-bundesregierung-gemeinsame-verantwortung-100.html",
+      "source": "Deutschlandfunk",
+      "published": "2026-12-18T17:13:01Z"
     },
     {
       "title": "Internet - Bundestag beschließt Speicherpflicht für IP-Adressen",
       "summary": "Der Bundestag hat eine Speicherpflicht für IP-Adressen beschlossen.",
       "url": "https://www.deutschlandfunk.de/bundestag-beschliesst-speicherpflicht-fuer-ip-adressen-100.html",
       "source": "Deutschlandfunk",
-      "published": "2026-12-18T11:16:07Z"
-    },
-    {
-      "title": "Bundestag - Nach Scheidung nachträglicher Ausgleich bei Renten möglich",
-      "summary": "Bei einer Scheidung werden die Rentenansprüche künftig umfassend zwischen den ehemaligen Ehepartnern aufgeteilt - inklusive nachträglicher Korrekturen.",
-      "url": "https://www.deutschlandfunk.de/nach-scheidung-nachtraeglicher-ausgleich-bei-renten-moeglich-100.html",
-      "source": "Deutschlandfunk",
-      "published": "2026-12-18T11:16:07Z"
+      "published": "2026-12-18T17:13:01Z"
     }
   ]
 }
