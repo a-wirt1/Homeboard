@@ -1,27 +1,27 @@
 {
-  "updated_at": "2026-12-19T10:46:09Z",
+  "updated_at": "2026-12-19T17:04:24Z",
   "method": "Automatische Auswahl aus RSS-Feeds nach Aktualität, Themengewichtung und Quellenübereinstimmung; keine redaktionelle Rangliste.",
   "stories": [
     {
-      "title": "Potsdam - Zwei Tote nach Zusammenstoß von ICE und Auto in Brandenburg",
-      "summary": "In Brandenburg sind beim Zusammenstoß eines ICE-Zuges mit einem Auto zwei Menschen ums Leben gekommen.",
-      "url": "https://www.deutschlandfunk.de/zwei-tote-nach-zusammenstoss-von-ice-und-auto-in-brandenburg-100.html",
-      "source": "Deutschlandfunk",
-      "published": "2026-12-19T10:13:42Z"
-    },
-    {
-      "title": "Aktuelles zum Krieg in der Ukraine",
-      "summary": "Seit Februar 2022 führt Russland einen Angriffskrieg gegen die Ukraine, die Kämpfe dauern an. Alle Entwicklungen und Ukraine-News im Liveticker.",
-      "url": "https://www.zdfheute.de/politik/ausland/ukraine-russland-konflikt-blog-102.html",
+      "title": "Zehn Jahre nach Anschlag auf Berliner Weihnachtsmarkt",
+      "summary": "Der islamistische Anschlag auf den Weihnachtsmarkt am Berliner Breitscheidplatz lässt Kevin Möschle auch zehn Jahre später nicht los. 13 Menschen sterben, viele werden verletzt.",
+      "url": "https://www.zdfheute.de/video/jahrestag-terroranschlag-berlin-weihnachtsmarkt-video-100.html",
       "source": "ZDFheute",
-      "published": "2026-12-19T06:27:00Z"
+      "published": "2026-12-19T12:17:03Z"
     },
     {
-      "title": "Rüstungsindustrie - Bund steigt bei Panzerhersteller KNDS ein",
-      "summary": "Der Bund steigt beim deutsch-französischen Rüstungskonzern KNDS ein.",
-      "url": "https://www.deutschlandfunk.de/bund-steigt-bei-panzerhersteller-knds-ein-100.html",
+      "title": "Ukraine-Krieg - 66-jähriger Russe soll für Anschlag im Zentrums Kiews mit vier Toten verantwortlich sein",
+      "summary": "Rund eine Woche nach einem Bombenanschlag im Zentrum Kiews hat der ukrainische Geheimdienst einen Tatverdächtigen identifiziert.",
+      "url": "https://www.deutschlandfunk.de/66-jaehriger-russe-soll-fuer-anschlag-im-zentrums-kiews-mit-vier-toten-verantwortlich-sein-100.html",
       "source": "Deutschlandfunk",
-      "published": "2026-12-19T10:13:42Z"
+      "published": "2026-12-19T16:56:51Z"
+    },
+    {
+      "title": "Ukraine-Krieg - Rot-Kreuz-Komitee verzeichnet hohe Vermisstenzahlen",
+      "summary": "Das Internationale Komitee vom Roten Kreuz verzeichnet im russischen Krieg gegen die Ukraine so hohe Vermisstenzahlen wie seit dem Zweiten Weltkrieg nicht mehr. Monatlich würden rund 10.000 weitere Vermisste registriert, sagte IKRK-Präsiden",
+      "url": "https://www.deutschlandfunk.de/rot-kreuz-komitee-verzeichnet-hohe-vermisstenzahlen-100.html",
+      "source": "Deutschlandfunk",
+      "published": "2026-12-19T16:56:51Z"
     }
   ]
 }
