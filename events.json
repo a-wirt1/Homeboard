@@ -1,21 +1,7 @@
 {
-  "updated_at": "2026-12-19T15:57:25.844368+00:00",
+  "updated_at": "2026-12-19T20:22:07.803566+00:00",
   "source": "Eventsimple, EventIndex, Evensos (when available)",
   "events": [
-    {
-      "title": "Realität verschwimmt- Liebe bleibt Vol. 4",
-      "url": "https://import-export.cc/event/realitaet-verschwimmt-liebe-bleibt-vol-4/",
-      "when": "Sat 19.12. 21:00",
-      "venue": "Import Export",
-      "category": "PARTY"
-    },
-    {
-      "title": "Brave as Poetry #01",
-      "url": "https://www.pathos.theater/veranstaltungen/2026/2026_11-12/12_19_brave_as_poetry1.php",
-      "when": "Sat 19.12. 21:00",
-      "venue": "schwere reiter foyer",
-      "category": "VORTRAG"
-    },
     {
       "title": "Weihnachtsdorf im Kaiserhof der Residenz",
       "url": "https://www.dasweihnachtsdorf.de/",
@@ -64,18 +50,32 @@
       "when": "Heute",
       "venue": "Münchner Freiheit",
       "category": "MARKT"
+    },
+    {
+      "title": "Münchner Christkindlmarkt 2026",
+      "url": "https://www.christkindlmarkt-muenchen.de/",
+      "when": "Heute",
+      "venue": "Marienplatz",
+      "category": "MARKT"
+    },
+    {
+      "title": "Tollwood Winterfestival 2026",
+      "url": "https://www.tollwood.de",
+      "when": "Heute",
+      "venue": "Theresienwiese",
+      "category": "FESTIVAL"
     }
   ],
   "source_stats": {
     "Eventsimple": {
       "raw": 124,
-      "eligible": 109,
+      "eligible": 105,
       "status": "ok"
     },
     "EventIndex": {
       "raw": 0,
       "eligible": 0,
-      "status": "error: unexpected EventIndex response (keys=@context,data,meta)"
+      "status": "error: HTTP Error 403: Forbidden"
     },
     "Evensos": {
       "raw": 0,
