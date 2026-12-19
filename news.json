@@ -1,27 +1,27 @@
 {
-  "updated_at": "2026-12-18T17:42:58Z",
+  "updated_at": "2026-12-19T10:46:09Z",
   "method": "Automatische Auswahl aus RSS-Feeds nach Aktualität, Themengewichtung und Quellenübereinstimmung; keine redaktionelle Rangliste.",
   "stories": [
     {
-      "title": "Ukraine-Krieg - Züge fahren wieder nach neuem Angriff auf Krim-Brücke",
-      "summary": "Nach einem erneuten ukrainischen Angriff auf die Krim-Brücke ‌soll die Reparatur ⁠russischen Angaben ⁠zufolge so schnell wie möglich abgeschlossen werden.",
-      "url": "https://www.deutschlandfunk.de/zuege-fahren-wieder-nach-neuem-angriff-auf-krim-bruecke-100.html",
+      "title": "Potsdam - Zwei Tote nach Zusammenstoß von ICE und Auto in Brandenburg",
+      "summary": "In Brandenburg sind beim Zusammenstoß eines ICE-Zuges mit einem Auto zwei Menschen ums Leben gekommen.",
+      "url": "https://www.deutschlandfunk.de/zwei-tote-nach-zusammenstoss-von-ice-und-auto-in-brandenburg-100.html",
       "source": "Deutschlandfunk",
-      "published": "2026-12-18T17:13:01Z"
+      "published": "2026-12-19T10:13:42Z"
     },
     {
-      "title": "Designierte SPD-Vorsitzende - Schwesig und Heil bekennen sich zur Bundesregierung: \"Gemeinsame Verantwortung\"",
-      "summary": "Die designierten SPD-Vorsitzenden Schwesig und Heil haben sich zur Koalition mit der Union bekannt. Beide äußerten sich in Berlin auf einer gemeinsamen Pressekonferenz. Neben der Bundesregierung äußerten sie sich auch zur Rolle des scheiden",
-      "url": "https://www.deutschlandfunk.de/schwesig-und-heil-bekennen-sich-zur-bundesregierung-gemeinsame-verantwortung-100.html",
-      "source": "Deutschlandfunk",
-      "published": "2026-12-18T17:13:01Z"
+      "title": "Aktuelles zum Krieg in der Ukraine",
+      "summary": "Seit Februar 2022 führt Russland einen Angriffskrieg gegen die Ukraine, die Kämpfe dauern an. Alle Entwicklungen und Ukraine-News im Liveticker.",
+      "url": "https://www.zdfheute.de/politik/ausland/ukraine-russland-konflikt-blog-102.html",
+      "source": "ZDFheute",
+      "published": "2026-12-19T06:27:00Z"
     },
     {
-      "title": "Internet - Bundestag beschließt Speicherpflicht für IP-Adressen",
-      "summary": "Der Bundestag hat eine Speicherpflicht für IP-Adressen beschlossen.",
-      "url": "https://www.deutschlandfunk.de/bundestag-beschliesst-speicherpflicht-fuer-ip-adressen-100.html",
+      "title": "Rüstungsindustrie - Bund steigt bei Panzerhersteller KNDS ein",
+      "summary": "Der Bund steigt beim deutsch-französischen Rüstungskonzern KNDS ein.",
+      "url": "https://www.deutschlandfunk.de/bund-steigt-bei-panzerhersteller-knds-ein-100.html",
       "source": "Deutschlandfunk",
-      "published": "2026-12-18T17:13:01Z"
+      "published": "2026-12-19T10:13:42Z"
     }
   ]
 }
