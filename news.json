@@ -1,27 +1,27 @@
 {
-  "updated_at": "2026-12-19T20:15:42Z",
+  "updated_at": "2026-12-20T10:50:05Z",
   "method": "Automatische Auswahl aus RSS-Feeds nach Aktualität, Themengewichtung und Quellenübereinstimmung; keine redaktionelle Rangliste.",
   "stories": [
     {
-      "title": "Ukraine-Krieg - 66-jähriger Russe soll für Anschlag im Zentrums Kiews mit vier Toten verantwortlich sein",
-      "summary": "Rund eine Woche nach einem Bombenanschlag im Zentrum Kiews hat der ukrainische Geheimdienst einen Tatverdächtigen identifiziert.",
-      "url": "https://www.deutschlandfunk.de/66-jaehriger-russe-soll-fuer-anschlag-im-zentrums-kiews-mit-vier-toten-verantwortlich-sein-100.html",
+      "title": "Russische Behördenangaben - Ukraine greift erneut Krim-Brücke an",
+      "summary": "Die Ukraine hat nach russischen Behördenangaben erneut die Krim-Brücke angegriffen.",
+      "url": "https://www.deutschlandfunk.de/ukraine-greift-erneut-krim-bruecke-an-110.html",
       "source": "Deutschlandfunk",
-      "published": "2026-12-19T20:09:13Z"
+      "published": "2026-12-20T10:43:06Z"
     },
     {
-      "title": "Ukraine-Krieg - Rot-Kreuz-Komitee verzeichnet hohe Vermisstenzahlen",
-      "summary": "Das Internationale Komitee vom Roten Kreuz verzeichnet im russischen Krieg gegen die Ukraine so hohe Vermisstenzahlen wie seit dem Zweiten Weltkrieg nicht mehr. Monatlich würden rund 10.000 weitere Vermisste registriert, sagte IKRK-Präsiden",
-      "url": "https://www.deutschlandfunk.de/rot-kreuz-komitee-verzeichnet-hohe-vermisstenzahlen-100.html",
-      "source": "Deutschlandfunk",
-      "published": "2026-12-19T20:09:13Z"
+      "title": "Israel: Proteste gegen Regierung von Eisenkot in Tel Aviv",
+      "summary": "Das zweite Wochenende in Folge haben Anhänger von Ex-Regierungschef Netanjahu gegen die neue israelische Regierung demonstriert. Die Demonstranten blockierten auch eine Straße. Es kam erneut zu Zusammenstößen mit der Polizei.",
+      "url": "https://www.tagesschau.de/ausland/asien/israel-proteste-208.html",
+      "source": "tagesschau",
+      "published": "2026-12-20T02:36:21Z"
     },
     {
-      "title": "Schwarzes Meer - Rumänien macht Russland für Drohnenangriffe auf Handelsschiffe verantwortlich",
-      "summary": "Rumänien hat Russland für Drohnenangriffe auf drei Handelsschiffe im Schwarzen Meer verantwortlich gemacht.",
-      "url": "https://www.deutschlandfunk.de/rumaenien-macht-russland-fuer-drohnenangriffe-auf-handelsschiffe-verantwortlich-100.html",
-      "source": "Deutschlandfunk",
-      "published": "2026-12-19T20:09:13Z"
+      "title": "Melania Trump wehrt sich gegen Spekulation zu Epstein",
+      "summary": "Melania Trump hat eine Entschuldigung von einem Republikaner gefordert, der über Enthüllungen über sie in noch nicht veröffentlichten Epstein-Akten spekuliert hatte.",
+      "url": "https://www.zdfheute.de/politik/ausland/melania-trump-spekulation-epstein-100.html",
+      "source": "ZDFheute",
+      "published": "2026-12-20T01:39:00Z"
     }
   ]
 }
