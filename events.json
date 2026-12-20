@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T20:22:07.803566+00:00",
+  "updated_at": "2026-12-20T10:56:55.206260+00:00",
   "source": "Eventsimple, EventIndex, Evensos (when available)",
   "events": [
     {
@@ -68,14 +68,14 @@
   ],
   "source_stats": {
     "Eventsimple": {
-      "raw": 124,
-      "eligible": 105,
+      "raw": 112,
+      "eligible": 103,
       "status": "ok"
     },
     "EventIndex": {
       "raw": 0,
       "eligible": 0,
-      "status": "error: HTTP Error 403: Forbidden"
+      "status": "error: unexpected EventIndex response (keys=@context,data,meta)"
     },
     "Evensos": {
       "raw": 0,
