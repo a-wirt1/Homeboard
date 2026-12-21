@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T20:36:48.200270+00:00",
+  "updated_at": "2026-12-21T13:18:26.327910+00:00",
   "source": "Eventsimple, EventIndex, Evensos (when available)",
   "events": [
     {
@@ -31,13 +31,6 @@
       "category": "MARKT"
     },
     {
-      "title": "Pink Christmas 2026",
-      "url": "https://eventsimple.de/veranstaltung/13710-pink-christmas-2026",
-      "when": "Heute",
-      "venue": "Stephansplatz",
-      "category": "MARKT"
-    },
-    {
       "title": "Münchner Christkindlmarkt 2026",
       "url": "https://www.christkindlmarkt-muenchen.de/en/home",
       "when": "Heute",
@@ -64,12 +57,19 @@
       "when": "Heute",
       "venue": "Theresienwiese",
       "category": "FESTIVAL"
+    },
+    {
+      "title": "Exhibition of Exhibitions",
+      "url": "https://www.hausderkunst.de/en/eintauchen/ausstellung-der-ausstellungen",
+      "when": "Heute",
+      "venue": "Haus der Kunst",
+      "category": "KUNST"
     }
   ],
   "source_stats": {
     "Eventsimple": {
-      "raw": 112,
-      "eligible": 100,
+      "raw": 106,
+      "eligible": 98,
       "status": "ok"
     },
     "EventIndex": {
