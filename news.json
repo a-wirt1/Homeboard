@@ -1,27 +1,27 @@
 {
-  "updated_at": "2026-12-20T17:20:43Z",
+  "updated_at": "2026-12-21T12:58:52Z",
   "method": "Automatische Auswahl aus RSS-Feeds nach Aktualität, Themengewichtung und Quellenübereinstimmung; keine redaktionelle Rangliste.",
   "stories": [
     {
-      "title": "Russische Behördenangaben - Ukraine greift erneut Krim-Brücke an",
-      "summary": "Die Ukraine hat nach russischen Behördenangaben erneut die Krim-Brücke angegriffen. Dabei seien mehr als 200 Drohnen und Raketen eingesetzt worden, teilte der von Moskau eingesetzte Gouverneur Aksjonow mit. Der Zugverkehr sei eingestellt wo",
-      "url": "https://www.deutschlandfunk.de/ukraine-greift-erneut-krim-bruecke-an-110.html",
+      "title": "Krieg in der Ukraine - Zugverkehr über Krim-Brücke teilweise wieder aufgenommen",
+      "summary": "Nach ukrainischen Angriffen auf die Krim-Brücke hat Russland den Zugverkehr teilweise wieder aufgenommen.",
+      "url": "https://www.deutschlandfunk.de/zugverkehr-ueber-krim-bruecke-teilweise-wieder-aufgenommen-100.html",
       "source": "Deutschlandfunk",
-      "published": "2026-12-20T17:13:48Z"
+      "published": "2026-12-21T12:54:34Z"
     },
     {
-      "title": "Israel: Proteste gegen Regierung von Eisenkot in Tel Aviv",
-      "summary": "Das zweite Wochenende in Folge haben Anhänger von Ex-Regierungschef Netanjahu gegen die neue israelische Regierung demonstriert. Die Demonstranten blockierten auch eine Straße. Es kam erneut zu Zusammenstößen mit der Polizei.",
-      "url": "https://www.tagesschau.de/ausland/asien/israel-proteste-208.html",
-      "source": "tagesschau",
-      "published": "2026-12-20T02:36:21Z"
+      "title": "Bedrohung durch Sabotage - Röwekamp fordert gemeinsames Lagezentrum der Sicherheitsbehörden",
+      "summary": "Der Vorsitzende des Verteidigungsausschusses im Bundestag, Röwekamp, hat angesichts der Bedrohung durch Sabotageakte ein gemeinsames Lagezentrum aller deutschen Sicherheitsbehörden gefordert. Die Explosionen in einer Sprengstofffabrik in Se",
+      "url": "https://www.deutschlandfunk.de/roewekamp-fordert-gemeinsames-lagezentrum-der-sicherheitsbehoerden-100.html",
+      "source": "Deutschlandfunk",
+      "published": "2026-12-21T12:54:34Z"
     },
     {
-      "title": "Melania Trump wehrt sich gegen Spekulation zu Epstein",
-      "summary": "Melania Trump hat eine Entschuldigung von einem Republikaner gefordert, der über Enthüllungen über sie in noch nicht veröffentlichten Epstein-Akten spekuliert hatte.",
-      "url": "https://www.zdfheute.de/politik/ausland/melania-trump-spekulation-epstein-100.html",
-      "source": "ZDFheute",
-      "published": "2026-12-20T01:39:00Z"
+      "title": "\"Can't Take My Eyes Off You\" - US-Sänger Frankie Valli gestorben",
+      "summary": "Der US-amerikanische Sänger Frankie Valli ist tot.",
+      "url": "https://www.deutschlandfunk.de/us-saenger-frankie-valli-gestorben-104.html",
+      "source": "Deutschlandfunk",
+      "published": "2026-12-21T12:54:34Z"
     }
   ]
 }
