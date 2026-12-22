@@ -1,27 +1,27 @@
 {
-  "updated_at": "2026-12-22T12:42:08Z",
+  "updated_at": "2026-12-22T21:57:30Z",
   "method": "Automatische Auswahl aus RSS-Feeds nach Aktualität, Themengewichtung und Quellenübereinstimmung; keine redaktionelle Rangliste.",
   "stories": [
     {
-      "title": "Antrittsbesuch - Israelischer Regierungschef Eisenkot spricht mit Trump über Iran-Krieg",
-      "summary": "Israels neuer Ministerpräsident Eisenkot trifft heute erstmals persönlich mit US-Präsident Trump zusammen.",
-      "url": "https://www.deutschlandfunk.de/israelischer-regierungschef-eisenkot-spricht-mit-trump-ueber-iran-krieg-104.html",
+      "title": "Verteidigung gegen Russland - Ukraine erwartet Flugabwehr-Munition aus den USA und erhält Geld von der EU",
+      "summary": "Die Ukraine erwartet in Kürze von den USA eine neue Lieferung wichtiger Munition für die Flugabwehr. Das teilte der ⁠ukrainische Präsident Selenskyj nach einem Telefonat mit US-Präsident Trump mit. Zuletzt hatte die US-Regierung Flugabwehrm",
+      "url": "https://www.deutschlandfunk.de/ukraine-erwartet-flugabwehr-munition-aus-den-usa-und-erhaelt-geld-von-der-eu-100.html",
       "source": "Deutschlandfunk",
-      "published": "2026-12-22T12:25:02Z"
+      "published": "2026-12-22T20:59:40Z"
     },
     {
-      "title": "EU und China protestieren: US-Kongress verschärft Chip-Exportkontrollen",
-      "summary": "Insbesondere China soll der Zugang zu den fortschrittlichsten Computerchips amerikanischer Unternehmen erschwert werden. Der US-Kongress stimmte über entsprechende Gesetze im Zuge des Nvidia-Skandals ab.",
-      "url": "https://www.tagesschau.de/ausland/amerika/usa-chipexportkontrolle-100.html",
-      "source": "tagesschau",
-      "published": "2026-12-22T06:42:13Z"
+      "title": "Argentinien - Gericht verhängt langjährige Haftstrafen gegen Behandlungsteam von Diego Maradona",
+      "summary": "Im Prozess um die Verantwortung für den Tod des argentinischen Fußball-Idols Diego Maradona sind die drei Hauptangeklagten zu Haftstrafen verurteilt worden.",
+      "url": "https://www.deutschlandfunk.de/gericht-verhaengt-langjaehrige-haftstrafen-gegen-behandlungsteam-von-diego-maradona-100.html",
+      "source": "Deutschlandfunk",
+      "published": "2026-12-22T20:59:40Z"
     },
     {
-      "title": "Karlsruhe - 100.000-Euro-Grenze bei Elternunterhalt bleibt: Verfassungsbeschwerde gescheitert",
-      "summary": "Das sogenannte Angehörigen-Entlastungsgesetz kann nach einer Entscheidung des Bundesverfassungsgerichts in Kraft bleiben.",
-      "url": "https://www.deutschlandfunk.de/100-000-euro-grenze-bei-elternunterhalt-bleibt-verfassungsbeschwerde-gescheitert-102.html",
+      "title": "Raumfahrt - SpaceX fängt bei \"Starship\"-Testflug beide Raketenstufen erfolgreich auf",
+      "summary": "Dem US-Raumfahrtunternehmen \"SpaceX\" ist ein entscheidender Schritt hin zu mehrfach einsetzbaren Raumschiffen geglückt.",
+      "url": "https://www.deutschlandfunk.de/spacex-faengt-bei-starship-testflug-beide-raketenstufen-erfolgreich-auf-102.html",
       "source": "Deutschlandfunk",
-      "published": "2026-12-22T12:25:02Z"
+      "published": "2026-12-22T20:59:40Z"
     }
   ]
 }
