@@ -1,26 +1,12 @@
 {
-  "updated_at": "2026-12-22T22:13:00.496036+00:00",
+  "updated_at": "2026-12-23T12:30:23.969944+00:00",
   "source": "Eventsimple, EventIndex, Evensos (when available)",
   "events": [
-    {
-      "title": "Weihnachtsdorf im Kaiserhof der Residenz",
-      "url": "https://www.dasweihnachtsdorf.de/",
-      "when": "Heute",
-      "venue": "Kaiserhof der Münchner Residenz",
-      "category": "MARKT"
-    },
     {
       "title": "Weihnachtsmarkt am Chinesischen Turm",
       "url": "https://weihnachtsmarkt-chinaturm.de/",
       "when": "Heute",
       "venue": "Chinesischer Turm im Englischen Garten",
-      "category": "MARKT"
-    },
-    {
-      "title": "Christkindlmarkt am Sendlinger Tor",
-      "url": "https://www.sendlingertor.com/",
-      "when": "Heute",
-      "venue": "Sendlinger Tor",
       "category": "MARKT"
     },
     {
@@ -64,12 +50,26 @@
       "when": "Heute",
       "venue": "Haus der Kunst",
       "category": "KUNST"
+    },
+    {
+      "title": "Shifting the Silence. Die Stille verschieben",
+      "url": "https://www.lenbachhaus.de/en/program/exhibitions/details/shifting-the-silence",
+      "when": "Heute",
+      "venue": "Lenbachhaus",
+      "category": "KUNST"
+    },
+    {
+      "title": "Über die Welt hinaus. Der Blaue Reiter",
+      "url": "https://www.lenbachhaus.de/programm/ausstellungen/detail/ueber-die-welt-hinaus-der-blaue-reiter",
+      "when": "Heute",
+      "venue": "Lenbachhaus",
+      "category": "KUNST"
     }
   ],
   "source_stats": {
     "Eventsimple": {
-      "raw": 97,
-      "eligible": 87,
+      "raw": 98,
+      "eligible": 89,
       "status": "ok"
     },
     "EventIndex": {
