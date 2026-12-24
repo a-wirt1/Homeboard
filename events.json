@@ -1,21 +1,7 @@
 {
-  "updated_at": "2026-12-23T21:59:57.917281+00:00",
+  "updated_at": "2026-12-24T12:38:51.453338+00:00",
   "source": "Eventsimple, EventIndex, Evensos (when available)",
   "events": [
-    {
-      "title": "Weihnachtsmarkt am Chinesischen Turm",
-      "url": "https://weihnachtsmarkt-chinaturm.de/",
-      "when": "Heute",
-      "venue": "Chinesischer Turm im Englischen Garten",
-      "category": "MARKT"
-    },
-    {
-      "title": "Mittelaltermarkt am Wittelsbacherplatz",
-      "url": "https://www.mittelaltermarkt-muenchen.de/",
-      "when": "Heute",
-      "venue": "Wittelsbacherplatz",
-      "category": "MARKT"
-    },
     {
       "title": "Münchner Christkindlmarkt 2026",
       "url": "https://www.christkindlmarkt-muenchen.de/en/home",
@@ -38,13 +24,6 @@
       "category": "MARKT"
     },
     {
-      "title": "Tollwood Winterfestival 2026",
-      "url": "https://www.tollwood.de",
-      "when": "Heute",
-      "venue": "Theresienwiese",
-      "category": "FESTIVAL"
-    },
-    {
       "title": "Exhibition of Exhibitions",
       "url": "https://www.hausderkunst.de/en/eintauchen/ausstellung-der-ausstellungen",
       "when": "Heute",
@@ -64,12 +43,33 @@
       "when": "Heute",
       "venue": "Lenbachhaus",
       "category": "KUNST"
+    },
+    {
+      "title": "Maria VMier. I follow the wind through the stone",
+      "url": "https://www.hausderkunst.de/en/eintauchen/maria-vmier",
+      "when": "Heute",
+      "venue": "Haus der Kunst",
+      "category": "KUNST"
+    },
+    {
+      "title": "Tao Schirrmacher’s Collection. Eisbach Treasures",
+      "url": "https://www.hausderkunst.de/en/eintauchen/tao-schirrmachers-collection",
+      "when": "Heute",
+      "venue": "Haus der Kunst",
+      "category": "KUNST"
+    },
+    {
+      "title": "Between and Beyond. Der erweiterte Bildraum",
+      "url": "https://www.muenchen.de/veranstaltungen/freizeit/ausstellung-museen/between-and-beyond",
+      "when": "Heute",
+      "venue": "Pinakothek der Moderne",
+      "category": "KUNST"
     }
   ],
   "source_stats": {
     "Eventsimple": {
-      "raw": 98,
-      "eligible": 93,
+      "raw": 96,
+      "eligible": 90,
       "status": "ok"
     },
     "EventIndex": {
