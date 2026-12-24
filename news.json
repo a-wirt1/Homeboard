@@ -1,27 +1,27 @@
 {
-  "updated_at": "2026-12-24T12:27:48Z",
+  "updated_at": "2026-12-24T21:59:12Z",
   "method": "Automatische Auswahl aus RSS-Feeds nach Aktualität, Themengewichtung und Quellenübereinstimmung; keine redaktionelle Rangliste.",
   "stories": [
     {
-      "title": "Krieg in der Ukraine - Zweitägige Waffenruhe über Weihnachten in Kraft getreten - Russland spricht bereits von Bruch",
-      "summary": "Zwischen Russland und der Ukraine ist die erste von drei Waffenruhen in Kraft getreten. Die zweitägige Feuerpause über Weihnachten wurde von den USA vermittelt. Kiew und Moskau warnten einander vor Verstößen der Waffenruhe. Russland sprach ",
-      "url": "https://www.deutschlandfunk.de/zweitaegige-waffenruhe-ueber-weihnachten-in-kraft-getreten-russland-spricht-bereits-von-bruch-100.html",
+      "title": "Vereinbarte Feuerpause - Lage im Ukraine-Krieg nach Beginn der Waffenruhe an Weihnachten weitgehend ruhig",
+      "summary": "In der Ukraine ist die Lage nach Beginn der zweitägigen Waffenruhe weitgehend ruhig. Aus Kiew und Moskau hieß es jeweils, dass die Feuerpause respektiert werde. Beide Seiten meldeten vereinzelte Verstöße.",
+      "url": "https://www.deutschlandfunk.de/lage-im-ukraine-krieg-nach-beginn-der-waffenruhe-an-weihnachten-weitgehend-ruhig-100.html",
       "source": "Deutschlandfunk",
-      "published": "2026-12-24T12:18:09Z"
+      "published": "2026-12-24T21:55:23Z"
     },
     {
-      "title": "Außenhandel - USA und China verlängern Frist im Zollstreit",
-      "summary": "Die USA und China haben sich in ihrem Zollkonflikt auf eine Verlängerung ihres Handelsfriedens um sechs Monate geeinigt.",
-      "url": "https://www.deutschlandfunk.de/usa-und-china-verlaengern-frist-im-zollstreit-100.html",
+      "title": "Urteil - Amsterdamer Gericht verbietet Verkauf von Meta-Kamerabrille in den Niederlanden",
+      "summary": "Ein Gericht in Amsterdam hat den Verkauf der Kamerabrille des US-Konzerns Meta verboten.",
+      "url": "https://www.deutschlandfunk.de/amsterdamer-gericht-verbietet-verkauf-von-meta-kamerabrille-in-den-niederlanden-104.html",
       "source": "Deutschlandfunk",
-      "published": "2026-12-24T12:18:09Z"
+      "published": "2026-12-24T21:55:23Z"
     },
     {
-      "title": "Vereinte Nationen - Diplomatin Pollard als kommissarische UNO-Generalsekretärin bestätigt",
-      "summary": "Die UNO-Vollversammlung hat die Diplomatin Catherine Pollard aus Guyana als kommissarische Generalsekretärin bestätigt. Pollard soll vorübergehend für zwei Monate die Geschäfte von Generalsekretär Guterres übernehmen, der Ende dieses Jahres",
-      "url": "https://www.deutschlandfunk.de/diplomatin-pollard-als-kommissarische-uno-generalsekretaerin-bestaetigt-108.html",
+      "title": "El Niño - Verschüttete Bergleute in Bolivien gerettet - Mindestens 61 Tote nach Schlammlawine in Peru",
+      "summary": "In Bolivien sind 26 Bergleute gerettet worden, die nach Überflutungen in einer Goldmine eingeschlossen waren.",
+      "url": "https://www.deutschlandfunk.de/verschuettete-bergleute-in-bolivien-gerettet-mindestens-61-tote-nach-schlammlawine-in-peru-100.html",
       "source": "Deutschlandfunk",
-      "published": "2026-12-24T12:18:09Z"
+      "published": "2026-12-24T21:55:23Z"
     }
   ]
 }
