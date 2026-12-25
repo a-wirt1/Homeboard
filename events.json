@@ -1,28 +1,7 @@
 {
-  "updated_at": "2026-12-24T22:04:12.500672+00:00",
+  "updated_at": "2026-12-25T12:25:48.362592+00:00",
   "source": "Eventsimple, EventIndex, Evensos (when available)",
   "events": [
-    {
-      "title": "Münchner Christkindlmarkt 2026",
-      "url": "https://www.christkindlmarkt-muenchen.de/en/home",
-      "when": "Heute",
-      "venue": "Marienplatz",
-      "category": "MARKT"
-    },
-    {
-      "title": "Schwabinger Weihnachtsmarkt",
-      "url": "https://www.schwabingerweihnachtsmarkt.de/",
-      "when": "Heute",
-      "venue": "Münchner Freiheit",
-      "category": "MARKT"
-    },
-    {
-      "title": "Münchner Christkindlmarkt 2026",
-      "url": "https://www.christkindlmarkt-muenchen.de/",
-      "when": "Heute",
-      "venue": "Marienplatz",
-      "category": "MARKT"
-    },
     {
       "title": "Exhibition of Exhibitions",
       "url": "https://www.hausderkunst.de/en/eintauchen/ausstellung-der-ausstellungen",
@@ -64,12 +43,33 @@
       "when": "Heute",
       "venue": "Pinakothek der Moderne",
       "category": "KUNST"
+    },
+    {
+      "title": "Tomás Saraceno in collaboration. Ancestral Futures",
+      "url": "https://www.hausderkunst.de/en/eintauchen/tomas-saraceno",
+      "when": "Heute",
+      "venue": "Haus der Kunst",
+      "category": "KUNST"
+    },
+    {
+      "title": "IMAGINARIUM",
+      "url": "https://www.literaturhaus-muenchen.de/ausstellung/imaginarium/",
+      "when": "Heute",
+      "venue": "Literaturhaus München",
+      "category": "KUNST"
+    },
+    {
+      "title": "Barcelona Moderna – Von Gaudí bis Picasso",
+      "url": "https://www.muenchen.de/veranstaltungen/freizeit/ausstellung-museen/barcelona-moderna",
+      "when": "Heute",
+      "venue": "Kunsthalle München",
+      "category": "KUNST"
     }
   ],
   "source_stats": {
     "Eventsimple": {
-      "raw": 96,
-      "eligible": 96,
+      "raw": 106,
+      "eligible": 99,
       "status": "ok"
     },
     "EventIndex": {
