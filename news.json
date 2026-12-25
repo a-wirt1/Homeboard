@@ -1,27 +1,27 @@
 {
-  "updated_at": "2026-12-24T21:59:12Z",
+  "updated_at": "2026-12-25T12:13:49Z",
   "method": "Automatische Auswahl aus RSS-Feeds nach Aktualität, Themengewichtung und Quellenübereinstimmung; keine redaktionelle Rangliste.",
   "stories": [
     {
-      "title": "Vereinbarte Feuerpause - Lage im Ukraine-Krieg nach Beginn der Waffenruhe an Weihnachten weitgehend ruhig",
-      "summary": "In der Ukraine ist die Lage nach Beginn der zweitägigen Waffenruhe weitgehend ruhig. Aus Kiew und Moskau hieß es jeweils, dass die Feuerpause respektiert werde. Beide Seiten meldeten vereinzelte Verstöße.",
-      "url": "https://www.deutschlandfunk.de/lage-im-ukraine-krieg-nach-beginn-der-waffenruhe-an-weihnachten-weitgehend-ruhig-100.html",
+      "title": "Wirtschaft - Trump will Exportkontrollgesetz unterschreiben",
+      "summary": "US-Präsident Trump hat seine Unterschrift unter das von der EU kritisierte Exportkontrollgesetz für Hochleistungschips angekündigt.",
+      "url": "https://www.deutschlandfunk.de/trump-will-exportkontrollgesetz-unterschreiben-108.html",
       "source": "Deutschlandfunk",
-      "published": "2026-12-24T21:55:23Z"
+      "published": "2026-12-25T12:07:42Z"
     },
     {
-      "title": "Urteil - Amsterdamer Gericht verbietet Verkauf von Meta-Kamerabrille in den Niederlanden",
-      "summary": "Ein Gericht in Amsterdam hat den Verkauf der Kamerabrille des US-Konzerns Meta verboten.",
-      "url": "https://www.deutschlandfunk.de/amsterdamer-gericht-verbietet-verkauf-von-meta-kamerabrille-in-den-niederlanden-104.html",
+      "title": "Vereinbarte Feuerpause - Vereinzelt Luftalarm in der Ukraine, Ukrainisches Militär meldet Gefechte an der Front",
+      "summary": "In der Ukraine gibt es trotz der zweitägigen Waffenruhe Berichte über vereinzelte Gefechte an der Front. Der ukrainische Generalstab teilte mit, Russland habe seit gestern mehr als 600 Mal Stellungen und Ortschaften beschossen. Das russisch",
+      "url": "https://www.deutschlandfunk.de/vereinzelt-luftalarm-in-der-ukraine-ukrainisches-militaer-meldet-gefechte-an-der-front-100.html",
       "source": "Deutschlandfunk",
-      "published": "2026-12-24T21:55:23Z"
+      "published": "2026-12-25T12:07:42Z"
     },
     {
-      "title": "El Niño - Verschüttete Bergleute in Bolivien gerettet - Mindestens 61 Tote nach Schlammlawine in Peru",
-      "summary": "In Bolivien sind 26 Bergleute gerettet worden, die nach Überflutungen in einer Goldmine eingeschlossen waren.",
-      "url": "https://www.deutschlandfunk.de/verschuettete-bergleute-in-bolivien-gerettet-mindestens-61-tote-nach-schlammlawine-in-peru-100.html",
-      "source": "Deutschlandfunk",
-      "published": "2026-12-24T21:55:23Z"
+      "title": "Krieg gegen die Ukraine: Waffenruhe weiterhin größtenteils intakt",
+      "summary": "An der Frontlinie scheint es trotz Waffenruhe sporadisch zu Kampfhandlungen zu kommen - sowohl Präsident Selenskyj als auch Kremlchef Putin beschuldigten sich gegenseitig. In der Nacht gab es in der Ukraine vereinzelt Luftalarm.",
+      "url": "https://www.tagesschau.de/ausland/russland-ukraine-waffenruhe-116.html",
+      "source": "tagesschau",
+      "published": "2026-12-25T06:40:54Z"
     }
   ]
 }
