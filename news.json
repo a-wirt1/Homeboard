@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T12:13:49Z",
+  "updated_at": "2026-12-25T18:46:22Z",
   "method": "Automatische Auswahl aus RSS-Feeds nach Aktualität, Themengewichtung und Quellenübereinstimmung; keine redaktionelle Rangliste.",
   "stories": [
     {
@@ -7,21 +7,21 @@
       "summary": "US-Präsident Trump hat seine Unterschrift unter das von der EU kritisierte Exportkontrollgesetz für Hochleistungschips angekündigt.",
       "url": "https://www.deutschlandfunk.de/trump-will-exportkontrollgesetz-unterschreiben-108.html",
       "source": "Deutschlandfunk",
-      "published": "2026-12-25T12:07:42Z"
+      "published": "2026-12-25T18:14:40Z"
     },
     {
       "title": "Vereinbarte Feuerpause - Vereinzelt Luftalarm in der Ukraine, Ukrainisches Militär meldet Gefechte an der Front",
       "summary": "In der Ukraine gibt es trotz der zweitägigen Waffenruhe Berichte über vereinzelte Gefechte an der Front. Der ukrainische Generalstab teilte mit, Russland habe seit gestern mehr als 600 Mal Stellungen und Ortschaften beschossen. Das russisch",
       "url": "https://www.deutschlandfunk.de/vereinzelt-luftalarm-in-der-ukraine-ukrainisches-militaer-meldet-gefechte-an-der-front-100.html",
       "source": "Deutschlandfunk",
-      "published": "2026-12-25T12:07:42Z"
+      "published": "2026-12-25T18:14:40Z"
     },
     {
-      "title": "Krieg gegen die Ukraine: Waffenruhe weiterhin größtenteils intakt",
-      "summary": "An der Frontlinie scheint es trotz Waffenruhe sporadisch zu Kampfhandlungen zu kommen - sowohl Präsident Selenskyj als auch Kremlchef Putin beschuldigten sich gegenseitig. In der Nacht gab es in der Ukraine vereinzelt Luftalarm.",
-      "url": "https://www.tagesschau.de/ausland/russland-ukraine-waffenruhe-116.html",
+      "title": "Finnland: \"Höchstwahrscheinlich\" Rakete aus Russland abgeschossen",
+      "summary": "Am Mittwoch wurde ein Flugobjekt über Finnland abgeschossen. Präsident Stubb gab nun Details bekannt: Es handele sich \"höchstwahrscheinlich\" um eine russische, mit Sprengstoff bestückte Rakete. Der russische Botschafter wurde einbestellt.",
+      "url": "https://www.tagesschau.de/ausland/europa/finnland-russische-rakete-100.html",
       "source": "tagesschau",
-      "published": "2026-12-25T06:40:54Z"
+      "published": "2026-12-25T14:09:48Z"
     }
   ]
 }
