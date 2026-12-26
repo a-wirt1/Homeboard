@@ -1,27 +1,27 @@
 {
-  "updated_at": "2026-12-25T18:46:22Z",
+  "updated_at": "2026-12-26T11:41:01Z",
   "method": "Automatische Auswahl aus RSS-Feeds nach Aktualität, Themengewichtung und Quellenübereinstimmung; keine redaktionelle Rangliste.",
   "stories": [
     {
-      "title": "Wirtschaft - Trump will Exportkontrollgesetz unterschreiben",
-      "summary": "US-Präsident Trump hat seine Unterschrift unter das von der EU kritisierte Exportkontrollgesetz für Hochleistungschips angekündigt.",
-      "url": "https://www.deutschlandfunk.de/trump-will-exportkontrollgesetz-unterschreiben-108.html",
+      "title": "Ukraine-Krieg - Kurz nach Ende der Feuerpause: Angriffe gehen weiter - mindestens eine Tote",
+      "summary": "Direkt nach dem Ende der zweitägigen Weihnachtswaffenruhe hat es bei russischen Angriffen auf die Ukraine mindestens eine Tote und gut ein Dutzend Verletzte gegeben. Auch die Hauptstadt Kiew wurde wieder attackiert.",
+      "url": "https://www.deutschlandfunk.de/kurz-nach-ende-der-feuerpause-angriffe-gehen-weiter-mindestens-eine-tote-100.html",
       "source": "Deutschlandfunk",
-      "published": "2026-12-25T18:14:40Z"
+      "published": "2026-12-26T10:39:21Z"
     },
     {
-      "title": "Vereinbarte Feuerpause - Vereinzelt Luftalarm in der Ukraine, Ukrainisches Militär meldet Gefechte an der Front",
-      "summary": "In der Ukraine gibt es trotz der zweitägigen Waffenruhe Berichte über vereinzelte Gefechte an der Front. Der ukrainische Generalstab teilte mit, Russland habe seit gestern mehr als 600 Mal Stellungen und Ortschaften beschossen. Das russisch",
-      "url": "https://www.deutschlandfunk.de/vereinzelt-luftalarm-in-der-ukraine-ukrainisches-militaer-meldet-gefechte-an-der-front-100.html",
-      "source": "Deutschlandfunk",
-      "published": "2026-12-25T18:14:40Z"
+      "title": "Russland greift Kiew nach Weihnachtswaffenruhe an",
+      "summary": "Nachdem die Waffenruhe mit Moskau ausgelaufen ist, meldet Kiews Bürgermeister einen Angriff mit ballistischen Raketen. Behörden sprechen von einem Toten und 13 Verletzten.",
+      "url": "https://www.zdfheute.de/politik/ausland/waffenruhe-weihnachten-beendet-ukraine-krieg-russland-100.html",
+      "source": "ZDFheute",
+      "published": "2026-12-26T10:06:00Z"
     },
     {
-      "title": "Finnland: \"Höchstwahrscheinlich\" Rakete aus Russland abgeschossen",
-      "summary": "Am Mittwoch wurde ein Flugobjekt über Finnland abgeschossen. Präsident Stubb gab nun Details bekannt: Es handele sich \"höchstwahrscheinlich\" um eine russische, mit Sprengstoff bestückte Rakete. Der russische Botschafter wurde einbestellt.",
-      "url": "https://www.tagesschau.de/ausland/europa/finnland-russische-rakete-100.html",
+      "title": "Finnland meldet Luftraumverletzung durch Russland",
+      "summary": "Erst vor zwei Tagen hat die finnische Luftwaffe offenbar einen russischen Marschflugkörper abgeschossen. Nun drang ein russisches Flugzeug in den Luftraum des NATO-Staates ein. Der Vorfall werde untersucht, erklärte das Außenministerium.",
+      "url": "https://www.tagesschau.de/ausland/europa/finnland-russland-luftraum-marschflugkoerper-100.html",
       "source": "tagesschau",
-      "published": "2026-12-25T14:09:48Z"
+      "published": "2026-12-26T02:51:00Z"
     }
   ]
 }
