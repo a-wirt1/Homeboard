@@ -1,13 +1,20 @@
 {
-  "updated_at": "2026-12-26T11:41:01Z",
+  "updated_at": "2026-12-26T17:40:11Z",
   "method": "Automatische Auswahl aus RSS-Feeds nach Aktualität, Themengewichtung und Quellenübereinstimmung; keine redaktionelle Rangliste.",
   "stories": [
     {
-      "title": "Ukraine-Krieg - Kurz nach Ende der Feuerpause: Angriffe gehen weiter - mindestens eine Tote",
-      "summary": "Direkt nach dem Ende der zweitägigen Weihnachtswaffenruhe hat es bei russischen Angriffen auf die Ukraine mindestens eine Tote und gut ein Dutzend Verletzte gegeben. Auch die Hauptstadt Kiew wurde wieder attackiert.",
-      "url": "https://www.deutschlandfunk.de/kurz-nach-ende-der-feuerpause-angriffe-gehen-weiter-mindestens-eine-tote-100.html",
+      "title": "Ukraine-Krieg - Kurz nach Ende der Feuerpause: Angriffe gehen weiter - mindestens zwei Tote",
+      "summary": "Direkt nach dem Ende der zweitägigen Weihnachtswaffenruhe hat es bei russischen Angriffen auf die Ukraine mindestens zwei Tote und gut ein Dutzend Verletzte gegeben. Auch die Hauptstadt Kiew wurde wieder attackiert.",
+      "url": "https://www.deutschlandfunk.de/kurz-nach-ende-der-feuerpause-angriffe-gehen-weiter-mindestens-zwei-tote-100.html",
       "source": "Deutschlandfunk",
-      "published": "2026-12-26T10:39:21Z"
+      "published": "2026-12-26T17:30:42Z"
+    },
+    {
+      "title": "Lawinengefahr in Österreich - Erste Straßensperrungen in Tirol nach starkem Schneefall aufgehoben",
+      "summary": "In Österreich sind nach starken Schneefällen einige Straßensperrungen wieder aufgehoben worden.",
+      "url": "https://www.deutschlandfunk.de/erste-strassensperrungen-in-tirol-nach-starkem-schneefall-aufgehoben-102.html",
+      "source": "Deutschlandfunk",
+      "published": "2026-12-26T17:30:42Z"
     },
     {
       "title": "Russland greift Kiew nach Weihnachtswaffenruhe an",
@@ -15,13 +22,6 @@
       "url": "https://www.zdfheute.de/politik/ausland/waffenruhe-weihnachten-beendet-ukraine-krieg-russland-100.html",
       "source": "ZDFheute",
       "published": "2026-12-26T10:06:00Z"
-    },
-    {
-      "title": "Finnland meldet Luftraumverletzung durch Russland",
-      "summary": "Erst vor zwei Tagen hat die finnische Luftwaffe offenbar einen russischen Marschflugkörper abgeschossen. Nun drang ein russisches Flugzeug in den Luftraum des NATO-Staates ein. Der Vorfall werde untersucht, erklärte das Außenministerium.",
-      "url": "https://www.tagesschau.de/ausland/europa/finnland-russland-luftraum-marschflugkoerper-100.html",
-      "source": "tagesschau",
-      "published": "2026-12-26T02:51:00Z"
     }
   ]
 }
