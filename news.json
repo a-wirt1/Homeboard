@@ -1,27 +1,27 @@
 {
-  "updated_at": "2026-12-26T17:40:11Z",
+  "updated_at": "2026-12-27T11:48:11Z",
   "method": "Automatische Auswahl aus RSS-Feeds nach Aktualität, Themengewichtung und Quellenübereinstimmung; keine redaktionelle Rangliste.",
   "stories": [
     {
-      "title": "Ukraine-Krieg - Kurz nach Ende der Feuerpause: Angriffe gehen weiter - mindestens zwei Tote",
-      "summary": "Direkt nach dem Ende der zweitägigen Weihnachtswaffenruhe hat es bei russischen Angriffen auf die Ukraine mindestens zwei Tote und gut ein Dutzend Verletzte gegeben. Auch die Hauptstadt Kiew wurde wieder attackiert.",
-      "url": "https://www.deutschlandfunk.de/kurz-nach-ende-der-feuerpause-angriffe-gehen-weiter-mindestens-zwei-tote-100.html",
+      "title": "Nach Aufruf Netanjahus - Erneut Zusammenstöße in Tel Aviv bei Demonstration gegen neue Eisenkot-Regierung",
+      "summary": "In Israel ist es auf einer Demonstration von tausenden Regierungsgegnern in Tel Aviv in der dritten Woche in Folge zu Ausschreitungen gekommen. Mindestens 31 Polizisten seien verletzt und 29 Tatverdächtige festgenommen worden, teilte die Po",
+      "url": "https://www.deutschlandfunk.de/erneut-zusammenstoesse-in-tel-aviv-bei-demonstration-gegen-neue-eisenkot-regierung-100.html",
       "source": "Deutschlandfunk",
-      "published": "2026-12-26T17:30:42Z"
+      "published": "2026-12-27T11:23:10Z"
     },
     {
-      "title": "Lawinengefahr in Österreich - Erste Straßensperrungen in Tirol nach starkem Schneefall aufgehoben",
-      "summary": "In Österreich sind nach starken Schneefällen einige Straßensperrungen wieder aufgehoben worden.",
-      "url": "https://www.deutschlandfunk.de/erste-strassensperrungen-in-tirol-nach-starkem-schneefall-aufgehoben-102.html",
+      "title": "Karibik - US-Luftwaffe verlegt Tankflugzeuge nach Florida - Sorge vor möglichem Angriff auf Kuba",
+      "summary": "In den USA mehren sich die Stimmen, die vor einem möglichen US-Einsatz gegen Kuba warnen. Wie die britische Zeitung \"The Guardian\" berichtet, gibt es aus den Reihen sowohl der Republikaner wie auch der Demokraten kritische Stimmen gegen ein",
+      "url": "https://www.deutschlandfunk.de/us-luftwaffe-verlegt-tankflugzeuge-nach-florida-sorge-vor-moeglichem-angriff-auf-kuba-100.html",
       "source": "Deutschlandfunk",
-      "published": "2026-12-26T17:30:42Z"
+      "published": "2026-12-27T11:23:10Z"
     },
     {
-      "title": "Russland greift Kiew nach Weihnachtswaffenruhe an",
-      "summary": "Nachdem die Waffenruhe mit Moskau ausgelaufen ist, meldet Kiews Bürgermeister einen Angriff mit ballistischen Raketen. Behörden sprechen von einem Toten und 13 Verletzten.",
-      "url": "https://www.zdfheute.de/politik/ausland/waffenruhe-weihnachten-beendet-ukraine-krieg-russland-100.html",
-      "source": "ZDFheute",
-      "published": "2026-12-26T10:06:00Z"
+      "title": "Nahost - Hisbollah bestätigt Tod ihres Generalstabschefs bei israelischem Angriff",
+      "summary": "Die libanesische Hisbollah-Miliz hat den Tod ihres Generalstabschefs Bilal Abu Issa bestätigt.",
+      "url": "https://www.deutschlandfunk.de/hisbollah-bestaetigt-tod-ihres-generalstabschefs-bei-israelischem-angriff-102.html",
+      "source": "Deutschlandfunk",
+      "published": "2026-12-27T11:23:10Z"
     }
   ]
 }
