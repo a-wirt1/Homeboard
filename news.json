@@ -1,27 +1,27 @@
 {
-  "updated_at": "2026-12-27T11:48:11Z",
+  "updated_at": "2026-12-27T18:04:24Z",
   "method": "Automatische Auswahl aus RSS-Feeds nach Aktualität, Themengewichtung und Quellenübereinstimmung; keine redaktionelle Rangliste.",
   "stories": [
     {
-      "title": "Nach Aufruf Netanjahus - Erneut Zusammenstöße in Tel Aviv bei Demonstration gegen neue Eisenkot-Regierung",
-      "summary": "In Israel ist es auf einer Demonstration von tausenden Regierungsgegnern in Tel Aviv in der dritten Woche in Folge zu Ausschreitungen gekommen. Mindestens 31 Polizisten seien verletzt und 29 Tatverdächtige festgenommen worden, teilte die Po",
-      "url": "https://www.deutschlandfunk.de/erneut-zusammenstoesse-in-tel-aviv-bei-demonstration-gegen-neue-eisenkot-regierung-100.html",
+      "title": "Ukraine-Krieg - Moldau protestiert gegen Luftraumverletzungen durch russische Drohnen",
+      "summary": "Die Republik Moldau hat gegen das wiederholte Eindringen russischer Kampfdrohnen in ihren Luftraum protestiert.",
+      "url": "https://www.deutschlandfunk.de/moldau-protestiert-gegen-luftraumverletzungen-durch-russische-drohnen-100.html",
       "source": "Deutschlandfunk",
-      "published": "2026-12-27T11:23:10Z"
+      "published": "2026-12-27T17:57:32Z"
     },
     {
-      "title": "Karibik - US-Luftwaffe verlegt Tankflugzeuge nach Florida - Sorge vor möglichem Angriff auf Kuba",
-      "summary": "In den USA mehren sich die Stimmen, die vor einem möglichen US-Einsatz gegen Kuba warnen. Wie die britische Zeitung \"The Guardian\" berichtet, gibt es aus den Reihen sowohl der Republikaner wie auch der Demokraten kritische Stimmen gegen ein",
-      "url": "https://www.deutschlandfunk.de/us-luftwaffe-verlegt-tankflugzeuge-nach-florida-sorge-vor-moeglichem-angriff-auf-kuba-100.html",
-      "source": "Deutschlandfunk",
-      "published": "2026-12-27T11:23:10Z"
+      "title": "Krankenkassen-Kritik: Sieben-Tage-Garantie unzureichend",
+      "summary": "Bundesgesundheitsminister Linnemann will mit einer Garantie das Warten auf Facharzttermine verkürzen. Der GKV-Spitzenverband hält seinen Reformplan nur bedingt für geeignet.",
+      "url": "https://www.zdfheute.de/politik/deutschland/kassen-kritik-arzt-termin-garantie-100.html",
+      "source": "ZDFheute",
+      "published": "2026-12-27T13:29:00Z"
     },
     {
-      "title": "Nahost - Hisbollah bestätigt Tod ihres Generalstabschefs bei israelischem Angriff",
-      "summary": "Die libanesische Hisbollah-Miliz hat den Tod ihres Generalstabschefs Bilal Abu Issa bestätigt.",
-      "url": "https://www.deutschlandfunk.de/hisbollah-bestaetigt-tod-ihres-generalstabschefs-bei-israelischem-angriff-102.html",
+      "title": "Nach Ende der Waffenruhe - Ukraine meldet zwölf Tote nach russischen Angriffen",
+      "summary": "Bei russischen Angriffen in der Ukraine sind nach Angaben der dortigen Behörden zehn Menschen getötet worden. In der frontnahen Region Donezk starben nach Angaben der Regionalverwaltung vier Menschen. Die Angriffe hätten zwei Hochhäuser tei",
+      "url": "https://www.deutschlandfunk.de/ukraine-meldet-zwoelf-tote-nach-russischen-angriffen-100.html",
       "source": "Deutschlandfunk",
-      "published": "2026-12-27T11:23:10Z"
+      "published": "2026-12-27T17:57:32Z"
     }
   ]
 }
