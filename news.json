@@ -1,27 +1,27 @@
 {
-  "updated_at": "2026-12-27T18:04:24Z",
+  "updated_at": "2026-12-28T14:17:17Z",
   "method": "Automatische Auswahl aus RSS-Feeds nach Aktualität, Themengewichtung und Quellenübereinstimmung; keine redaktionelle Rangliste.",
   "stories": [
     {
-      "title": "Ukraine-Krieg - Moldau protestiert gegen Luftraumverletzungen durch russische Drohnen",
-      "summary": "Die Republik Moldau hat gegen das wiederholte Eindringen russischer Kampfdrohnen in ihren Luftraum protestiert.",
-      "url": "https://www.deutschlandfunk.de/moldau-protestiert-gegen-luftraumverletzungen-durch-russische-drohnen-100.html",
+      "title": "Angriff auf Kuba - Bundesregierung verlangt Klarstellung der USA nach Angriff auf Kuba",
+      "summary": "Die Bundesregierung hat in einer ersten Stellungnahme direkte Kritik am US-Angriff auf Kuba vermieden, jedoch eine Klarstellung eingefordert.",
+      "url": "https://www.deutschlandfunk.de/bundesregierung-verlangt-klarstellung-der-usa-nach-angriff-auf-kuba-100.html",
       "source": "Deutschlandfunk",
-      "published": "2026-12-27T17:57:32Z"
+      "published": "2026-12-28T13:09:55Z"
     },
     {
-      "title": "Krankenkassen-Kritik: Sieben-Tage-Garantie unzureichend",
-      "summary": "Bundesgesundheitsminister Linnemann will mit einer Garantie das Warten auf Facharzttermine verkürzen. Der GKV-Spitzenverband hält seinen Reformplan nur bedingt für geeignet.",
-      "url": "https://www.zdfheute.de/politik/deutschland/kassen-kritik-arzt-termin-garantie-100.html",
-      "source": "ZDFheute",
-      "published": "2026-12-27T13:29:00Z"
+      "title": "Militärische Eskalation - Union spricht bei US-Attacke auf Kuba \"von ernst zu nehmenden Sorgen\", SPD sieht Völkerrechtsbruch",
+      "summary": "In Deutschland hat der US-Angriff auf Kuba unterschiedliche Reaktionen hervorgerufen.",
+      "url": "https://www.deutschlandfunk.de/union-spricht-bei-us-attacke-auf-kuba-von-ernst-zu-nehmenden-sorgen-spd-sieht-voelkerrechtsbruch-100.html",
+      "source": "Deutschlandfunk",
+      "published": "2026-12-28T13:45:08Z"
     },
     {
-      "title": "Nach Ende der Waffenruhe - Ukraine meldet zwölf Tote nach russischen Angriffen",
-      "summary": "Bei russischen Angriffen in der Ukraine sind nach Angaben der dortigen Behörden zehn Menschen getötet worden. In der frontnahen Region Donezk starben nach Angaben der Regionalverwaltung vier Menschen. Die Angriffe hätten zwei Hochhäuser tei",
-      "url": "https://www.deutschlandfunk.de/ukraine-meldet-zwoelf-tote-nach-russischen-angriffen-100.html",
+      "title": "Militäroperation - US-Präsident Trump: Haben Ziele in Havanna angegriffen - Kuba wirft USA Verstoß gegen das Völkerrecht vor",
+      "summary": "Die USA haben nach Angaben von Präsident Trump Ziele in Kuba angegriffen. Er erklärte auf seinem Online-Dienst Truth Social, das US-Militär habe eine Militäranlage und eine Marinewerft im Hafen von Havanna zerstört. Kuba warf den USA einen ",
+      "url": "https://www.deutschlandfunk.de/us-praesident-trump-haben-ziele-in-havanna-angegriffen-kuba-wirft-usa-verstoss-gegen-das-voelkerrech-100.html",
       "source": "Deutschlandfunk",
-      "published": "2026-12-27T17:57:32Z"
+      "published": "2026-12-28T13:09:55Z"
     }
   ]
 }
