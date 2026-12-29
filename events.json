@@ -1,7 +1,14 @@
 {
-  "updated_at": "2026-12-29T01:10:09.529881+00:00",
+  "updated_at": "2026-12-29T13:45:30.657873+00:00",
   "source": "Eventsimple, EventIndex, Evensos (when available)",
   "events": [
+    {
+      "title": "Silvesterparty mit DJ Ajith im EineWeltHaus",
+      "url": "https://morgen-muenchen.de/event/silvesterparty-mit-dj-ajith-im-einewelthaus/",
+      "when": "Thu 31.12. 21:00",
+      "venue": "München",
+      "category": "PARTY"
+    },
     {
       "title": "Exhibition of Exhibitions",
       "url": "https://www.hausderkunst.de/en/eintauchen/ausstellung-der-ausstellungen",
@@ -57,19 +64,12 @@
       "when": "Heute",
       "venue": "Literaturhaus München",
       "category": "KUNST"
-    },
-    {
-      "title": "Barcelona Moderna – Von Gaudí bis Picasso",
-      "url": "https://www.muenchen.de/veranstaltungen/freizeit/ausstellung-museen/barcelona-moderna",
-      "when": "Heute",
-      "venue": "Kunsthalle München",
-      "category": "KUNST"
     }
   ],
   "source_stats": {
     "Eventsimple": {
-      "raw": 155,
-      "eligible": 132,
+      "raw": 182,
+      "eligible": 165,
       "status": "ok"
     },
     "EventIndex": {
