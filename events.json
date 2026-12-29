@@ -1,75 +1,75 @@
 {
-  "updated_at": "2026-12-29T13:45:30.657873+00:00",
+  "updated_at": "2026-12-29T22:45:18.560167+00:00",
   "source": "Eventsimple, EventIndex, Evensos (when available)",
   "events": [
+    {
+      "title": "Servus 2026 - Abschiedsschluck",
+      "url": "https://www.in-muenchen.de/events/servus-2026-abschiedsschluck-servus-bar.html",
+      "when": "Thu 31.12. 10:00",
+      "venue": "SERVUS BAR",
+      "category": "PARTY"
+    },
+    {
+      "title": "Die große Tollwood Silvesterparty",
+      "url": "https://www.in-muenchen.de/events/die-grosse-tollwood-silvester-party.html",
+      "when": "Thu 31.12. 19:00",
+      "venue": "Tollwood Winter",
+      "category": "PARTY"
+    },
     {
       "title": "Silvesterparty mit DJ Ajith im EineWeltHaus",
       "url": "https://morgen-muenchen.de/event/silvesterparty-mit-dj-ajith-im-einewelthaus/",
       "when": "Thu 31.12. 21:00",
-      "venue": "München",
+      "venue": "Muffatwerk All-Area",
       "category": "PARTY"
     },
     {
-      "title": "Exhibition of Exhibitions",
-      "url": "https://www.hausderkunst.de/en/eintauchen/ausstellung-der-ausstellungen",
-      "when": "Heute",
-      "venue": "Haus der Kunst",
-      "category": "KUNST"
+      "title": "Oktagon pres.: Frequency Connection",
+      "url": "https://import-export.cc/event/oktagon-pres-frequency-connection/",
+      "when": "Fri 08.01. 22:00",
+      "venue": "Import Export",
+      "category": "PARTY"
     },
     {
-      "title": "Shifting the Silence. Die Stille verschieben",
-      "url": "https://www.lenbachhaus.de/en/program/exhibitions/details/shifting-the-silence",
-      "when": "Heute",
-      "venue": "Lenbachhaus",
-      "category": "KUNST"
+      "title": "Käsefondue im urigen Salettl",
+      "url": "https://www.in-muenchen.de/events/kasefondue-im-urigen-salettl-bamberger-haus-2027.html",
+      "when": "Wed 06.01. 17:00",
+      "venue": "Bamberger Haus",
+      "category": "ESSEN"
     },
     {
-      "title": "Über die Welt hinaus. Der Blaue Reiter",
-      "url": "https://www.lenbachhaus.de/programm/ausstellungen/detail/ueber-die-welt-hinaus-der-blaue-reiter",
-      "when": "Heute",
-      "venue": "Lenbachhaus",
-      "category": "KUNST"
+      "title": "Champagner Seminar - die neue Champagner Elite",
+      "url": "https://www.in-muenchen.de/events/champagner-seminar-neue-champagner-elite-einfach-geniessen.html",
+      "when": "Fri 08.01. 19:30",
+      "venue": "einfach geniessen",
+      "category": "ESSEN"
     },
     {
-      "title": "Maria VMier. I follow the wind through the stone",
-      "url": "https://www.hausderkunst.de/en/eintauchen/maria-vmier",
-      "when": "Heute",
-      "venue": "Haus der Kunst",
-      "category": "KUNST"
+      "title": "Silvester-Bash by Katzenclub & Black Opera",
+      "url": "https://www.feierwerk.de/konzert-kulturprogramm/detail/31-12-2026_katzenclub-x-black-opera",
+      "when": "Thu 31.12. 21:00",
+      "venue": "Feierwerk – Kranhalle",
+      "category": "PARTY"
     },
     {
-      "title": "Tao Schirrmacher’s Collection. Eisbach Treasures",
-      "url": "https://www.hausderkunst.de/en/eintauchen/tao-schirrmachers-collection",
-      "when": "Heute",
-      "venue": "Haus der Kunst",
-      "category": "KUNST"
+      "title": "BLACK OPERA",
+      "url": "https://www.feierwerk.de/konzert-kulturprogramm/detail/08-01-2027_black-opera",
+      "when": "Fri 08.01. 22:00",
+      "venue": "Feierwerk – Hansa 39",
+      "category": "PARTY"
     },
     {
-      "title": "Between and Beyond. Der erweiterte Bildraum",
-      "url": "https://www.muenchen.de/veranstaltungen/freizeit/ausstellung-museen/between-and-beyond",
-      "when": "Heute",
-      "venue": "Pinakothek der Moderne",
-      "category": "KUNST"
-    },
-    {
-      "title": "Tomás Saraceno in collaboration. Ancestral Futures",
-      "url": "https://www.hausderkunst.de/en/eintauchen/tomas-saraceno",
-      "when": "Heute",
-      "venue": "Haus der Kunst",
-      "category": "KUNST"
-    },
-    {
-      "title": "IMAGINARIUM",
-      "url": "https://www.literaturhaus-muenchen.de/ausstellung/imaginarium/",
-      "when": "Heute",
-      "venue": "Literaturhaus München",
-      "category": "KUNST"
+      "title": "Sparks & Visions: Einführungsabend zum Festival in Regensburg",
+      "url": "https://www.mvhs.de/kurse/mvhs-im-gasteig-hp8/kultur-kunst-kreativitaet/musik/sparks-visions-festival-regensburg/15-17-januar-2027-460-C-X270106",
+      "when": "Fri 08.01. 19:00",
+      "venue": "MVHS im Gasteig HP8",
+      "category": "VORTRAG"
     }
   ],
   "source_stats": {
     "Eventsimple": {
-      "raw": 182,
-      "eligible": 165,
+      "raw": 255,
+      "eligible": 241,
       "status": "ok"
     },
     "EventIndex": {
