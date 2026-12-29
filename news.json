@@ -1,27 +1,27 @@
 {
-  "updated_at": "2026-12-29T13:31:35Z",
+  "updated_at": "2026-12-29T22:43:01Z",
   "method": "Automatische Auswahl aus RSS-Feeds nach Aktualität, Themengewichtung und Quellenübereinstimmung; keine redaktionelle Rangliste.",
   "stories": [
+    {
+      "title": "UNO-Sicherheitsrat - USA verteidigten Angriff auf Kuba - Russland erhebt schwere Vorwürfe",
+      "summary": "Der UNO-Sicherheitsrat hat in einer Dringlichkeitssitzung in New York über den US-Angriff auf Ziele auf Kuba beraten. Der US-Vertreter bei den Vereinten Nationen, Waltz, verteidigte den Angriff. Präsident Trump habe seine Pflicht getan und ",
+      "url": "https://www.deutschlandfunk.de/usa-verteidigten-angriff-auf-kuba-russland-erhebt-schwere-vorwuerfe-100.html",
+      "source": "Deutschlandfunk",
+      "published": "2026-12-29T22:34:40Z"
+    },
     {
       "title": "Nach US-Angriff auf Ziele in Kuba - EU-Länder fordern Deeskalation - Nouripour kritisiert Reaktion der Bundesregierung",
       "summary": "Die Europäische Union hat angesichts des militärischen Vorgehens der USA gegen Kuba zur Deeskalation aufgerufen. Man fordere beide Seiten zur maximalen Zurückhaltung auf, sagte die EU-Außenbeauftragte Kallas. Das Völkerrecht müsse unter all",
       "url": "https://www.deutschlandfunk.de/eu-laender-fordern-deeskalation-nouripour-kritisiert-reaktion-der-bundesregierung-100.html",
       "source": "Deutschlandfunk",
-      "published": "2026-12-29T13:28:13Z"
+      "published": "2026-12-29T22:34:40Z"
     },
     {
-      "title": "USA - Innenpolitische Kritik an Trump für Kuba-Angriffe",
-      "summary": "US-Präsident Trump sieht sich für die Luftangriffe auf Ziele in Kuba innenpolitischer Kritik ausgesetzt.",
-      "url": "https://www.deutschlandfunk.de/innenpolitische-kritik-an-trump-fuer-kuba-angriffe-106.html",
+      "title": "Unter Vermittlung der USA - Russland bestätigt Gefangenenaustausch mit der Ukraine noch für dieses Jahr",
+      "summary": "Nach der Ukraine hat auch Russland einen weiteren Gefangenenaustausch noch in diesem Jahr bestätigt. Der russische Unterhändler Medinski teilte auf Telegram mit, Mittwoch und Donnerstag sollten je Seite 700 Kriegsgefangene freikommen.",
+      "url": "https://www.deutschlandfunk.de/russland-bestaetigt-gefangenenaustausch-mit-der-ukraine-noch-fuer-dieses-jahr-100.html",
       "source": "Deutschlandfunk",
-      "published": "2026-12-29T13:28:13Z"
-    },
-    {
-      "title": "Nach Abschuss von Marschflugkörper über Finnland - Sicherheitsexperte: Telefonat von Putin mit Stubb zeigt, dass Putin für Gespräche erreichbar ist",
-      "summary": "Der Sicherheits- und Verteidigungsexperte Thiele glaubt nicht, dass Russland die NATO mit einem Marschflugkörper über Finnland provozieren wollte. Thiele sagte im Deutschlandfunk, es sei bemerkenswert, dass der russische Staatschef Putin si",
-      "url": "https://www.deutschlandfunk.de/sicherheitsexperte-telefonat-von-putin-mit-stubb-zeigt-dass-putin-fuer-gespraeche-erreichbar-ist-100.html",
-      "source": "Deutschlandfunk",
-      "published": "2026-12-29T13:28:13Z"
+      "published": "2026-12-29T22:34:40Z"
     }
   ]
 }
