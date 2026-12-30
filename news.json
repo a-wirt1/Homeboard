@@ -1,27 +1,27 @@
 {
-  "updated_at": "2026-12-29T22:43:01Z",
+  "updated_at": "2026-12-30T12:50:26Z",
   "method": "Automatische Auswahl aus RSS-Feeds nach Aktualität, Themengewichtung und Quellenübereinstimmung; keine redaktionelle Rangliste.",
   "stories": [
     {
-      "title": "UNO-Sicherheitsrat - USA verteidigten Angriff auf Kuba - Russland erhebt schwere Vorwürfe",
-      "summary": "Der UNO-Sicherheitsrat hat in einer Dringlichkeitssitzung in New York über den US-Angriff auf Ziele auf Kuba beraten. Der US-Vertreter bei den Vereinten Nationen, Waltz, verteidigte den Angriff. Präsident Trump habe seine Pflicht getan und ",
-      "url": "https://www.deutschlandfunk.de/usa-verteidigten-angriff-auf-kuba-russland-erhebt-schwere-vorwuerfe-100.html",
+      "title": "Angriffskrieg - Ukraine und Russland melden kurz vor geplanter Feuerpause Angriffe: Tote und Verletzte",
+      "summary": "Kurz vor einer weiteren Waffenruhe zum Jahreswechsel hat Russland erneut Ziele in der Ukraine angegriffen.",
+      "url": "https://www.deutschlandfunk.de/ukraine-und-russland-melden-kurz-vor-geplanter-feuerpause-angriffe-tote-und-verletzte-100.html",
       "source": "Deutschlandfunk",
-      "published": "2026-12-29T22:34:40Z"
-    },
-    {
-      "title": "Nach US-Angriff auf Ziele in Kuba - EU-Länder fordern Deeskalation - Nouripour kritisiert Reaktion der Bundesregierung",
-      "summary": "Die Europäische Union hat angesichts des militärischen Vorgehens der USA gegen Kuba zur Deeskalation aufgerufen. Man fordere beide Seiten zur maximalen Zurückhaltung auf, sagte die EU-Außenbeauftragte Kallas. Das Völkerrecht müsse unter all",
-      "url": "https://www.deutschlandfunk.de/eu-laender-fordern-deeskalation-nouripour-kritisiert-reaktion-der-bundesregierung-100.html",
-      "source": "Deutschlandfunk",
-      "published": "2026-12-29T22:34:40Z"
+      "published": "2026-12-30T12:47:07Z"
     },
     {
       "title": "Unter Vermittlung der USA - Russland bestätigt Gefangenenaustausch mit der Ukraine noch für dieses Jahr",
-      "summary": "Nach der Ukraine hat auch Russland einen weiteren Gefangenenaustausch noch in diesem Jahr bestätigt. Der russische Unterhändler Medinski teilte auf Telegram mit, Mittwoch und Donnerstag sollten je Seite 700 Kriegsgefangene freikommen.",
-      "url": "https://www.deutschlandfunk.de/russland-bestaetigt-gefangenenaustausch-mit-der-ukraine-noch-fuer-dieses-jahr-100.html",
+      "summary": "Nach der Ukraine hat auch Russland einen weiteren Gefangenenaustausch noch in diesem Jahr bestätigt. Der russische Unterhändler Medinski teilte auf Telegram mit, heute und morgen sollten insgesamt 700 Kriegsgefangene je Seite freikommen.",
+      "url": "https://www.deutschlandfunk.de/russland-bestaetigt-gefangenenaustausch-mit-der-ukraine-noch-fuer-dieses-jahr-102.html",
       "source": "Deutschlandfunk",
-      "published": "2026-12-29T22:34:40Z"
+      "published": "2026-12-30T12:03:52Z"
+    },
+    {
+      "title": "Umwelt-Negativpreis für Energiepolitik der Bundesregierung",
+      "summary": "Der Umwelt-Negativpreis \"Dinosaurier des Jahres\" des Naturschutzbundes Deutschland geht an die Energiepolitik der Bundesregierung. Sie gefährde mit ihrer Politik die Klimaziele.",
+      "url": "https://www.zdfheute.de/politik/deutschland/umwelt-negativpreis-energiepolitik-bundesregierung-100.html",
+      "source": "ZDFheute",
+      "published": "2026-12-30T04:34:00Z"
     }
   ]
 }
