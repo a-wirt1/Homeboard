@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T22:45:18.560167+00:00",
+  "updated_at": "2026-12-30T12:58:20.606019+00:00",
   "source": "Eventsimple, EventIndex, Evensos (when available)",
   "events": [
     {
@@ -31,6 +31,13 @@
       "category": "PARTY"
     },
     {
+      "title": "Basiswissen Fotografie - kompakt",
+      "url": "https://www.mvhs.de/kurse/kultur-kunst-kreativitaet/fotografie-video-film/fotografisches-basiswissen/basiswissen-fotografie-kompakt-460-C-X251145",
+      "when": "Sat 09.01. 10:00",
+      "venue": "Kulturzentrum",
+      "category": "FILM"
+    },
+    {
       "title": "Käsefondue im urigen Salettl",
       "url": "https://www.in-muenchen.de/events/kasefondue-im-urigen-salettl-bamberger-haus-2027.html",
       "when": "Wed 06.01. 17:00",
@@ -57,19 +64,12 @@
       "when": "Fri 08.01. 22:00",
       "venue": "Feierwerk – Hansa 39",
       "category": "PARTY"
-    },
-    {
-      "title": "Sparks & Visions: Einführungsabend zum Festival in Regensburg",
-      "url": "https://www.mvhs.de/kurse/mvhs-im-gasteig-hp8/kultur-kunst-kreativitaet/musik/sparks-visions-festival-regensburg/15-17-januar-2027-460-C-X270106",
-      "when": "Fri 08.01. 19:00",
-      "venue": "MVHS im Gasteig HP8",
-      "category": "VORTRAG"
     }
   ],
   "source_stats": {
     "Eventsimple": {
-      "raw": 255,
-      "eligible": 241,
+      "raw": 352,
+      "eligible": 323,
       "status": "ok"
     },
     "EventIndex": {
