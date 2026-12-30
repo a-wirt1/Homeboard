@@ -1,7 +1,49 @@
 {
-  "updated_at": "2026-12-30T12:58:20.606019+00:00",
+  "updated_at": "2026-12-30T22:49:54.915482+00:00",
   "source": "Eventsimple, EventIndex, Evensos (when available)",
   "events": [
+    {
+      "title": "Nachtflohmarkt, Streetfood & Live Musik - Pineapple Park München",
+      "url": "https://meine-flohmarkt-termine.de/nachtflohmarkt-streetfood-live-musik-pineapple-park-munchen/23926896/details",
+      "when": "Sat 09.01.",
+      "venue": "Pineapple Park (Alte Paketposthalle)",
+      "category": "MARKT"
+    },
+    {
+      "title": "Riesen-Nachtflohmarkt im Printhouse München",
+      "url": "https://meine-flohmarkt-termine.de/riesen-nachtflohmarkt-im-printhouse-munchen/23909079/details",
+      "when": "Sat 02.01.",
+      "venue": "Printhouse P10",
+      "category": "MARKT"
+    },
+    {
+      "title": "WAXSAFARI Charity-Schallplattenflohmarkt",
+      "url": "https://meine-flohmarkt-termine.de/waxsafari-charity-schallplattenflohmarkt/23903672/details",
+      "when": "Sat 02.01.",
+      "venue": "Gebr&uuml;der Keller &amp; Erben, M&uuml;nchen",
+      "category": "MARKT"
+    },
+    {
+      "title": "Thrifty Friday Nachtflohmarkt - Pineapple Park München",
+      "url": "https://meine-flohmarkt-termine.de/thrifty-friday-nachtflohmarkt-pineapple-park-munchen/23926830/details",
+      "when": "Fri 08.01.",
+      "venue": "Pineapple Park (Alte Paketposthalle)",
+      "category": "MARKT"
+    },
+    {
+      "title": "Fußgängerflohmarkt im Hinterhof-Café - Werkhaus-München",
+      "url": "https://meine-flohmarkt-termine.de/fussgangerflohmarkt-im-hinterhof-cafe-werkhaus-munchen/23671250/details",
+      "when": "Sat 09.01.",
+      "venue": "Werkhaus Hinterhof-Caf&eacute;",
+      "category": "MARKT"
+    },
+    {
+      "title": "Midnightbazar Kinderflohmarkt Alte Paketposthalle München",
+      "url": "https://meine-flohmarkt-termine.de/midnightbazar-kinderflohmarkt-alte-paketposthalle-munchen/23926944/details",
+      "when": "Sat 09.01.",
+      "venue": "Pineapple Park (Kinderflohmarkt)",
+      "category": "MARKT"
+    },
     {
       "title": "Servus 2026 - Abschiedsschluck",
       "url": "https://www.in-muenchen.de/events/servus-2026-abschiedsschluck-servus-bar.html",
@@ -22,54 +64,12 @@
       "when": "Thu 31.12. 21:00",
       "venue": "Muffatwerk All-Area",
       "category": "PARTY"
-    },
-    {
-      "title": "Oktagon pres.: Frequency Connection",
-      "url": "https://import-export.cc/event/oktagon-pres-frequency-connection/",
-      "when": "Fri 08.01. 22:00",
-      "venue": "Import Export",
-      "category": "PARTY"
-    },
-    {
-      "title": "Basiswissen Fotografie - kompakt",
-      "url": "https://www.mvhs.de/kurse/kultur-kunst-kreativitaet/fotografie-video-film/fotografisches-basiswissen/basiswissen-fotografie-kompakt-460-C-X251145",
-      "when": "Sat 09.01. 10:00",
-      "venue": "Kulturzentrum",
-      "category": "FILM"
-    },
-    {
-      "title": "Käsefondue im urigen Salettl",
-      "url": "https://www.in-muenchen.de/events/kasefondue-im-urigen-salettl-bamberger-haus-2027.html",
-      "when": "Wed 06.01. 17:00",
-      "venue": "Bamberger Haus",
-      "category": "ESSEN"
-    },
-    {
-      "title": "Champagner Seminar - die neue Champagner Elite",
-      "url": "https://www.in-muenchen.de/events/champagner-seminar-neue-champagner-elite-einfach-geniessen.html",
-      "when": "Fri 08.01. 19:30",
-      "venue": "einfach geniessen",
-      "category": "ESSEN"
-    },
-    {
-      "title": "Silvester-Bash by Katzenclub & Black Opera",
-      "url": "https://www.feierwerk.de/konzert-kulturprogramm/detail/31-12-2026_katzenclub-x-black-opera",
-      "when": "Thu 31.12. 21:00",
-      "venue": "Feierwerk – Kranhalle",
-      "category": "PARTY"
-    },
-    {
-      "title": "BLACK OPERA",
-      "url": "https://www.feierwerk.de/konzert-kulturprogramm/detail/08-01-2027_black-opera",
-      "when": "Fri 08.01. 22:00",
-      "venue": "Feierwerk – Hansa 39",
-      "category": "PARTY"
     }
   ],
   "source_stats": {
     "Eventsimple": {
-      "raw": 352,
-      "eligible": 323,
+      "raw": 365,
+      "eligible": 343,
       "status": "ok"
     },
     "EventIndex": {
