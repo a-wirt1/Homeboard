@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T13:17:52.769586+00:00",
+  "updated_at": "2026-12-31T22:43:35.155673+00:00",
   "source": "Eventsimple, EventIndex, Evensos (when available)",
   "events": [
     {
@@ -45,31 +45,31 @@
       "category": "MARKT"
     },
     {
-      "title": "Servus 2026 - Abschiedsschluck",
-      "url": "https://www.in-muenchen.de/events/servus-2026-abschiedsschluck-servus-bar.html",
-      "when": "Heute",
-      "venue": "SERVUS BAR",
-      "category": "PARTY"
-    },
-    {
       "title": "Die große Tollwood Silvesterparty",
       "url": "https://www.in-muenchen.de/events/die-grosse-tollwood-silvester-party.html",
-      "when": "Thu 31.12. 19:00",
+      "when": "Heute",
       "venue": "Tollwood Winter",
       "category": "PARTY"
     },
     {
       "title": "Silvesterparty mit DJ Ajith im EineWeltHaus",
       "url": "https://morgen-muenchen.de/event/silvesterparty-mit-dj-ajith-im-einewelthaus/",
-      "when": "Thu 31.12. 21:00",
+      "when": "Heute",
       "venue": "Muffatwerk All-Area",
+      "category": "PARTY"
+    },
+    {
+      "title": "Oktagon pres.: Frequency Connection",
+      "url": "https://import-export.cc/event/oktagon-pres-frequency-connection/",
+      "when": "Fri 08.01. 22:00",
+      "venue": "Import Export",
       "category": "PARTY"
     }
   ],
   "source_stats": {
     "Eventsimple": {
-      "raw": 397,
-      "eligible": 371,
+      "raw": 398,
+      "eligible": 374,
       "status": "ok"
     },
     "EventIndex": {
