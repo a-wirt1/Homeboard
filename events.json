@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T22:49:54.915482+00:00",
+  "updated_at": "2026-12-31T13:17:52.769586+00:00",
   "source": "Eventsimple, EventIndex, Evensos (when available)",
   "events": [
     {
@@ -47,7 +47,7 @@
     {
       "title": "Servus 2026 - Abschiedsschluck",
       "url": "https://www.in-muenchen.de/events/servus-2026-abschiedsschluck-servus-bar.html",
-      "when": "Thu 31.12. 10:00",
+      "when": "Heute",
       "venue": "SERVUS BAR",
       "category": "PARTY"
     },
@@ -68,8 +68,8 @@
   ],
   "source_stats": {
     "Eventsimple": {
-      "raw": 365,
-      "eligible": 343,
+      "raw": 397,
+      "eligible": 371,
       "status": "ok"
     },
     "EventIndex": {
