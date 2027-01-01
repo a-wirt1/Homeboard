@@ -1,27 +1,27 @@
 {
-  "updated_at": "2026-12-31T22:40:18Z",
+  "updated_at": "2027-01-01T13:39:40Z",
   "method": "Automatische Auswahl aus RSS-Feeds nach Aktualität, Themengewichtung und Quellenübereinstimmung; keine redaktionelle Rangliste.",
   "stories": [
     {
-      "title": "Ukraine-Krieg - US-Experten: Kaum Geländegewinne für Russland 2026",
-      "summary": "In seinem Krieg gegen die Ukraine hat Russland laut US-Experten in diesem Jahr nur geringe Geländegewinne erzielt.",
-      "url": "https://www.deutschlandfunk.de/us-experten-kaum-gelaendegewinne-fuer-russland-100.html",
+      "title": "Ukraine-Krieg - Waffenruhe zum Jahreswechsel endet am Abend",
+      "summary": "Im Ukraine-Krieg endet am Abend die Waffenruhe zum Jahreswechsel. Beide Seiten warfen sich wiederholt Verstöße vor. Der ukrainische Generalstab erklärte, es seien unter anderem mehr als 5.000 Angriffe mit Drohnen und Artillerie registriert ",
+      "url": "https://www.deutschlandfunk.de/waffenruhe-zum-jahreswechsel-endet-am-abend-100.html",
       "source": "Deutschlandfunk",
-      "published": "2026-12-31T22:34:44Z"
+      "published": "2027-01-01T13:19:35Z"
     },
     {
-      "title": "Ukraine-Krieg - Kiew meldet viele Verstöße gegen Neujahrs-Waffenruhe - drei Menschen getötet",
-      "summary": "Die Ukraine hat Russland vorgeworfen, wiederholt gegen die Waffenruhe zu Neujahr verstoßen zu haben.",
-      "url": "https://www.deutschlandfunk.de/kiew-meldet-viele-verstoesse-gegen-neujahrs-waffenruhe-drei-menschen-getoetet-106.html",
-      "source": "Deutschlandfunk",
-      "published": "2026-12-31T22:34:44Z"
+      "title": "Katastrophe von Crans-Montana - Angehörige und Überlebende gedenken der Opfer",
+      "summary": "41 Menschen starben, 115 weitere wurden verletzt - vor einem Jahr endete eine fröhliche Silvesterparty im Schweizer Skiort Crans-Montana in einer Katastrophe. Am Jahrestag wird der Opfer gedacht.",
+      "url": "https://www.tagesschau.de/ausland/europa/schweiz-katastrophe-crans-montana-ein-jahr-danach-102.html",
+      "source": "tagesschau",
+      "published": "2027-01-01T08:01:21Z"
     },
     {
-      "title": "Wie konnte es zur Katastrophe in Crans-Montana kommen?",
-      "summary": "Je tiefer die Ermittlungen zur Brandkatastrophe in dem Schweizer Skiort reichen, desto deutlicher wird, dass die Ursachen weit über die Brandnacht hinausgehen könnten.",
-      "url": "https://www.zdfheute.de/video/panorama-crans-montana-video-100.html",
-      "source": "ZDFheute",
-      "published": "2026-12-31T10:00:00Z"
+      "title": "Silvester - Deutschland startet größtenteils friedlich ins neue Jahr - einzelne schwerwiegende Vorfälle",
+      "summary": "Die Silvesternacht in Deutschland ist trotz einzelner schwerwiegender Vorfälle überwiegend friedlich verlaufen. Viele Polizeistationen sprechen von einem normalen oder ruhigen Jahreswechsel. In den meisten Städten und Gemeinden feierten die",
+      "url": "https://www.deutschlandfunk.de/deutschland-startet-groesstenteils-friedlich-ins-neue-jahr-einzelne-schwerwiegende-vorfaelle-100.html",
+      "source": "Deutschlandfunk",
+      "published": "2027-01-01T13:19:35Z"
     }
   ]
 }
