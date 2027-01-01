@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T22:43:35.155673+00:00",
+  "updated_at": "2027-01-01T13:49:31.329425+00:00",
   "source": "Eventsimple, EventIndex, Evensos (when available)",
   "events": [
     {
@@ -45,31 +45,31 @@
       "category": "MARKT"
     },
     {
-      "title": "Die große Tollwood Silvesterparty",
-      "url": "https://www.in-muenchen.de/events/die-grosse-tollwood-silvester-party.html",
-      "when": "Heute",
-      "venue": "Tollwood Winter",
-      "category": "PARTY"
-    },
-    {
-      "title": "Silvesterparty mit DJ Ajith im EineWeltHaus",
-      "url": "https://morgen-muenchen.de/event/silvesterparty-mit-dj-ajith-im-einewelthaus/",
-      "when": "Heute",
-      "venue": "Muffatwerk All-Area",
-      "category": "PARTY"
-    },
-    {
       "title": "Oktagon pres.: Frequency Connection",
       "url": "https://import-export.cc/event/oktagon-pres-frequency-connection/",
       "when": "Fri 08.01. 22:00",
+      "venue": "Import Export",
+      "category": "PARTY"
+    },
+    {
+      "title": "DARK INFECTION",
+      "url": "https://www.feierwerk.de/konzert-kulturprogramm/detail/09-01-2027_dark-infection-leaether-strip-und-klutae-torture-gallery-phantom-belgrad-udo-wiessmann-aura-kamikura-cervello-elettronico-se7en-dj-sordid-dj-mephisto",
+      "when": "Sat 09.01. 19:30",
+      "venue": "Feierwerk – Kranhalle",
+      "category": "PARTY"
+    },
+    {
+      "title": "Balkan Beats Best",
+      "url": "https://import-export.cc/event/balkan-beats-best-2/",
+      "when": "Sat 09.01. 21:00",
       "venue": "Import Export",
       "category": "PARTY"
     }
   ],
   "source_stats": {
     "Eventsimple": {
-      "raw": 398,
-      "eligible": 374,
+      "raw": 446,
+      "eligible": 392,
       "status": "ok"
     },
     "EventIndex": {
