@@ -1,27 +1,27 @@
 {
-  "updated_at": "2027-01-01T13:39:40Z",
+  "updated_at": "2027-01-01T22:45:02Z",
   "method": "Automatische Auswahl aus RSS-Feeds nach Aktualität, Themengewichtung und Quellenübereinstimmung; keine redaktionelle Rangliste.",
   "stories": [
     {
-      "title": "Ukraine-Krieg - Waffenruhe zum Jahreswechsel endet am Abend",
-      "summary": "Im Ukraine-Krieg endet am Abend die Waffenruhe zum Jahreswechsel. Beide Seiten warfen sich wiederholt Verstöße vor. Der ukrainische Generalstab erklärte, es seien unter anderem mehr als 5.000 Angriffe mit Drohnen und Artillerie registriert ",
-      "url": "https://www.deutschlandfunk.de/waffenruhe-zum-jahreswechsel-endet-am-abend-100.html",
-      "source": "Deutschlandfunk",
-      "published": "2027-01-01T13:19:35Z"
+      "title": "Aktuelles zum Krieg in der Ukraine",
+      "summary": "Seit Februar 2022 führt Russland einen Angriffskrieg gegen die Ukraine, die Kämpfe dauern an. Alle Entwicklungen und Ukraine-News im Liveticker.",
+      "url": "https://www.zdfheute.de/politik/ausland/ukraine-russland-konflikt-blog-102.html",
+      "source": "ZDFheute",
+      "published": "2027-01-01T22:05:00Z"
     },
     {
-      "title": "Katastrophe von Crans-Montana - Angehörige und Überlebende gedenken der Opfer",
-      "summary": "41 Menschen starben, 115 weitere wurden verletzt - vor einem Jahr endete eine fröhliche Silvesterparty im Schweizer Skiort Crans-Montana in einer Katastrophe. Am Jahrestag wird der Opfer gedacht.",
-      "url": "https://www.tagesschau.de/ausland/europa/schweiz-katastrophe-crans-montana-ein-jahr-danach-102.html",
-      "source": "tagesschau",
-      "published": "2027-01-01T08:01:21Z"
+      "title": "Ukraine: Mindestens sechs Tote bei russischen Angriffen",
+      "summary": "Trotz der Feuerpause zwischen Moskau und Kiew meldet die Ukraine tote Zivilisten durch russische Angriffe. Die Länder werfen sich Tausende Verstöße gegen die Waffenruhe vor.",
+      "url": "https://www.zdfheute.de/politik/ausland/tote-silvester-waffenruhe-feuerpause-ukraine-krieg-russland-100.html",
+      "source": "ZDFheute",
+      "published": "2027-01-01T17:11:00Z"
     },
     {
       "title": "Silvester - Deutschland startet größtenteils friedlich ins neue Jahr - einzelne schwerwiegende Vorfälle",
       "summary": "Die Silvesternacht in Deutschland ist trotz einzelner schwerwiegender Vorfälle überwiegend friedlich verlaufen. Viele Polizeistationen sprechen von einem normalen oder ruhigen Jahreswechsel. In den meisten Städten und Gemeinden feierten die",
       "url": "https://www.deutschlandfunk.de/deutschland-startet-groesstenteils-friedlich-ins-neue-jahr-einzelne-schwerwiegende-vorfaelle-100.html",
       "source": "Deutschlandfunk",
-      "published": "2027-01-01T13:19:35Z"
+      "published": "2027-01-01T21:38:32Z"
     }
   ]
 }
