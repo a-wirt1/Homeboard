@@ -1,27 +1,27 @@
 {
-  "updated_at": "2027-01-02T12:14:09Z",
+  "updated_at": "2027-01-02T18:30:48Z",
   "method": "Automatische Auswahl aus RSS-Feeds nach Aktualität, Themengewichtung und Quellenübereinstimmung; keine redaktionelle Rangliste.",
   "stories": [
     {
-      "title": "Krieg gegen die Ukraine: Waffenruhe beendet - erneut Angriffe",
-      "summary": "Die Waffenruhe zwischen Russland und der Ukraine war von Beginn an brüchig. Beide Seiten beklagten zahlreiche Verstöße. Seit vergangener Nacht ist die Feuerpause nun auch offiziell beendet, die Angriffe wurden wieder aufgenommen.",
-      "url": "https://www.tagesschau.de/ausland/europa/ukraine-waffenruhe-164.html",
-      "source": "tagesschau",
-      "published": "2027-01-02T12:08:29Z"
+      "title": "Russlands Krieg - Neujahrs-Waffenruhe in der Ukraine endet - Luftalarm ausgerufen",
+      "summary": "Nach dem Ende der Neujahrs-Waffenruhe zwischen dem ukrainischen und russischen Militär ist in der Ukraine umgehend Luftalarm ausgelöst worden.",
+      "url": "https://www.deutschlandfunk.de/neujahrs-waffenruhe-in-der-ukraine-endet-luftalarm-ausgerufen-116.html",
+      "source": "Deutschlandfunk",
+      "published": "2027-01-02T18:25:44Z"
     },
     {
-      "title": "Nahost - US-israelische Großoffensive gegen den Iran - Iran fliegt Gegenangriffe auf Israel und Golfstaaten",
-      "summary": "Die USA und Israel haben in der Nacht nach langer Pause erneut mit großangelegten Luftangriffen gegen den Iran begonnen. Dem iranischen Roten Halbmond zufolge wurden fast alle Provinzen im Land attackiert. Nach Angaben des iranischen Gesund",
-      "url": "https://www.deutschlandfunk.de/us-israelische-grossoffensive-gegen-den-iran-iran-fliegt-gegenangriffe-auf-israel-und-golfstaaten-100.html",
+      "title": "Krieg gegen den Iran - Irans geistliches Oberhaupt Modschtaba Chamenei ist getötet worden",
+      "summary": "Irans oberster Führer, Modschtaba Chamenei, ist nach Angaben von US-Präsident Trump getötet worden. Trump schrieb auf seiner Online-Plattform, der Tod des Ayatollahs sowie zahlreicher ranghoher Generäle sei ein gewaltiger militärischer Sieg",
+      "url": "https://www.deutschlandfunk.de/irans-geistliches-oberhaupt-modschtaba-chamenei-ist-getoetet-worden-100.html",
       "source": "Deutschlandfunk",
-      "published": "2027-01-02T12:02:28Z"
+      "published": "2027-01-02T18:25:44Z"
     },
     {
-      "title": "Newsblog zur Lage im Nahen Osten - Iranisches Gesundheitsministerium: Mehr als 90 Tote durch Angriffe der USA und Israels",
-      "summary": "+++ Das iranische Gesundheitsministerium geht von mehr als 90 Todesopfern durch die US-israelische Großoffensive aus. +++ Die Bundesregierung hat im Sicherheitskabinett über die Lage im Nahen Osten beraten. +++ Die EU hat zu einer Rückkehr ",
-      "url": "https://www.deutschlandfunk.de/iranisches-gesundheitsministerium-mehr-als-90-tote-durch-angriffe-der-usa-und-israels-100.html",
+      "title": "Newsblog zur Lage im Nahen Osten - Israel bestätigt Tod von Irans Führer Chamenei",
+      "summary": "+++ Irans oberster Führer ist nach Angaben von US-Präsident Donald Trump tot. +++ Zypern bittet Italien und Frankreich um Unterstützung. +++ Iranischer TV-Sender: Iran hat US-Basis auf Zypern angegriffen. +++ USA wollen laut Verteidigungsmi",
+      "url": "https://www.deutschlandfunk.de/israel-bestaetigt-tod-von-irans-fuehrer-chamenei-100.html",
       "source": "Deutschlandfunk",
-      "published": "2027-01-02T12:02:28Z"
+      "published": "2027-01-02T18:25:44Z"
     }
   ]
 }
