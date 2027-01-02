@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T22:49:16.013459+00:00",
+  "updated_at": "2027-01-02T12:26:58.129217+00:00",
   "source": "Eventsimple, EventIndex, Evensos (when available)",
   "events": [
     {
@@ -7,20 +7,6 @@
       "url": "https://meine-flohmarkt-termine.de/nachtflohmarkt-streetfood-live-musik-pineapple-park-munchen/23926896/details",
       "when": "Sat 09.01.",
       "venue": "Pineapple Park (Alte Paketposthalle)",
-      "category": "MARKT"
-    },
-    {
-      "title": "Riesen-Nachtflohmarkt im Printhouse München",
-      "url": "https://meine-flohmarkt-termine.de/riesen-nachtflohmarkt-im-printhouse-munchen/23909079/details",
-      "when": "Sat 02.01.",
-      "venue": "Printhouse P10",
-      "category": "MARKT"
-    },
-    {
-      "title": "WAXSAFARI Charity-Schallplattenflohmarkt",
-      "url": "https://meine-flohmarkt-termine.de/waxsafari-charity-schallplattenflohmarkt/23903672/details",
-      "when": "Sat 02.01.",
-      "venue": "Gebr&uuml;der Keller &amp; Erben, M&uuml;nchen",
       "category": "MARKT"
     },
     {
@@ -64,12 +50,26 @@
       "when": "Sat 09.01. 21:00",
       "venue": "Import Export",
       "category": "PARTY"
+    },
+    {
+      "title": "LUNATICA NOCTIS",
+      "url": "https://www.feierwerk.de/konzert-kulturprogramm/detail/09-01-2027_lunatica-noctis",
+      "when": "Sat 09.01. 21:00",
+      "venue": "Feierwerk – Hansa 39",
+      "category": "PARTY"
+    },
+    {
+      "title": "Basiswissen Fotografie - kompakt",
+      "url": "https://www.mvhs.de/kurse/kultur-kunst-kreativitaet/fotografie-video-film/fotografisches-basiswissen/basiswissen-fotografie-kompakt-460-C-X251145",
+      "when": "Sat 09.01. 10:00",
+      "venue": "Kulturzentrum",
+      "category": "FILM"
     }
   ],
   "source_stats": {
     "Eventsimple": {
-      "raw": 446,
-      "eligible": 433,
+      "raw": 504,
+      "eligible": 441,
       "status": "ok"
     },
     "EventIndex": {
